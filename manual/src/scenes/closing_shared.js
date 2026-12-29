@@ -25,11 +25,9 @@ export function cloth(k, at, alpha = 1, key = 'closing-cloth') {
 
 /* own thin things that travel with a part, drawn in frame coordinates */
 export function follow(k, key, id, build, alpha = 1) { const g = k.make(key, build, alpha), s = k.parts[id].st; g.matrixAutoUpdate = false; g.matrix.copy(k.matrix(s.pose || k.main, s.off, s.spin)); g.matrixWorldNeedsUpdate = true; g.traverse(o => { o.castShadow = false; }); return g; }
-/* painted hidden faces, call it after the seat has its place. The engine's paint on the right side edge fits the wedge seat only: on the even seat it would stand 5 mm below the wood, so it is drawn here instead. */
+/* painted hidden faces: front/rear edges of P12 and inner faces of P05/P06 only (Version 3 keeps both seat ends 100 % bare before closing) */
 export function painted(k) {
-  k.hidden(); if (k.seatForm !== 'even' || !k.parts.P12.st.a) return; const paint = k.hiddenSkins[0].material.color;
-  k.hiddenSkins.forEach(s => { if (s.parent !== k.parts.P12) return; s.geometry.boundingBox || s.geometry.computeBoundingBox(); if (s.geometry.boundingBox.min.x > 300) s.visible = false; });
-  const g = follow(k, 'closing-even', 'P12', T => { const G = new T.Group(), [lo, hi] = [k.H + 416.3, k.H + 444.2]; for (const [a, z] of [[-167.5, -128], [-102, -35], [35, 102], [128, 167.5]]) { const m = new T.Mesh(new T.BoxGeometry(.5, hi - lo, z - a), new T.MeshStandardMaterial({ roughness: .5, polygonOffset: true, polygonOffsetFactor: -2, polygonOffsetUnits: -2 })); m.position.set(355.05, (lo + hi) / 2, (a + z) / 2); G.add(m); } return G; }, k.parts.P12.st.a); g.children.forEach(m => m.material.color.copy(paint));
+  k.hidden();
 }
 /* glue on one joint with its own amount on the mortise and on the tenon (k.glue alone hides the other half) */
 export function glue(k, id, mortise, tenon) { if (mortise > 0) k.glue(id, mortise, 'mortise'); if (tenon > 0) { k.glue(id, tenon, 'tenon'); k.glueMesh[id].mouth.visible = mortise > 0; } }
@@ -76,14 +74,9 @@ export function turnover(k, p, gap) {
 export const CLAMPS = [
   ['front', { a: [-33, 442, 176], b: [403, 442, 176], side: [0, 0, 1], reach: 60, small: false }],
   ['rear', { a: [-33, 442, -176], b: [403, 442, -176], side: [0, 0, -1], reach: 60, small: false }],
-  ['middle', { a: [-33, 442, 0], b: [403, 442, 0], side: [0, -1, 0], reach: 60, small: false }],
+  ['middle', { a: [-33, 442, 0], b: [403, 442, 0], side: [0, 1, 0], reach: 90, small: false }],
   ['top', { a: [-15, 785, -185], b: [385, 785, -185], side: [0, 0, -1], reach: 60 }],
 ];
-export function clamps(k, p) { CLAMPS.forEach(([key, o], i) => key === 'middle' ? middle(k, o, p(i)) : k.clamp('closing-' + key, o, p(i))); }
-/* The middle clamp cannot come from below, the stretchers are in the way. It slides in from the right between stretcher and seat rail with its jaws lying flat, then turns them up. */
-function middle(k, o, p) {
-  if (p <= 0) return; const F = k.main, Q = F.q.constructor, X = F.p.constructor, slide = 1 - seg(p, 0, .5, E.out), flat = 1 - seg(p, .44, .7), m = new Q().setFromAxisAngle(new X(1, 0, 0), Math.PI / 2 * flat), c = new X(0, 382, 0), t = c.clone().sub(c.clone().applyQuaternion(m)).add(new X(520 * slide, -8 * Math.min(1, flat * 1.6), 0));
-  const g = k.clamp('closing-middle', { ...o, P: { p: t.applyQuaternion(F.q).add(F.p), q: F.q.clone().multiply(m) } }, .5 + .5 * seg(p, .7, 1, E.linear)); k.made['closing-middle-fade'] ||= g; k.make('closing-middle-fade', null, seg(p, 0, .14, E.linear));
-}
+export function clamps(k, p) { CLAMPS.forEach(([key, o], i) => k.clamp('closing-' + key, o, p(i))); }
 export function cauls(k, p) { if (p <= 0) return; const d = 70 * (1 - p); k.framed('caulL', Math.min(1, p * 3), [-d, 0, 0]); k.framed('caulR', Math.min(1, p * 3), [d, 0, 0]); }
 export { LEFT, RIGHT, RAILS, SEAT, ALL, E, seg, lerp };

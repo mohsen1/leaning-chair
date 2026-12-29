@@ -2,47 +2,47 @@
 
 How the chair carries a person, how far it bends, how hard each joint works, and how sure we can be. Tipping is a separate question, see `stability.md`: **the chair fails two EN 1022 stability cases towards its lean side by calculation.** Joint details are in `joints.md`. A half-page overview is in `README.md`.
 
-Lean 10.0 degrees, ash, joinery version 2 (twin tenons) as in `src/chair_params.py`. This is a simulation. It is not a test and not a certificate. No part of it was compared with a real chair.
+Lean 10.0 degrees, ash, flat-cut 10.0 degree floor-parallel feet, joinery version 3 (milled ash loose twin tenons `H02` to `H07` + slow-set structural toughened epoxy) as in `src/chair_params.py`. This is a simulation. It is not a test and not a certificate. No part of it was compared with a real chair.
 
 "Left" and "right" are seen from the front. The chair leans to the right, which is the **left** hand of the person sitting in it.
 
 ## 1. Result in short
 
-1. **Careful sitting is covered for average joints.** A 110 kg person sitting in the middle loads J02 (front rail, right end) with 14.9 N·m, 22 % of its estimated mean strength of 69 N·m. The same person sitting 60 mm off centre and leaning back loads J09 (right side rail, rear end) with 24 N·m, 35 %, or 50 % when all forces in the joint are counted. The highest use of a person sitting still is in J03 (rear rail, left end, short tenons): 36 %, or 41 % with all forces. The wood works at 6 to 12 % of its bending strength. The back moves 2 to 4 mm. **A weak joint (1 in 20) is not covered:** it holds only about 57 % of the mean, and at the left corners or at J09 it could fail within days of use by a 110 kg person (`joints.md`, section 9). Sample joints and careful gluing are there to avoid that.
-2. **The twin tenons helped, but they do not settle the question.** The moments stayed almost the same. The estimated strength of the main joints rose from about 48 to 68 N·m. The highest use in a static laboratory test, counting bending alone, fell from 118 % to 88 %.
-3. **EN 12520 is not shown to be met.** With all forces of the joint acting together, three laboratory cases come close to or above the estimated mean strength:
-   - seat and back test (S2): 108 % at the shared corner J07/J03, 96 % in J09, 75 % in J13
-   - sideways test towards the lean side (S5a): 84 % in J02 (58 N·m)
-   - sideways test away from the lean side (S5b): 80 % at the shared corner J01/J08 (35 N·m in J01, 88 % when bending is counted alone)
+1. **Careful sitting is covered for an average joint.** A 110 kg person sitting in the middle (U1) loads J02 with 15.5 N·m (24 % of its estimated mean strength of 65 N·m) and uses 41 % of J03/J07 in the solid model (48 % of J01/J08 in the calibrated beam model, all forces). Sitting 60 mm off centre and leaning back (U2) uses 51 % in the solid model (54 % beam model) at J03/J07 and 48 % at J09. The wood works at 6 to 11 % of its bending strength. The back moves 2 to 4 mm. **A weak joint (1 in 20) is not covered:** it holds only about 57 % of the mean, and at the left corners or at J09 it could fail within days of use by a 110 kg person (`joints.md`, section 9). Sample joints and careful epoxy gluing are there to avoid that.
+2. **Version 3 loose twin tenons keep the twin-tenon gain while eliminating the unmachinable end-grain slots and PVAc hazards of version 2.** Estimated mean strength of the main Type A joints rose from 48 N·m (version 1) to 65 N·m (`0.80 x` loose-tenon FEA with epoxy bondline stiffness at the conservative Kasal cohesive baseline).
+3. **EN 12520 is not shown to be met.** With all forces of the joint acting together (backrest load applied on the true seat centreline, 328 N in S2), three laboratory cases come close to or above the estimated mean strength:
+   - seat and back test (S2): 106 % solid / 108 % beam at the shared corner J07/J03, 82 % at J09, 72 % at J13
+   - sideways test towards the lean side (S5a): 84 % in J02 (57.3 N·m solid), 102 % beam at J03/J07
+   - sideways test away from the lean side (S5b): 72 % solid / 113 % calibrated beam at the shared corner J01/J08 (29.6 N·m solid in J01)
 
-   100 % of the mean means that about half of all chairs would break. In a random study with realistic spread and all joint forces, 74 % of the simulated chairs overload at least one joint in S2, 30 % in S5b, 30 % in S4 and 25 % in S5a. Counting bending alone the shares would be 38, 44, 3 and 5 % (section 12). All of this rests on untested strengths. The back load of S2 is a deliberate careful choice (367 instead of 324 N, section 5). With the lower value S2 would still be at about 102 %.
-4. **The joints decide, not the wood of the bars.** In every test case the bars work at 27 % of their mean bending strength or less.
-5. The lean by itself costs little. It produces 62 N·m under 1300 N, shared by six rail ends. Without the lean this part would be close to zero.
-6. **Dropping into the chair is the hardest load that a user can put on the joints, and version 2 did not improve this.** The weak point is J03 (rear rail, left end), which has the short tenons. A 110 kg person falling freely by 10 mm uses 71 to 81 % of its mean strength, by 25 mm 97 to 124 %, by 50 mm 122 to 172 %. With joints as soft as in published tests the values are about one third lower.
-7. The model is numerically sound: three meshes agree, forces balance, and CalculiX gives the same answer for the same mesh. The large uncertainty is in the real joints (strength and stiffness), which only a test on sample joints can remove.
+   100 % of the mean means that about half of all chairs would break. In a random study of 3,000 simulated chairs with harmonized strength scatter and all joint forces, 61 % overload at least one joint in S2 (58 % solid model only), 67 % in S5b (20 % solid only), 35 % in S4 and 59 % in S5a (33 % solid only). All of this rests on untested strengths kept at the conservative Kasal slip-fit baseline. EN 12520 Test 13 (backward fall impact onto the rear posts) is not dynamically simulated and must be checked on a physical prototype.
+4. **The joints decide, not the wood of the bars or the seat Dominos.** In every test case the bars work at 24 % of their mean bending strength (31 % of p05) or less, and the six 8 x 40 beech seat Dominos plus the 5.9 mm ash seat lip work at at most 1.98 MPa shear (22 % of p05) and 1.06 MPa bearing (worst case S3, D6).
+5. The lean by itself costs little. It produces 61 to 63 N·m under 1300 N, shared by six rail ends. Without the lean this part would be close to zero.
+6. **Dropping into the chair is the hardest load that a user can put on the joints.** The weak point is J03 (rear rail, left end), which has the short 9 mm post tenons. A 110 kg person falling freely by 10 mm uses 79 to 90 % of its mean strength, by 25 mm 111 to 138 %, by 50 mm 139 to 191 %. With joints as soft as in published tests (1,000 N·m/rad) a 25 mm drop uses 83 %.
+7. The model is numerically sound: three meshes agree, forces balance, and CalculiX gives the same answer for the same mesh. The large uncertainty is in the real epoxy-bonded joints (strength and stiffness), which only breaking the nine sample joints can remove.
 
-## 2. What version 2 changed
+## 2. What version 3 changed (from version 1 and version 2)
 
-Version 1 had one 10 mm tenon in every joint. Version 2 has two thin tenons side by side, hidden in the same bars. Nothing visible changed.
+Version 1 had one 10 mm integral tenon in every joint. Version 2 switched to two thin integral tenons side by side, which raised main-joint strength but required unmachinable 4.1 to 6.1 mm deep end-grain slots and tight PVAc tolerances. **Version 3 keeps the twin-tenon geometry and hidden exterior lines, replaces integral tenons with milled ash loose twin tenons (`H02` to `H07`) bonded into blind post and rail mortises with slow-set structural toughened epoxy, bevel-cuts all four feet 10.0 degrees flat parallel to the floor, widens the seat movement gap to 3.5 mm per side (14.0 % MC), and applies the EN 1728 backrest push on the true seat centreline.**
 
 ![Use of the joints before and after](fig_global_v1_v2.png)
 
-| Joint | Case | Version 1: moment, N·m | Mean strength, N·m | Use | Version 2: moment, N·m | Mean strength, N·m | Use |
+| Joint | Case | Version 1: moment, N·m | Mean strength, N·m | Use | Version 3: moment, N·m | Mean strength, N·m | Use |
 |---|---|---|---|---|---|---|---|
-| J02 | S5a | 56.5 | 48 | 118 % | 58.0 | 69 | 84 % |
-| J04 | S5a | 40.7 | 48 | 84 % | 43.0 | 69 | 63 % |
-| J09 | S2 | 49.7 | 48 | 102 % | 51.2 | 69 | 75 % |
-| J13 | S2 | 48.0 | 48 | 99 % | 49.1 | 69 | 71 % |
-| J07 | S2 | 39.9 | 43 | 92 % | 41.2 | 53 | 78 % |
-| J03 | S2 | 21.1 | 30 | 71 % | 21.0 | 26 | 82 % |
-| J01 | S5b | 36.2 | 34 | 106 % | 34.8 | 40 | 88 % |
+| J02 | S5a | 56.5 | 48 | 118 % | 57.3 | 65 | 88 % |
+| J04 | S5a | 40.7 | 48 | 84 % | 42.7 | 65 | 65 % |
+| J09 | S2 | 49.7 | 48 | 102 % | 40.6 | 65 | 62 % |
+| J13 | S2 | 48.0 | 48 | 99 % | 35.6 | 65 | 54 % |
+| J07 | S2 | 39.9 | 43 | 92 % | 44.2 | 54 | 82 % |
+| J03 | S2 | 21.1 | 30 | 71 % | 21.5 | 26 | 84 % |
+| J01 | S5b | 36.2 | 34 | 106 % | 29.6 | 38 | 77 % |
 | J08 | S4 | 13.3 | 25 | 53 % | 12.4 | 21 | 58 % |
-| J10 | S4 | 17.5 | 39 | 44 % | 17.1 | 51 | 34 % |
-| J09 | D1 | 33.5 | 48 | 69 % | 34.6 | 69 | 50 % |
-| J09 | U2 | 23.1 | 48 | 48 % | 24.2 | 69 | 35 % |
-| J02 | U1 | 14.5 | 48 | 30 % | 14.9 | 69 | 22 % |
+| J10 | S4 | 17.5 | 39 | 44 % | 16.9 | 42 | 40 % |
+| J09 | D1 | 33.5 | 48 | 69 % | 27.3 | 65 | 42 % |
+| J09 | U2 | 23.1 | 48 | 48 % | 21.9 | 65 | 33 % |
+| J02 | U1 | 14.5 | 48 | 30 % | 15.5 | 65 | 24 % |
 
-Bending moment alone. Both strengths come from the same calibrated joint model at the same bond level (`joints.md`). The version 2 values are reduced by the factor 0.80, because the only published tests on twin tenons gained less than the model predicts.
+Bending moment alone (solid model). Version 3 strengths come from the orthotropic loose-twin-tenon joint model with epoxy bondline stiffness at the conservative Kasal cohesive baseline, multiplied by 0.80. S2 and D1 moments drop substantially compared with version 2 because the backrest push is now applied at the true seat centreline (328 N / 219 N) rather than biased towards the higher left end of the sloping rail.
 
 - The moments rise by up to 6 % or fall by up to 7 %, because stiffer joints attract a little more load.
 - **J03 and J08 lost strength** (30 to 26 and 23 to 20 N·m). Their tenons are 9 mm long instead of 13.5 mm, so that the more important J07 and J01 could get two long ones. This is the price of version 2. It shows when a person drops into the chair (section 11).
@@ -92,37 +92,31 @@ Loads from EN 12520:2024 and EN 1728:2012 as listed in `research/02_standards.md
 | Case | Load | Feet held by stops |
 |---|---|---|
 | S1 seat static | 1300 N down on the seat centre | none |
-| S2 seat and back | 1450 N on the seat, 367 N backwards on the back rail | rear feet, backwards |
+| S2 seat and back | 1450 N on the seat, 328 N backwards on the back rail at seat centreline | rear feet, backwards |
 | S3 front edge | 1300 N, 100 mm behind the front edge | none |
 | S4 leg forward | 1000 N on the seat, 400 N forwards at the rear seat rail | front feet, forwards |
 | S5a leg sideways, to the lean side | 1000 N on the seat, 300 N to the right at the left side rail | right feet |
 | S5b leg sideways, away from the lean side | 1000 N on the seat, 300 N to the left at the right side rail | left feet |
-| D1 durability, seat and back | 1000 N and 245 N, 25,000 times | rear feet |
+| D1 durability, seat and back | 1000 N and 219 N, 25,000 times | rear feet |
 | D2 durability, front corner | 800 N, 100 mm from the front and the right edge, 20,000 times | none |
 | U1 daily use | 110 kg person, centred (1079 N) | none |
 | U2 daily use | 110 kg person, 60 mm to the lean side, leaning back with 140 N | rear feet |
 
-**The back load of S2 and D1 is a deliberate careful choice.** The standard places 450 N at 100 mm below the top of the back. There is only air at that height, so the force must go into the back rail, which sits higher. The load is made smaller so that it turns the chair about the seat with the same moment. The result depends on where the top of the back is measured, because the back rail slopes:
+**Backrest load height and position (S2 and D1).** EN 1728 places 450 N at 100 mm below the top of the back on the seat centreline (`X = 7.8 mm`). Because there is open air at that height, the force goes into the back rail above it, scaled so the turning moment about the seat stays identical. Version 3 applies this force on the true seat centreline `X = 7.8 mm` (where the loading pad actually bears) and measures the rail top height there (`763.0 mm` above the floor, rail axis `747.8 mm`). The older high-end bound is kept for comparison:
 
 | Top of the back measured | Height above the floor | Load on the rail in S2 | Load on the rail in D1 |
 |---|---|---|---|
-| **at the high (left) end of the rail, used here** | 787.8 mm | **367 N** | **245 N** |
-| on the centre line of the chair, where the force acts | 758.3 mm | 324 N | 216 N |
+| **on the true seat centreline (X = 7.8 mm), used here** | 763.0 mm | **328 N** | **219 N** |
+| at the high (left) end of the rail, upper bound | 782.6 mm | 356 N | 237 N |
 
-`research/02_standards.md`, section 7, gives about 325 N. That is the value for the centre line, and it is the strict conversion. This document uses 367 N on purpose, 13 % more, because the test decides whether the joints are strong enough and their strength is not known well. Both documents are right for their own measuring point.
+Comparison with the high-end bound (`src/global_backload.py`, superposition error 0.1 N·m):
 
-What 324 N instead of 367 N would change, with the same 1450 N on the seat:
+| Joint | Use in S2 (all forces), 328 N centreline | With 356 N high-end bound |
+|---|---|---|
+| J07 (with J03) | **106 %** | 112 % |
+| J09 | 82 % | 86 % |
 
-| Joint | Moment in S2 with 367 N | With 324 N, estimated | Change | Use with all forces, 367 N | With 324 N, estimated |
-|---|---|---|---|---|---|
-| J07 (with J03) | 41.2 N·m | 37.5 N·m | -9 % | 108 % | **102 %** |
-| J03 | 21.0 N·m | 19.9 N·m | -5 % | same corner | same corner |
-| J09 | 51.2 N·m | 46.4 N·m | -9 % | 96 % | 89 % |
-| J13 | 49.1 N·m | 43.3 N·m | -12 % | 75 % | not calculated |
-
-In D1 the moments fall by the same shares. After 25,000 cycles the corner J07/J03 would be at about 105 % instead of 111 %. The estimate adds up the results of the solid model (`src/global_backload.py`, error up to 0.9 N·m) and puts the reduced forces into the joint model. The beam model gives the same changes within 4 points for these joints. The 98 % that the beam model gives for J01/J08 in S2 were not calculated again. **The conclusion does not change: S2 is not shown to be passed.**
-
-Two more points about S2. **If a laboratory puts the full 450 N on the rail, the moments in the rear joints rise by about 23 %, to about 63 N·m in J09.** The seat load is 1450 N instead of 1300 N because the standard tells the tester to raise it until the front feet stay down.
+**The conclusion stays the same: S2 is not shown to be passed.** If a laboratory puts the full 450 N on the rail without moment conversion, rear moments rise further. The seat load is 1450 N instead of 1300 N so the front feet stay down. Note also that EN 12520 Test 13 (backward fall impact onto the rear posts) is not simulated here and must be checked on a physical prototype.
 
 ## 6. Joint moments
 
@@ -186,61 +180,62 @@ A joint never carries bending alone. It is also pulled, pushed sideways and twis
 
 | Case | Largest stress, full section | Largest stress at a mortise | Where | Use of mean bending strength (105) | Use of the 5 % value (80) |
 |---|---|---|---|---|---|
-| S1 | 7.2 (left side rail) | 8.0 | left rear leg, beside J03 | 8 % | 10 % |
-| S2 | 22.9 (right rear leg) | 28.7 | right rear leg, beside J13 | 27 % | 36 % |
-| S3 | 8.3 (right front leg) | 10.5 | right front leg, beside J02 | 10 % | 13 % |
-| S4 | 18.9 (right front leg) | 24.5 | right front leg, beside J14 | 23 % | 31 % |
-| S5a | 17.8 (right rear leg) | 25.0 | right rear leg, beside J04 | 24 % | 31 % |
-| S5b | 13.0 (left rear leg) | 19.2 | left rear leg, beside J03 | 18 % | 24 % |
-| D1 | 15.4 (right rear leg) | 19.2 | right rear leg, beside J13 | 18 % | 24 % |
-| D2 | 7.2 (right front leg) | 9.1 | right front leg, beside J02 | 9 % | 11 % |
-| U1 | 6.0 (left side rail) | 6.6 | left rear leg, beside J03 | 6 % | 8 % |
-| U2 | 10.3 (right rear leg) | 12.5 | right rear leg, beside J13 | 12 % | 16 % |
+| S1 | 7.3 (P08) | 8.1 | right rear leg, beside J04 | 8 % | 10 % |
+| S2 | 18.7 (P02) | 22.9 | right rear leg, beside J13 | 22 % | 29 % |
+| S3 | 8.6 (P04) | 11.0 | right front leg, beside J02 | 10 % | 14 % |
+| S4 | 19.2 (P04) | 24.8 | right front leg, beside J14 | 24 % | 31 % |
+| S5a | 17.6 (P02) | 24.8 | right rear leg, beside J04 | 24 % | 31 % |
+| S5b | 11.5 (P01) | 16.8 | left rear leg, beside J03 | 16 % | 21 % |
+| D1 | 12.5 (P02) | 15.4 | right rear leg, beside J13 | 15 % | 19 % |
+| D2 | 7.5 (P04) | 9.5 | right front leg, beside J02 | 9 % | 12 % |
+| U1 | 6.0 (P08) | 6.8 | right rear leg, beside J04 | 6 % | 8 % |
+| U2 | 9.8 (P02) | 11.9 | right rear leg, beside J13 | 11 % | 15 % |
 
-All stresses in N/mm². "At a mortise" counts only the wood left beside the mortises (612 of 900 mm² at a type A joint, 660 in version 1). The glued tenons do carry some load, so this is on the safe side.
+All stresses in N/mm². "At a mortise" counts only the wood left beside the mortises (including the axial-force eccentricity `N*(c0 - c_net)` of the asymmetric cut section). The glued tenons carry part of the load, so this is on the safe side.
 
 - The legs are the hardest-working parts, at the mortises for the low stretcher and the seat rails.
-- **Tension across the grain in the legs.** This is what would start a split along the leg. Averaged over a sphere of 3 mm radius it reaches 4.3 N/mm² beside the shared corner J01/J08 in S5b, and 4.0 N/mm² beside J09 in S2. The mean strength is 7.5 N/mm², the 5 % value 3.4 N/mm². A leg from a weak or slightly cracked piece can therefore split in S2 before the glue fails. Choose straight, sound wood for the rear legs.
-- The seat panel is hardly loaded: 3.4 N/mm² along the grain and 0.8 N/mm² across the grain in S3, away from its loose tenons.
-- Repeated load: the durability case D1 reaches 18 % of the bending strength. Wood stands about 40 % for tens of millions of cycles.
-- The model shows higher peaks at the sharp inner corners of the joints and at the foot edges. These peaks depend on the mesh. They are not used to judge strength here.
+- **Tension across the grain in the legs.** This is what would start a split along the leg. Averaged over a sphere of 3 mm radius it reaches 4.4 N/mm² beside J02 in S5a, 3.9 N/mm² beside J03 in S2, and 3.7 N/mm² beside J01 in S5b. The mean strength is 7.5 N/mm², the 5 % value 3.4 N/mm². Choose straight, sound wood (slope 1:20 or better) for all four legs.
+- **Seat Dominos (`H01`, D1 to D6) and the 5.9 mm ash seat lip.** Checked explicitly across all 10 load cases in `src/global_post.py` (`fea/global/members_h10.json`). Peak vertical shear on any single 8 x 40 beech Domino is **584 N** (case S3 front edge, Domino D6). Mean shear stress on the twin shear planes of the 5.9 mm ash lip above/below the slot is **1.98 N/mm²** (22 % of the 9.0 N/mm² 5th-percentile shear strength of ash), and slot bearing pressure is **1.06 N/mm²**. The six seat Dominos and seat lip are not critical.
+- The seat panel itself is lightly loaded away from the slots (about 3.4 N/mm² along the grain in S3).
+- Repeated load: the durability case D1 reaches 15 % of the bending strength. Wood stands about 40 % for tens of millions of cycles.
+- The model shows higher peaks at the sharp inner corners of the joints. These peaks depend on the mesh and are not used to judge strength here.
 
 ## 8. Stiffness, sway and vibration
 
-Movement of the back rail (solid model, perfect joints):
+Movement of the back rail (solid model, perfect joints, flat-cut feet):
 
-| Case | Movement of the back rail | Largest movement anywhere |
-|---|---|---|
-| U1 | 1.8 mm to the right | 1.8 mm |
-| U2 | 3.7 mm backwards | 4.6 mm |
-| S1 | 2.1 mm to the right | 2.2 mm |
-| S2 | 11.3 mm backwards | 14.6 mm |
-| S4 | 5.4 mm forwards | 7.3 mm |
-| S5a | 9.0 mm to the right | 9.9 mm |
-| S5b | 4.6 mm to the left | 9.2 mm |
+| Case | Movement of the back rail |
+|---|---|
+| U1 | 1.9 mm to the right |
+| U2 | 3.8 mm backwards |
+| S1 | 2.3 mm to the right |
+| S2 | 8.7 mm backwards |
+| S4 | 5.4 mm forwards |
+| S5a | 9.0 mm to the right |
+| S5b | 3.0 mm to the left |
 
-With softer joints the movement grows. At 1,000 N·m per radian the back moves 4.2 mm in U1 and 24 mm in S2 (beam model). The standard sets no limit for movement.
+With softer joints the movement grows. The standard sets no limit for movement.
 
 Stiffness with 800 N on the seat and all feet held:
 
 | Direction | Force per mm at seat height | Movement at the seat per 100 N | Movement at the back rail per 100 N |
 |---|---|---|---|
-| Sideways, towards the lean side | 90 N/mm | 1.1 mm | 1.3 mm |
-| Sideways, away from the lean side | 90 N/mm | 1.1 mm | 1.3 mm |
-| Forwards | 211 N/mm | 0.5 mm | 0.6 mm |
-| Backwards | 215 N/mm | 0.5 mm | 0.6 mm |
-| Twisting about the vertical axis | 184 N·m per degree | | |
+| Sideways, towards the lean side | 92 N/mm | 1.1 mm | 1.2 mm |
+| Sideways, away from the lean side | 103 N/mm | 1.0 mm | 1.1 mm |
+| Forwards | 205 N/mm | 0.5 mm | 0.6 mm |
+| Backwards | 207 N/mm | 0.5 mm | 0.6 mm |
+| Twisting about the vertical axis | 193 N·m per degree | | |
 
-The chair is less than half as stiff sideways as front to back, because the sides have low stretchers and the front and rear do not. This belongs to the design.
+The chair is about half as stiff sideways as front to back, because the sides have low stretchers and the front and rear do not. This belongs to the design.
 
-Lowest natural frequencies of the empty chair:
+Lowest natural frequencies of the empty chair (flat-cut feet):
 
 | | First | Second | Third |
 |---|---|---|---|
-| Standing, feet held, shoulders tight | 23 Hz (sideways) | 33 Hz (front to back) | 43 Hz (twisting) |
-| Standing, feet held, shoulders open | 20 Hz | 32 Hz | 40 Hz |
-| Hanging free, shoulders tight | 57 Hz | 84 Hz | 93 Hz |
-| Hanging free, shoulders open | 38 Hz | 52 Hz | 69 Hz |
+| Standing, feet held, shoulders tight | 33 Hz (sideways) | 37 Hz (front to back) | 53 Hz (twisting) |
+| Standing, feet held, shoulders open | 29 Hz | 35 Hz | 48 Hz |
+| Hanging free, shoulders tight | 57 Hz | 85 Hz | 93 Hz |
+| Hanging free, shoulders open | 38 Hz | 53 Hz | 69 Hz |
 
 "Shoulders open" means that only the glued tenons connect the parts. A finished chair that is hung on a cord and tapped should ring between these two sets of values. A first frequency below about 38 Hz would point to a loose joint. This is a suggestion, not a proven test.
 
@@ -251,8 +246,8 @@ The designer says that the leaning frame and the level seat form a triangle that
 | Model | Without the seat tie | With the seat tie | Gain |
 |---|---|---|---|
 | Beam model, joints of 3,000 N·m per radian (`src/triangle_test.py`) | 22.8 N/mm | 32.8 N/mm | 44 % |
-| Solid model, perfect glue, tight shoulders (`src/global_triangle.py`) | 33.2 N/mm | 36.0 N/mm | 9 % |
-| Solid model, shoulders open, only the glued tenons hold | 32.1 N/mm | 34.8 N/mm | 8 % |
+| Solid model, perfect glue, tight shoulders (`src/global_triangle.py`) | 33.7 N/mm | 36.6 N/mm | 8 % |
+| Solid model, shoulders open, only the glued tenons hold | 32.6 N/mm | 35.3 N/mm | 8 % |
 
 **The direction of the claim is right in every model: the seat makes the frame stiffer sideways. The 44 % is not a firm number.** Two things decide how large the gain is:
 
@@ -317,53 +312,50 @@ A time-stepping calculation (`src/impact.py`) on the beam model with the fitted 
 
 | Pad and foam, N/mm (assumed) | Peak force, N | Largest joint moment, first hit | When the feet land again | Highest use |
 |---|---|---|---|---|
-| 100 | 2,517 | 32 N·m | 4 N·m | 92 % (J03) |
-| **200 (base value)** | 3,120 | 43 N·m | 39 N·m | 129 % (J03) |
-| 500 | 3,806 | 72 N·m | 88 N·m | 279 % (J03) |
-| 1,000 | 4,571 | 93 N·m | 92 N·m | 286 % (J03) |
+| 100 | 2,518 | 31 N·m | 7 N·m | 101 % (J03) |
+| **200 (base value)** | 3,106 | 44 N·m | 40 N·m | 139 % (J03) |
+| 500 | 3,778 | 71 N·m | 82 N·m | 320 % (J03) |
+| 1,000 | 4,553 | 91 N·m | 91 N·m | 341 % (J03) |
 
-- At the second impact point the highest use is 118 % (100 mm behind the front edge, J01) and 103 % (80 mm from the lean-side edge of the seat, J03), both with the base value.
-- **This test is not shown to be passed.** With the base value J03 is above its mean strength. With a softer pad or softer joints it stays just below. The result depends on a pad stiffness that is not known.
+- At the second impact point the highest use is 123 % (100 mm behind the front edge, J01) and 116 % (80 mm from the lean-side edge of the seat, J03), both with the base value.
+- **This test is not shown to be passed.** With the base value J03 is above its mean strength. With softer joints (1,000 N·m per radian) the highest use with the base value is 120 % (J03).
 - The chair jumps after the hit. The landing on a perfectly hard floor is a worst case of the model.
 - Wood and glue are somewhat stronger for a few milliseconds (about 10 % for one second, more for less, `research/03_material_ash.md`, section 2.6). This reserve is not counted.
-- With joints as soft as in published tests (1,000 N·m per radian) the highest use with the base value is 92 % (J03).
 - Halving the time step changes the peak moment by 0.1 %.
 
 **A 110 kg person dropping onto the seat.** One mass (83 % of the body) on a spring and damper with values from seated-person vibration studies:
 
 | Free fall, mm | Peak force, N | Times body weight | Largest joint moment, N·m | Highest use of the mean strength |
 |---|---|---|---|---|
-| 5 | 1,439 to 1,797 | 1.3 to 1.7 | 19 to 22 (J02) | 59 to 61 % (J03) |
-| 10 | 1,758 to 2,099 | 1.6 to 1.9 | 25 to 26 (J02) | 71 to 81 % (J03) |
-| 25 | 2,536 to 2,759 | 2.4 to 2.6 | 35 to 40 (J02) | 97 to 124 % (J03) |
-| 50 | 3,460 to 3,648 | 3.2 to 3.4 | 43 to 56 (J02) | 122 to 172 % (J03) |
-| 100 | 4,780 to 5,001 | 4.4 to 4.6 | 65 to 78 (J02) | 194 to 240 % (J03) |
-| 200 | 6,648 to 6,892 | 6.2 to 6.4 | 100 to 109 (J02) | 300 to 336 % (J03) |
+| 5 | 1,467 to 1,806 | 1.4 to 1.7 | 20 to 22 (J02) | 66 to 69 % (J03) |
+| 10 | 1,751 to 2,088 | 1.6 to 1.9 | 26 to 27 (J02) | 79 to 90 % (J03) |
+| 25 | 2,526 to 2,769 | 2.3 to 2.6 | 34 to 40 (J02) | 111 to 138 % (J03) |
+| 50 | 3,459 to 3,621 | 3.2 to 3.4 | 45 to 55 (J02) | 139 to 191 % (J03) |
+| 100 | 4,779 to 4,943 | 4.4 to 4.6 | 66 to 77 (J02) | 205 to 267 % (J03) |
+| 200 | 6,646 to 6,821 | 6.2 to 6.3 | 99 to 108 (J02) | 325 to 375 % (J03) |
 
-The two numbers come from two assumptions about the damping of soft tissue at first touch. Published measurements give about 1.6 times body weight for sitting down hard ([BIFMA study](https://cdn.ymaws.com/www.bifma.org/resource/resmgr/standards_overview/measuring_humans_for_heavy_d.pdf), read only as a search summary). That matches a free fall of 5 to 10 mm here and uses 61 to 81 % of the strength. With soft joints (1,000 N·m per radian) a fall of 25 mm uses 63 % and a fall of 50 mm 92 %. A real person slows the fall with their legs. A free fall of 25 mm or more happens when someone lets go too early, stumbles into the chair, or when children jump on it. **Then a joint can break, J03 first.** The estimate is on the hard side: stiff joints, no reserve for the short duration, no help from the legs.
-
-For version 1 the same calculation gave 88 % for 25 mm and 107 % for 50 mm (first assumption; J01 and J03 about equal). J02, J01 and J04 gained by the change, J03 and J08 lost.
+The two numbers come from two assumptions about the damping of soft tissue at first touch. Published measurements give about 1.6 times body weight for sitting down hard ([BIFMA study](https://cdn.ymaws.com/www.bifma.org/resource/resmgr/standards_overview/measuring_humans_for_heavy_d.pdf), read only as a search summary). That matches a free fall of 5 to 10 mm here and uses 66 to 90 % of the strength. With soft joints (1,000 N·m per radian) a fall of 25 mm uses 83 % and a fall of 50 mm 120 %. A real person slows the fall with their legs. A free fall of 25 mm or more happens when someone lets go too early, stumbles into the chair, or when children jump on it. **Then a joint can break, J03 first.** The estimate is on the hard side: stiff joints, no reserve for the short duration, no help from the legs.
 
 ## 12. What the result depends on
 
-Beam model with random input, 2,000 simulated chairs (`src/sensitivity.py`). Joint strength varies by about 22 % around the estimated mean, joint stiffness from 1,000 to 11,500 N·m per radian (published range for single tenons times 1.4).
+Beam model with random input, 3,000 simulated chairs (`src/sensitivity.py`). Joint strength scatter is harmonized directly with `SD2` from `fea/joint/calibration.json` (total log-sigma ~0.34 including per-joint scatter), and joint stiffness runs from 1,000 to 11,500 N·m per radian.
 
 ![Spread of joint use](fig_global_montecarlo.png)
 
 ![Which input matters](fig_global_tornado.png)
 
-| Case | Largest joint moment, N·m: middle value (5 % to 95 %) | Share of chairs with an overloaded joint, **all joint forces** | The same, bending only | Movement of the back, mm |
+| Case | Largest joint moment, N·m: middle value (5 % to 95 %) | Share of chairs with an overloaded joint, **all joint forces** (solid only) | The same, bending only | Movement of the back, mm |
 |---|---|---|---|---|
-| S1 | 14 (11 to 17) | 0.5 % | 0.0 % | 2.9 (1.9 to 5.2) |
-| S2 | 59 (53 to 64) | **74 %** | 38.5 % | 15.3 (10.9 to 25.1) |
-| S3 | 21 (17 to 25) | 0.5 % | 0.0 % | 2.1 (1.4 to 3.7) |
-| S4 | 40 (32 to 44) | **30 %** | 3.1 % | 8.0 (5.7 to 14.4) |
-| S5a | 42 (27 to 52) | **25 %** | 5.1 % | 10.9 (8.0 to 16.2) |
-| S5b | 39 (34 to 42) | **30 %** | 44.4 % | 6.1 (4.2 to 10.1) |
-| D1, after 25,000 loads | 38 (35 to 42) | **79 %** | 40.5 % | 9.6 (6.9 to 15.7) |
-| D2, after 20,000 loads | 17 (10 to 21) | 12 % | 0.7 % | 2.2 (1.4 to 3.5) |
-| U1 | 12 (9 to 15) | 0.3 % | 0.0 % | 2.4 (1.6 to 4.2) |
-| U2 | 25 (21 to 29) | 1.6 % | 1.1 % | 5.3 (3.7 to 9.9) |
+| S1 | 14 (12 to 16) | 8.3 % (3.4 %) | 1.0 % | 3.3 (2.1 to 5.4) |
+| S2 | 45 (40 to 53) | **60.5 %** (58.2 %) | 45.8 % | 14.8 (9.4 to 29.5) |
+| S3 | 21 (19 to 24) | 12.4 % (3.9 %) | 2.7 % | 2.5 (1.6 to 4.0) |
+| S4 | 38 (31 to 43) | **34.7 %** (23.1 %) | 8.1 % | 10.2 (6.5 to 21.1) |
+| S5a | 34 (21 to 48) | **58.5 %** (33.1 %) | 20.8 % | 12.9 (9.0 to 18.8) |
+| S5b | 43 (41 to 45) | **67.1 %** (20.1 %) | 63.7 % | 5.4 (3.9 to 8.3) |
+| D1, after 25,000 loads | 30 (27 to 35) | **65.2 %** (63.7 %) | 10.1 % | 9.6 (6.1 to 18.9) |
+| D2, after 20,000 loads | 14 (7 to 20) | 10.9 % (10.8 %) | 0.3 % | 2.8 (1.7 to 4.6) |
+| U1 | 12 (9 to 16) | 3.7 % (1.5 %) | 0.2 % | 2.7 (1.7 to 4.5) |
+| U2 | 20 (17 to 24) | 6.4 % (5.3 %) | 3.0 % | 7.1 (4.4 to 13.9) |
 
 - **The column "all joint forces" counts.** The same 2,000 chairs were judged twice. "Bending only" compares the bending moment with the bending strength. "All joint forces" starts from the use with bending, pull, shear and twist together (the larger of the solid and the beam model, `joints.md`, section 8) and lets the bending part vary as in the random study. The part from pull, shear and twist is kept constant. This is a simplification.
 - The shares with all forces are higher, except in S5b. There the push of the rails into the post helps the corner J01/J08.
@@ -411,7 +403,7 @@ The board itself works harder where it is thinner than the wedge. By bending the
 - An angle error of 0.1 degrees in one joint locks up to 14 N·m into the frame if the glue-up is forced. The low stretchers and the side rails are the most sensitive (they are short and stiff). A dry fit must close without force. If a clamp is needed to close a shoulder, find the wrong part first.
 - With angle errors of 0.05 degrees (standard deviation) the lean of the finished chair varies by 0.05 degrees. This is invisible.
 - Rocking on a flat floor: gap of 0.5 mm or less in 95 % of chairs with a good jig, 0.9 mm with ordinary accuracy. See `stability.md`, section 7.
-- **Seat gap.** The seat is flat-sawn and grows 1.28 mm per 1 % of wood moisture. The 1.5 mm gaps front and rear, together 3.0 mm, are used up when the seat goes from 9 % to 11.3 % moisture. Each further 1 % would press the front and rear rails apart with about 1,460 N and load J08 with about 14 N·m (upper limit, no crushing or creep counted). In a heated flat this is not expected. In a damp unheated room it can happen.
+- **Seat gap.** The seat is flat-sawn and grows 1.27 mm per 1 % of wood moisture. Version 3 widens the front and rear gaps to **3.5 mm each** (7.0 mm total at 9 % moisture for European ash, or ~7 % for American white ash). The gaps stay open up to **14.5 % moisture** (~75 % summer RH), leaving at least 0.3 mm clear at the 14.0 % design maximum. If humidity rises above 14.5 % MC, each further 1 % presses the front and rear rails apart over the left-side seat/rail overlap with about 1,039 N and loads J08 with about 8.3 N·m (upper limit, no crushing or creep counted).
 
 ## 13. What this means for the build
 

@@ -4,57 +4,57 @@
    29.54,
    34.75
   ],
-  "seat_mass_kg": 2.563,
-  "mass_kg": 5.594,
+  "seat_mass_kg": 2.533,
+  "mass_kg": 5.543,
   "centre_of_gravity_mm": [
    2.5,
-   398.5,
-   -21.5
+   393.6,
+   -21.6
   ],
   "en1022_margin_Nm": {
-   "sideways, lean side": -12.6,
-   "corner, lean side": -3.3,
-   "sideways, other side": 69.8,
-   "corner, other side": 24.3,
+   "sideways, lean side": -12.1,
+   "corner, lean side": -3.1,
+   "sideways, other side": 88.0,
+   "corner, other side": 24.2,
    "forwards": 38.7,
-   "rearwards": 13.8
+   "rearwards": 13.4
   },
-  "limit_80kg_lean_side_mm": 133.6,
-  "limit_80kg_everyday_mm": 117.5,
-  "push_down_on_lean_side_edge_tips_empty_chair_N": 91.3,
-  "sideways_push_at_seat_tips_empty_chair_N": 16.2
+  "limit_80kg_lean_side_mm": 134.3,
+  "limit_80kg_everyday_mm": 118.9,
+  "push_down_on_lean_side_edge_tips_empty_chair_N": 91.8,
+  "sideways_push_at_seat_tips_empty_chair_N": 16.3
  },
  "even": {
   "seat_thickness_mm": [
    29.46,
    29.46
   ],
-  "seat_mass_kg": 2.354,
-  "mass_kg": 5.385,
+  "seat_mass_kg": 2.326,
+  "mass_kg": 5.336,
   "centre_of_gravity_mm": [
    0.3,
-   398.0,
-   -22.4
+   393.1,
+   -22.5
   ],
   "en1022_margin_Nm": {
-   "sideways, lean side": -12.7,
-   "corner, lean side": -3.5,
-   "sideways, other side": 69.2,
-   "corner, other side": 23.9,
+   "sideways, lean side": -12.2,
+   "corner, lean side": -3.3,
+   "sideways, other side": 87.3,
+   "corner, other side": 23.8,
    "forwards": 38.3,
-   "rearwards": 13.4
+   "rearwards": 13.0
   },
-  "limit_80kg_lean_side_mm": 133.4,
-  "limit_80kg_everyday_mm": 117.3,
-  "push_down_on_lean_side_edge_tips_empty_chair_N": 89.4,
-  "sideways_push_at_seat_tips_empty_chair_N": 15.8
+  "limit_80kg_lean_side_mm": 134.1,
+  "limit_80kg_everyday_mm": 118.7,
+  "push_down_on_lean_side_edge_tips_empty_chair_N": 89.9,
+  "sideways_push_at_seat_tips_empty_chair_N": 16.0
  },
  "difference": {
-  "mass_kg": -0.209,
+  "mass_kg": -0.207,
   "en1022_margin_Nm": {
    "sideways, lean side": -0.1,
    "corner, lean side": -0.2,
-   "sideways, other side": -0.6,
+   "sideways, other side": -0.7,
    "corner, other side": -0.4,
    "forwards": -0.4,
    "rearwards": -0.4
@@ -67,67 +67,67 @@
   ],
   "largest_moment_per_case": {
    "S1": {
-    "joint": "J02",
-    "wedge_Nm": 13.33,
-    "even_Nm": 13.32
+    "joint": "J01",
+    "wedge_Nm": 13.31,
+    "even_Nm": 13.29
    },
    "S2": {
     "joint": "J13",
-    "wedge_Nm": 53.67,
-    "even_Nm": 53.57
+    "wedge_Nm": 39.7,
+    "even_Nm": 39.69
    },
    "S3": {
-    "joint": "J02",
-    "wedge_Nm": 19.29,
-    "even_Nm": 19.27
+    "joint": "J01",
+    "wedge_Nm": 19.79,
+    "even_Nm": 19.72
    },
    "S4": {
     "joint": "J14",
-    "wedge_Nm": 37.11,
-    "even_Nm": 37.12
+    "wedge_Nm": 34.61,
+    "even_Nm": 34.6
    },
    "S5a": {
     "joint": "J02",
-    "wedge_Nm": 40.26,
-    "even_Nm": 40.32
+    "wedge_Nm": 32.08,
+    "even_Nm": 32.17
    },
    "S5b": {
     "joint": "J01",
-    "wedge_Nm": 36.2,
-    "even_Nm": 36.39
+    "wedge_Nm": 41.06,
+    "even_Nm": 41.21
    },
    "D1": {
     "joint": "J13",
-    "wedge_Nm": 35.79,
-    "even_Nm": 35.73
+    "wedge_Nm": 26.48,
+    "even_Nm": 26.47
    },
    "D2": {
     "joint": "J02",
-    "wedge_Nm": 15.77,
-    "even_Nm": 15.74
+    "wedge_Nm": 13.13,
+    "even_Nm": 13.12
    },
    "U1": {
-    "joint": "J02",
-    "wedge_Nm": 11.07,
-    "even_Nm": 11.05
+    "joint": "J01",
+    "wedge_Nm": 11.05,
+    "even_Nm": 11.03
    },
    "U2": {
     "joint": "J09",
-    "wedge_Nm": 23.94,
-    "even_Nm": 24.21
+    "wedge_Nm": 17.69,
+    "even_Nm": 17.94
    }
   },
   "largest_change_Nm": {
-   "joint": "J07",
-   "case": "S2",
-   "Nm": 0.41
+   "joint": "J09",
+   "case": "S5b",
+   "Nm": 0.25
   },
   "largest_change_percent_above_5Nm": {
-   "joint": "J07",
-   "case": "S5a",
-   "percent": 4.8,
-   "wedge_Nm": 6.2,
-   "even_Nm": 6.5
+   "joint": "J09",
+   "case": "S5b",
+   "percent": 4.0,
+   "wedge_Nm": 6.17,
+   "even_Nm": 6.42
   },
   "note": "seat as a strip grid of the mean thickness; weight of the seat not counted; the solid model was not run with the even seat"
  }

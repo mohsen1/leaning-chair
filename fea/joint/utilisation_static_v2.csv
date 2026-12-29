@@ -1,141 +1,141 @@
 case,joint,end,util_mean,util_p05,util_mean_frame_forces,util_mean_solid_forces,util_version1_mean,M_strong_frame_Nm,T_frame_Nm,N_frame,Vy_frame,method
-S1 seat static 1300,J01,P05L,0.453,0.798,0.436,0.453,0.633,15.07,0.04,-160,74,"larger of frame and solid forces, all end forces"
-S1 seat static 1300,J02,P05R,0.273,0.481,0.175,0.273,0.255,-9.97,-0.04,-160,-74,"larger of frame and solid forces, all end forces"
-S1 seat static 1300,J03,P06L,0.498,0.878,0.498,0.491,0.426,9.49,-0.19,-146,53,"larger of frame and solid forces, all end forces"
-S1 seat static 1300,J04,P06R,0.215,0.379,0.154,0.215,0.217,-8.64,0.19,-146,-53,"larger of frame and solid forces, all end forces"
-S1 seat static 1300,J05,P07L,0.08,0.141,0.08,,0.104,3.41,-0.04,-12,22,version 1 use scaled by strength
-S1 seat static 1300,J06,P07R,0.074,0.13,0.074,,0.104,-4.15,0.04,-12,-22,version 1 use scaled by strength
-S1 seat static 1300,J07,P08r,0.498,0.878,0.498,0.491,0.426,-4.97,4.78,-67,-286,"larger of frame and solid forces, all end forces"
-S1 seat static 1300,J08,P08f,0.453,0.798,0.436,0.453,0.633,-4.84,3.87,-68,-291,"larger of frame and solid forces, all end forces"
-S1 seat static 1300,J09,P09r,0.25,0.44,0.238,0.25,0.399,-5.6,-5.16,-73,-336,"larger of frame and solid forces, all end forces"
-S1 seat static 1300,J10,P09f,0.405,0.713,0.405,0.3,0.525,-5.49,-5.4,-72,-368,"larger of frame and solid forces, all end forces"
-S1 seat static 1300,J11,P10r,0.048,0.085,0.048,,0.068,-0.32,0.44,62,0,version 1 use scaled by strength
-S1 seat static 1300,J12,P10f,0.035,0.061,0.035,,0.049,-0.21,-0.44,62,0,version 1 use scaled by strength
-S1 seat static 1300,J13,P11r,0.053,0.093,0.025,0.053,0.035,-0.44,-0.01,78,-1,"larger of frame and solid forces, all end forces"
-S1 seat static 1300,J14,P11f,0.058,0.102,0.021,0.058,0.03,-0.23,0.01,78,1,"larger of frame and solid forces, all end forces"
-S3 front edge 1300,J01,P05L,0.5,0.881,0.5,0.452,0.785,20.85,-0.02,-224,103,"larger of frame and solid forces, all end forces"
-S3 front edge 1300,J02,P05R,0.404,0.712,0.19,0.404,0.278,-14.2,0.02,-224,-103,"larger of frame and solid forces, all end forces"
-S3 front edge 1300,J03,P06L,0.374,0.659,0.374,0.265,0.32,5.89,-0.22,-88,32,"larger of frame and solid forces, all end forces"
-S3 front edge 1300,J04,P06R,0.121,0.212,0.096,0.121,0.136,-4.97,0.22,-88,-32,"larger of frame and solid forces, all end forces"
-S3 front edge 1300,J05,P07L,0.047,0.083,0.047,,0.061,1.96,-0.09,-10,13,version 1 use scaled by strength
-S3 front edge 1300,J06,P07R,0.049,0.086,0.049,,0.069,-2.57,0.09,-10,-13,version 1 use scaled by strength
-S3 front edge 1300,J07,P08r,0.374,0.659,0.374,0.265,0.32,-4.96,4.04,-55,-128,"larger of frame and solid forces, all end forces"
-S3 front edge 1300,J08,P08f,0.5,0.881,0.5,0.452,0.785,-2.92,4.59,-63,-448,"larger of frame and solid forces, all end forces"
-S3 front edge 1300,J09,P09r,0.234,0.413,0.234,0.165,0.331,-5.71,-2.86,-71,-147,"larger of frame and solid forces, all end forces"
-S3 front edge 1300,J10,P09f,0.502,0.885,0.502,0.305,0.651,-3.33,-7.71,-63,-557,"larger of frame and solid forces, all end forces"
-S3 front edge 1300,J11,P10r,0.114,0.201,0.114,,0.161,-1.65,1.55,55,-8,version 1 use scaled by strength
-S3 front edge 1300,J12,P10f,0.081,0.143,0.081,,0.115,1.18,-1.55,55,8,version 1 use scaled by strength
-S3 front edge 1300,J13,P11r,0.092,0.162,0.081,0.092,0.115,-2.1,0.94,71,-11,"larger of frame and solid forces, all end forces"
-S3 front edge 1300,J14,P11f,0.133,0.234,0.083,0.133,0.117,1.49,-0.94,71,11,"larger of frame and solid forces, all end forces"
-S5a sideways 300 to lean +1000,J01,P05L,0.579,1.02,0.528,0.579,0.78,10.4,0.2,-688,127,"larger of frame and solid forces, all end forces"
-S5a sideways 300 to lean +1000,J02,P05R,0.845,1.487,0.414,0.845,0.572,-32.9,-0.2,-688,-127,"larger of frame and solid forces, all end forces"
-S5a sideways 300 to lean +1000,J03,P06L,0.751,1.322,0.469,0.751,0.401,14.22,0.0,-576,117,"larger of frame and solid forces, all end forces"
-S5a sideways 300 to lean +1000,J04,P06R,0.611,1.076,0.327,0.611,0.446,-25.49,-0.0,-576,-117,"larger of frame and solid forces, all end forces"
-S5a sideways 300 to lean +1000,J05,P07L,0.252,0.443,0.252,,0.326,10.26,0.06,57,50,version 1 use scaled by strength
-S5a sideways 300 to lean +1000,J06,P07R,0.14,0.247,0.14,,0.198,-6.84,-0.06,57,-50,version 1 use scaled by strength
-S5a sideways 300 to lean +1000,J07,P08r,0.751,1.322,0.469,0.751,0.401,-4.06,3.26,-62,-213,"larger of frame and solid forces, all end forces"
-S5a sideways 300 to lean +1000,J08,P08f,0.579,1.02,0.528,0.579,0.78,-4.45,4.09,-68,-225,"larger of frame and solid forces, all end forces"
-S5a sideways 300 to lean +1000,J09,P09r,0.204,0.359,0.202,0.204,0.285,-3.8,-2.33,-45,-238,"larger of frame and solid forces, all end forces"
-S5a sideways 300 to lean +1000,J10,P09f,0.46,0.81,0.46,0.239,0.596,-3.08,-5.08,-39,-256,"larger of frame and solid forces, all end forces"
-S5a sideways 300 to lean +1000,J11,P10r,0.048,0.085,0.048,,0.068,-0.06,-0.22,52,1,version 1 use scaled by strength
-S5a sideways 300 to lean +1000,J12,P10f,0.069,0.121,0.069,,0.097,-0.38,0.22,52,-1,version 1 use scaled by strength
-S5a sideways 300 to lean +1000,J13,P11r,0.109,0.192,0.05,0.109,0.071,-0.61,0.89,54,-2,"larger of frame and solid forces, all end forces"
-S5a sideways 300 to lean +1000,J14,P11f,0.116,0.204,0.084,0.116,0.118,0.13,-0.89,54,2,"larger of frame and solid forces, all end forces"
-D1 durability 1000+300,J01,P05L,0.65,1.145,0.65,0.269,0.705,7.48,-1.38,-1,28,"larger of frame and solid forces, all end forces"
-D1 durability 1000+300,J02,P05R,0.117,0.206,0.117,0.109,0.171,-2.04,1.38,-1,-28,"larger of frame and solid forces, all end forces"
-D1 durability 1000+300,J03,P06L,0.72,1.269,0.552,0.72,0.713,10.96,-1.08,-204,66,"larger of frame and solid forces, all end forces"
-D1 durability 1000+300,J04,P06R,0.325,0.572,0.241,0.325,0.34,-11.39,1.08,-204,-66,"larger of frame and solid forces, all end forces"
-D1 durability 1000+300,J05,P07L,0.179,0.315,0.179,,0.232,4.55,-0.28,-5,28,version 1 use scaled by strength
-D1 durability 1000+300,J06,P07R,0.127,0.223,0.127,,0.179,-4.88,0.28,-5,-28,version 1 use scaled by strength
-D1 durability 1000+300,J07,P08r,0.72,1.269,0.552,0.72,0.713,-23.24,2.73,202,-318,"larger of frame and solid forces, all end forces"
-D1 durability 1000+300,J08,P08f,0.65,1.145,0.65,0.269,0.705,10.86,4.03,163,-132,"larger of frame and solid forces, all end forces"
-D1 durability 1000+300,J09,P09r,0.655,1.153,0.655,0.653,0.95,-31.07,-4.99,258,-402,"larger of frame and solid forces, all end forces"
-D1 durability 1000+300,J10,P09f,0.442,0.779,0.442,0.267,0.569,19.77,-3.03,297,-133,"larger of frame and solid forces, all end forces"
-D1 durability 1000+300,J11,P10r,0.219,0.387,0.219,,0.31,-14.62,-0.96,-149,-83,version 1 use scaled by strength
-D1 durability 1000+300,J12,P10f,0.21,0.37,0.21,,0.297,13.69,0.96,-149,83,version 1 use scaled by strength
-D1 durability 1000+300,J13,P11r,0.501,0.882,0.476,0.501,0.641,-30.26,-1.76,-309,-161,"larger of frame and solid forces, all end forces"
-D1 durability 1000+300,J14,P11f,0.373,0.657,0.373,0.352,0.527,24.49,1.76,-309,161,"larger of frame and solid forces, all end forces"
-U1 seated 110 kg centred,J01,P05L,0.376,0.662,0.362,0.376,0.525,12.51,0.03,-133,61,"larger of frame and solid forces, all end forces"
-U1 seated 110 kg centred,J02,P05R,0.227,0.399,0.145,0.227,0.212,-8.27,-0.03,-133,-61,"larger of frame and solid forces, all end forces"
-U1 seated 110 kg centred,J03,P06L,0.408,0.718,0.295,0.408,0.354,7.87,-0.16,-121,44,"larger of frame and solid forces, all end forces"
-U1 seated 110 kg centred,J04,P06R,0.179,0.315,0.127,0.179,0.18,-7.17,0.16,-121,-44,"larger of frame and solid forces, all end forces"
-U1 seated 110 kg centred,J05,P07L,0.066,0.117,0.066,,0.086,2.83,-0.03,-10,18,version 1 use scaled by strength
-U1 seated 110 kg centred,J06,P07R,0.061,0.107,0.061,,0.086,-3.45,0.03,-10,-18,version 1 use scaled by strength
-U1 seated 110 kg centred,J07,P08r,0.408,0.718,0.295,0.408,0.354,-4.13,3.96,-55,-237,"larger of frame and solid forces, all end forces"
-U1 seated 110 kg centred,J08,P08f,0.376,0.662,0.362,0.376,0.525,-4.01,3.21,-56,-241,"larger of frame and solid forces, all end forces"
-U1 seated 110 kg centred,J09,P09r,0.234,0.413,0.234,0.207,0.331,-4.65,-4.28,-61,-279,"larger of frame and solid forces, all end forces"
-U1 seated 110 kg centred,J10,P09f,0.336,0.591,0.336,0.249,0.435,-4.56,-4.48,-60,-305,"larger of frame and solid forces, all end forces"
-U1 seated 110 kg centred,J11,P10r,0.04,0.07,0.04,,0.056,-0.27,0.37,52,0,version 1 use scaled by strength
-U1 seated 110 kg centred,J12,P10f,0.029,0.051,0.029,,0.041,-0.18,-0.37,52,0,version 1 use scaled by strength
-U1 seated 110 kg centred,J13,P11r,0.044,0.077,0.021,0.044,0.029,-0.37,-0.01,64,-1,"larger of frame and solid forces, all end forces"
-U1 seated 110 kg centred,J14,P11f,0.048,0.085,0.018,0.048,0.025,-0.19,0.01,64,1,"larger of frame and solid forces, all end forces"
-S2 seat+back static,J01,P05L,0.984,1.733,0.984,0.424,1.059,10.26,-2.25,-6,40,"larger of frame and solid forces, all end forces"
-S2 seat+back static,J02,P05R,0.286,0.504,0.184,0.286,0.268,-3.18,2.25,-6,-40,"larger of frame and solid forces, all end forces"
-S2 seat+back static,J03,P06L,1.075,1.893,0.822,1.075,1.063,16.03,-1.79,-294,96,"larger of frame and solid forces, all end forces"
-S2 seat+back static,J04,P06R,0.477,0.84,0.24,0.477,0.339,-16.44,1.79,-294,-96,"larger of frame and solid forces, all end forces"
-S2 seat+back static,J05,P07L,0.268,0.472,0.268,,0.347,6.56,-0.55,-9,40,version 1 use scaled by strength
-S2 seat+back static,J06,P07R,0.193,0.34,0.193,,0.273,-7.12,0.55,-9,-40,version 1 use scaled by strength
-S2 seat+back static,J07,P08r,1.075,1.893,0.822,1.075,1.063,-34.85,3.8,307,-481,"larger of frame and solid forces, all end forces"
-S2 seat+back static,J08,P08f,0.984,1.733,0.984,0.424,1.059,16.61,5.98,249,-170,"larger of frame and solid forces, all end forces"
-S2 seat+back static,J09,P09r,0.97,1.709,0.97,0.962,1.401,-46.21,-7.28,388,-575,"larger of frame and solid forces, all end forces"
-S2 seat+back static,J10,P09f,0.658,1.158,0.658,0.403,0.846,29.71,-4.36,445,-201,"larger of frame and solid forces, all end forces"
-S2 seat+back static,J11,P10r,0.336,0.592,0.336,,0.475,-21.98,-1.72,-227,-125,version 1 use scaled by strength
-S2 seat+back static,J12,P10f,0.324,0.57,0.324,,0.457,20.6,1.72,-227,125,version 1 use scaled by strength
-S2 seat+back static,J13,P11r,0.754,1.329,0.714,0.754,0.955,-45.28,-2.7,-465,-241,"larger of frame and solid forces, all end forces"
-S2 seat+back static,J14,P11f,0.56,0.986,0.56,0.528,0.791,36.65,2.7,-465,241,"larger of frame and solid forces, all end forces"
-S4 leg forward 400+1000,J01,P05L,0.87,1.532,0.87,0.728,0.843,15.48,0.85,-218,83,"larger of frame and solid forces, all end forces"
-S4 leg forward 400+1000,J02,P05R,0.373,0.658,0.179,0.373,0.262,-12.73,-0.85,-218,-83,"larger of frame and solid forces, all end forces"
-S4 leg forward 400+1000,J03,P06L,0.264,0.465,0.226,0.264,0.353,3.52,0.54,-66,16,"larger of frame and solid forces, all end forces"
-S4 leg forward 400+1000,J04,P06R,0.187,0.33,0.136,0.187,0.192,-1.78,-0.54,-66,-16,"larger of frame and solid forces, all end forces"
-S4 leg forward 400+1000,J05,P07L,0.035,0.063,0.035,,0.046,0.53,0.33,-15,6,version 1 use scaled by strength
-S4 leg forward 400+1000,J06,P07R,0.04,0.07,0.04,,0.056,-1.44,-0.33,-15,-6,version 1 use scaled by strength
-S4 leg forward 400+1000,J07,P08r,0.264,0.465,0.226,0.264,0.353,9.9,4.42,-46,-155,"larger of frame and solid forces, all end forces"
-S4 leg forward 400+1000,J08,P08f,0.87,1.532,0.87,0.728,0.843,-16.15,2.08,-11,-278,"larger of frame and solid forces, all end forces"
-S4 leg forward 400+1000,J09,P09r,0.25,0.44,0.25,0.156,0.353,13.96,-3.15,118,-149,"larger of frame and solid forces, all end forces"
-S4 leg forward 400+1000,J10,P09f,0.646,1.137,0.646,0.478,0.905,-21.38,-5.13,84,-403,"larger of frame and solid forces, all end forces"
-S4 leg forward 400+1000,J11,P10r,0.228,0.402,0.228,,0.322,14.17,1.32,-145,98,version 1 use scaled by strength
-S4 leg forward 400+1000,J12,P10f,0.293,0.516,0.293,,0.414,-19.09,-1.32,-145,-98,version 1 use scaled by strength
-S4 leg forward 400+1000,J13,P11r,0.347,0.61,0.314,0.347,0.444,20.94,1.35,-324,147,"larger of frame and solid forces, all end forces"
-S4 leg forward 400+1000,J14,P11f,0.541,0.953,0.424,0.541,0.599,-29.01,-1.35,-324,-147,"larger of frame and solid forces, all end forces"
-S5b sideways 300 away +1000,J01,P05L,0.866,1.525,0.866,0.801,1.024,-35.11,0.36,-98,-107,"larger of frame and solid forces, all end forces"
-S5b sideways 300 away +1000,J02,P05R,0.148,0.261,0.065,0.148,0.095,1.42,-0.36,-98,107,"larger of frame and solid forces, all end forces"
-S5b sideways 300 away +1000,J03,P06L,0.773,1.361,0.679,0.773,0.578,-17.49,0.22,-34,-65,"larger of frame and solid forces, all end forces"
-S5b sideways 300 away +1000,J04,P06R,0.097,0.171,0.097,0.08,0.137,4.61,-0.22,-34,65,"larger of frame and solid forces, all end forces"
-S5b sideways 300 away +1000,J05,P07L,0.096,0.17,0.096,,0.125,-2.62,0.26,79,-30,version 1 use scaled by strength
-S5b sideways 300 away +1000,J06,P07R,0.151,0.266,0.151,,0.213,7.56,-0.26,79,30,version 1 use scaled by strength
-S5b sideways 300 away +1000,J07,P08r,0.773,1.361,0.679,0.773,0.578,-2.71,1.1,-40,-168,"larger of frame and solid forces, all end forces"
-S5b sideways 300 away +1000,J08,P08f,0.866,1.525,0.866,0.801,1.024,-3.17,4.53,-41,-207,"larger of frame and solid forces, all end forces"
-S5b sideways 300 away +1000,J09,P09r,0.22,0.387,0.217,0.22,0.306,-5.86,-3.47,-71,-336,"larger of frame and solid forces, all end forces"
-S5b sideways 300 away +1000,J10,P09f,0.404,0.711,0.404,0.28,0.523,-5.21,-5.67,-70,-326,"larger of frame and solid forces, all end forces"
-S5b sideways 300 away +1000,J11,P10r,0.075,0.132,0.075,,0.106,-0.16,-1.26,42,0,version 1 use scaled by strength
-S5b sideways 300 away +1000,J12,P10f,0.067,0.118,0.067,,0.095,-0.21,1.26,42,0,version 1 use scaled by strength
-S5b sideways 300 away +1000,J13,P11r,0.11,0.194,0.067,0.11,0.094,-0.49,0.87,69,-1,"larger of frame and solid forces, all end forces"
-S5b sideways 300 away +1000,J14,P11f,0.109,0.192,0.059,0.109,0.083,-0.09,-0.87,69,1,"larger of frame and solid forces, all end forces"
-D2 durability front corner 800 (lean side),J01,P05L,0.165,0.291,0.1,0.165,0.231,3.69,-0.16,-194,44,"larger of frame and solid forces, all end forces"
-D2 durability front corner 800 (lean side),J02,P05R,0.318,0.56,0.184,0.318,0.268,-11.12,0.16,-194,-44,"larger of frame and solid forces, all end forces"
-D2 durability front corner 800 (lean side),J03,P06L,0.116,0.204,0.116,0.09,0.099,1.56,-0.17,-62,14,"larger of frame and solid forces, all end forces"
-D2 durability front corner 800 (lean side),J04,P06R,0.121,0.213,0.06,0.121,0.085,-3.08,0.17,-62,-14,"larger of frame and solid forces, all end forces"
-D2 durability front corner 800 (lean side),J05,P07L,0.029,0.05,0.029,,0.037,1.12,-0.06,7,5,version 1 use scaled by strength
-D2 durability front corner 800 (lean side),J06,P07R,0.017,0.03,0.017,,0.024,-0.7,0.06,7,-5,version 1 use scaled by strength
-D2 durability front corner 800 (lean side),J07,P08r,0.095,0.167,0.095,0.09,0.081,-1.2,0.48,-11,-17,"larger of frame and solid forces, all end forces"
-D2 durability front corner 800 (lean side),J08,P08f,0.165,0.291,0.1,0.165,0.231,-0.51,1.19,-16,-94,"larger of frame and solid forces, all end forces"
-D2 durability front corner 800 (lean side),J09,P09r,0.215,0.379,0.215,0.149,0.304,-5.28,-2.64,-66,-153,"larger of frame and solid forces, all end forces"
-D2 durability front corner 800 (lean side),J10,P09f,0.502,0.883,0.502,0.284,0.65,-3.25,-7.51,-61,-524,"larger of frame and solid forces, all end forces"
-D2 durability front corner 800 (lean side),J11,P10r,0.019,0.034,0.019,,0.027,-0.46,0.12,11,-2,version 1 use scaled by strength
-D2 durability front corner 800 (lean side),J12,P10f,0.022,0.039,0.022,,0.031,0.36,-0.12,11,2,version 1 use scaled by strength
-D2 durability front corner 800 (lean side),J13,P11r,0.086,0.152,0.084,0.086,0.118,-1.85,1.03,66,-9,"larger of frame and solid forces, all end forces"
-D2 durability front corner 800 (lean side),J14,P11f,0.125,0.22,0.082,0.125,0.116,1.27,-1.03,66,9,"larger of frame and solid forces, all end forces"
-"U2 seated 110 kg, 60 mm to lean side, leaning back",J01,P05L,0.335,0.59,0.335,0.136,0.366,3.43,-0.62,-45,20,"larger of frame and solid forces, all end forces"
-"U2 seated 110 kg, 60 mm to lean side, leaning back",J02,P05R,0.119,0.21,0.094,0.119,0.138,-3.42,0.62,-45,-20,"larger of frame and solid forces, all end forces"
-"U2 seated 110 kg, 60 mm to lean side, leaning back",J03,P06L,0.493,0.869,0.346,0.493,0.396,7.58,-0.44,-183,52,"larger of frame and solid forces, all end forces"
-"U2 seated 110 kg, 60 mm to lean side, leaning back",J04,P06R,0.276,0.487,0.185,0.276,0.261,-10.06,0.44,-183,-52,"larger of frame and solid forces, all end forces"
-"U2 seated 110 kg, 60 mm to lean side, leaning back",J05,P07L,0.13,0.228,0.13,,0.168,3.9,0.03,8,21,version 1 use scaled by strength
-"U2 seated 110 kg, 60 mm to lean side, leaning back",J06,P07R,0.076,0.135,0.076,,0.108,-3.4,-0.03,8,-21,version 1 use scaled by strength
-"U2 seated 110 kg, 60 mm to lean side, leaning back",J07,P08r,0.493,0.869,0.346,0.493,0.396,-12.88,1.57,112,-185,"larger of frame and solid forces, all end forces"
-"U2 seated 110 kg, 60 mm to lean side, leaning back",J08,P08f,0.335,0.59,0.335,0.136,0.366,5.91,2.19,90,-66,"larger of frame and solid forces, all end forces"
-"U2 seated 110 kg, 60 mm to lean side, leaning back",J09,P09r,0.513,0.904,0.513,0.496,0.759,-20.55,-5.78,113,-456,"larger of frame and solid forces, all end forces"
-"U2 seated 110 kg, 60 mm to lean side, leaning back",J10,P09f,0.291,0.512,0.291,0.082,0.377,8.5,-4.01,136,-196,"larger of frame and solid forces, all end forces"
-"U2 seated 110 kg, 60 mm to lean side, leaning back",J11,P10r,0.154,0.272,0.154,,0.218,-8.08,-0.55,-83,-46,version 1 use scaled by strength
-"U2 seated 110 kg, 60 mm to lean side, leaning back",J12,P10f,0.159,0.279,0.159,,0.224,7.54,0.55,-83,46,version 1 use scaled by strength
-"U2 seated 110 kg, 60 mm to lean side, leaning back",J13,P11r,0.275,0.485,0.26,0.275,0.367,-17.23,-1.02,-142,-91,"larger of frame and solid forces, all end forces"
-"U2 seated 110 kg, 60 mm to lean side, leaning back",J14,P11f,0.211,0.372,0.211,0.177,0.298,13.63,1.02,-142,91,"larger of frame and solid forces, all end forces"
+S1 seat static 1300,J01,P05L,0.577,1.015,0.577,0.473,0.633,15.07,0.04,-160,74,"larger of frame and solid forces, all end forces"
+S1 seat static 1300,J02,P05R,0.284,0.499,0.184,0.284,0.255,-9.97,-0.04,-160,-74,"larger of frame and solid forces, all end forces"
+S1 seat static 1300,J03,P06L,0.534,0.94,0.534,0.491,0.426,9.49,-0.19,-146,53,"larger of frame and solid forces, all end forces"
+S1 seat static 1300,J04,P06R,0.223,0.393,0.162,0.223,0.217,-8.64,0.19,-146,-53,"larger of frame and solid forces, all end forces"
+S1 seat static 1300,J05,P07L,0.097,0.17,0.097,,0.104,3.41,-0.04,-12,22,version 1 use scaled by strength
+S1 seat static 1300,J06,P07R,0.078,0.137,0.078,,0.104,-4.15,0.04,-12,-22,version 1 use scaled by strength
+S1 seat static 1300,J07,P08r,0.534,0.94,0.534,0.491,0.426,-4.97,4.78,-67,-286,"larger of frame and solid forces, all end forces"
+S1 seat static 1300,J08,P08f,0.577,1.015,0.577,0.473,0.633,-4.84,3.87,-68,-291,"larger of frame and solid forces, all end forces"
+S1 seat static 1300,J09,P09r,0.268,0.471,0.245,0.268,0.399,-5.6,-5.16,-73,-336,"larger of frame and solid forces, all end forces"
+S1 seat static 1300,J10,P09f,0.488,0.86,0.488,0.334,0.525,-5.49,-5.4,-72,-368,"larger of frame and solid forces, all end forces"
+S1 seat static 1300,J11,P10r,0.051,0.09,0.051,,0.068,-0.32,0.44,62,0,version 1 use scaled by strength
+S1 seat static 1300,J12,P10f,0.037,0.065,0.037,,0.049,-0.21,-0.44,62,0,version 1 use scaled by strength
+S1 seat static 1300,J13,P11r,0.054,0.095,0.026,0.054,0.035,-0.44,-0.01,78,-1,"larger of frame and solid forces, all end forces"
+S1 seat static 1300,J14,P11f,0.061,0.107,0.022,0.061,0.03,-0.23,0.01,78,1,"larger of frame and solid forces, all end forces"
+S3 front edge 1300,J01,P05L,0.629,1.108,0.629,0.492,0.785,20.85,-0.02,-224,103,"larger of frame and solid forces, all end forces"
+S3 front edge 1300,J02,P05R,0.417,0.735,0.201,0.417,0.278,-14.2,0.02,-224,-103,"larger of frame and solid forces, all end forces"
+S3 front edge 1300,J03,P06L,0.266,0.468,0.266,0.264,0.32,5.89,-0.22,-88,32,"larger of frame and solid forces, all end forces"
+S3 front edge 1300,J04,P06R,0.124,0.218,0.102,0.124,0.136,-4.97,0.22,-88,-32,"larger of frame and solid forces, all end forces"
+S3 front edge 1300,J05,P07L,0.057,0.1,0.057,,0.061,1.96,-0.09,-10,13,version 1 use scaled by strength
+S3 front edge 1300,J06,P07R,0.052,0.091,0.052,,0.069,-2.57,0.09,-10,-13,version 1 use scaled by strength
+S3 front edge 1300,J07,P08r,0.266,0.468,0.266,0.264,0.32,-4.96,4.04,-55,-128,"larger of frame and solid forces, all end forces"
+S3 front edge 1300,J08,P08f,0.629,1.108,0.629,0.492,0.785,-2.92,4.59,-63,-448,"larger of frame and solid forces, all end forces"
+S3 front edge 1300,J09,P09r,0.247,0.436,0.247,0.17,0.331,-5.71,-2.86,-71,-147,"larger of frame and solid forces, all end forces"
+S3 front edge 1300,J10,P09f,0.606,1.067,0.606,0.482,0.651,-3.33,-7.71,-63,-557,"larger of frame and solid forces, all end forces"
+S3 front edge 1300,J11,P10r,0.12,0.212,0.12,,0.161,-1.65,1.55,55,-8,version 1 use scaled by strength
+S3 front edge 1300,J12,P10f,0.086,0.151,0.086,,0.115,1.18,-1.55,55,8,version 1 use scaled by strength
+S3 front edge 1300,J13,P11r,0.103,0.182,0.086,0.103,0.115,-2.1,0.94,71,-11,"larger of frame and solid forces, all end forces"
+S3 front edge 1300,J14,P11f,0.141,0.248,0.087,0.141,0.117,1.49,-0.94,71,11,"larger of frame and solid forces, all end forces"
+S5a sideways 300 to lean +1000,J01,P05L,0.955,1.682,0.955,0.61,0.78,10.4,0.2,-688,127,"larger of frame and solid forces, all end forces"
+S5a sideways 300 to lean +1000,J02,P05R,0.839,1.477,0.81,0.839,0.572,-32.9,-0.2,-688,-127,"larger of frame and solid forces, all end forces"
+S5a sideways 300 to lean +1000,J03,P06L,1.024,1.804,1.024,0.743,0.401,14.22,0.0,-576,117,"larger of frame and solid forces, all end forces"
+S5a sideways 300 to lean +1000,J04,P06R,0.658,1.158,0.658,0.613,0.446,-25.49,-0.0,-576,-117,"larger of frame and solid forces, all end forces"
+S5a sideways 300 to lean +1000,J05,P07L,0.303,0.534,0.303,,0.326,10.26,0.06,57,50,version 1 use scaled by strength
+S5a sideways 300 to lean +1000,J06,P07R,0.148,0.261,0.148,,0.198,-6.84,-0.06,57,-50,version 1 use scaled by strength
+S5a sideways 300 to lean +1000,J07,P08r,1.024,1.804,1.024,0.743,0.401,-4.06,3.26,-62,-213,"larger of frame and solid forces, all end forces"
+S5a sideways 300 to lean +1000,J08,P08f,0.955,1.682,0.955,0.61,0.78,-4.45,4.09,-68,-225,"larger of frame and solid forces, all end forces"
+S5a sideways 300 to lean +1000,J09,P09r,0.239,0.421,0.213,0.239,0.285,-3.8,-2.33,-45,-238,"larger of frame and solid forces, all end forces"
+S5a sideways 300 to lean +1000,J10,P09f,0.554,0.976,0.554,0.47,0.596,-3.08,-5.08,-39,-256,"larger of frame and solid forces, all end forces"
+S5a sideways 300 to lean +1000,J11,P10r,0.051,0.09,0.051,,0.068,-0.06,-0.22,52,1,version 1 use scaled by strength
+S5a sideways 300 to lean +1000,J12,P10f,0.073,0.128,0.073,,0.097,-0.38,0.22,52,-1,version 1 use scaled by strength
+S5a sideways 300 to lean +1000,J13,P11r,0.1,0.176,0.053,0.1,0.071,-0.61,0.89,54,-2,"larger of frame and solid forces, all end forces"
+S5a sideways 300 to lean +1000,J14,P11f,0.114,0.201,0.088,0.114,0.118,0.13,-0.89,54,2,"larger of frame and solid forces, all end forces"
+D1 durability 1000+300,J01,P05L,0.336,0.593,0.223,0.336,0.705,7.48,-1.38,-1,28,"larger of frame and solid forces, all end forces"
+D1 durability 1000+300,J02,P05R,0.149,0.262,0.124,0.149,0.171,-2.04,1.38,-1,-28,"larger of frame and solid forces, all end forces"
+D1 durability 1000+300,J03,P06L,0.733,1.291,0.733,0.725,0.713,10.96,-1.08,-204,66,"larger of frame and solid forces, all end forces"
+D1 durability 1000+300,J04,P06R,0.32,0.564,0.254,0.32,0.34,-11.39,1.08,-204,-66,"larger of frame and solid forces, all end forces"
+D1 durability 1000+300,J05,P07L,0.216,0.38,0.216,,0.232,4.55,-0.28,-5,28,version 1 use scaled by strength
+D1 durability 1000+300,J06,P07R,0.134,0.236,0.134,,0.179,-4.88,0.28,-5,-28,version 1 use scaled by strength
+D1 durability 1000+300,J07,P08r,0.733,1.291,0.733,0.725,0.713,-23.24,2.73,202,-318,"larger of frame and solid forces, all end forces"
+D1 durability 1000+300,J08,P08f,0.336,0.593,0.223,0.336,0.705,10.86,4.03,163,-132,"larger of frame and solid forces, all end forces"
+D1 durability 1000+300,J09,P09r,0.554,0.976,0.467,0.554,0.95,-31.07,-4.99,258,-402,"larger of frame and solid forces, all end forces"
+D1 durability 1000+300,J10,P09f,0.235,0.414,0.195,0.235,0.569,19.77,-3.03,297,-133,"larger of frame and solid forces, all end forces"
+D1 durability 1000+300,J11,P10r,0.232,0.408,0.232,,0.31,-14.62,-0.96,-149,-83,version 1 use scaled by strength
+D1 durability 1000+300,J12,P10f,0.222,0.391,0.222,,0.297,13.69,0.96,-149,83,version 1 use scaled by strength
+D1 durability 1000+300,J13,P11r,0.48,0.845,0.48,0.375,0.641,-30.26,-1.76,-309,-161,"larger of frame and solid forces, all end forces"
+D1 durability 1000+300,J14,P11f,0.394,0.694,0.394,0.253,0.527,24.49,1.76,-309,161,"larger of frame and solid forces, all end forces"
+U1 seated 110 kg centred,J01,P05L,0.479,0.843,0.479,0.393,0.525,12.51,0.03,-133,61,"larger of frame and solid forces, all end forces"
+U1 seated 110 kg centred,J02,P05R,0.235,0.414,0.153,0.235,0.212,-8.27,-0.03,-133,-61,"larger of frame and solid forces, all end forces"
+U1 seated 110 kg centred,J03,P06L,0.443,0.78,0.443,0.407,0.354,7.87,-0.16,-121,44,"larger of frame and solid forces, all end forces"
+U1 seated 110 kg centred,J04,P06R,0.185,0.326,0.135,0.185,0.18,-7.17,0.16,-121,-44,"larger of frame and solid forces, all end forces"
+U1 seated 110 kg centred,J05,P07L,0.08,0.141,0.08,,0.086,2.83,-0.03,-10,18,version 1 use scaled by strength
+U1 seated 110 kg centred,J06,P07R,0.064,0.113,0.064,,0.086,-3.45,0.03,-10,-18,version 1 use scaled by strength
+U1 seated 110 kg centred,J07,P08r,0.443,0.78,0.443,0.407,0.354,-4.13,3.96,-55,-237,"larger of frame and solid forces, all end forces"
+U1 seated 110 kg centred,J08,P08f,0.479,0.843,0.479,0.393,0.525,-4.01,3.21,-56,-241,"larger of frame and solid forces, all end forces"
+U1 seated 110 kg centred,J09,P09r,0.247,0.436,0.247,0.223,0.331,-4.65,-4.28,-61,-279,"larger of frame and solid forces, all end forces"
+U1 seated 110 kg centred,J10,P09f,0.405,0.713,0.405,0.275,0.435,-4.56,-4.48,-60,-305,"larger of frame and solid forces, all end forces"
+U1 seated 110 kg centred,J11,P10r,0.042,0.074,0.042,,0.056,-0.27,0.37,52,0,version 1 use scaled by strength
+U1 seated 110 kg centred,J12,P10f,0.031,0.054,0.031,,0.041,-0.18,-0.37,52,0,version 1 use scaled by strength
+U1 seated 110 kg centred,J13,P11r,0.045,0.079,0.022,0.045,0.029,-0.37,-0.01,64,-1,"larger of frame and solid forces, all end forces"
+U1 seated 110 kg centred,J14,P11f,0.05,0.088,0.019,0.05,0.025,-0.19,0.01,64,1,"larger of frame and solid forces, all end forces"
+S2 seat+back static,J01,P05L,0.524,0.923,0.342,0.524,1.059,10.26,-2.25,-6,40,"larger of frame and solid forces, all end forces"
+S2 seat+back static,J02,P05R,0.194,0.341,0.194,0.142,0.268,-3.18,2.25,-6,-40,"larger of frame and solid forces, all end forces"
+S2 seat+back static,J03,P06L,1.079,1.901,1.079,1.059,1.063,16.03,-1.79,-294,96,"larger of frame and solid forces, all end forces"
+S2 seat+back static,J04,P06R,0.475,0.836,0.253,0.475,0.339,-16.44,1.79,-294,-96,"larger of frame and solid forces, all end forces"
+S2 seat+back static,J05,P07L,0.323,0.568,0.323,,0.347,6.56,-0.55,-9,40,version 1 use scaled by strength
+S2 seat+back static,J06,P07R,0.204,0.359,0.204,,0.273,-7.12,0.55,-9,-40,version 1 use scaled by strength
+S2 seat+back static,J07,P08r,1.079,1.901,1.079,1.059,1.063,-34.85,3.8,307,-481,"larger of frame and solid forces, all end forces"
+S2 seat+back static,J08,P08f,0.524,0.923,0.342,0.524,1.059,16.61,5.98,249,-170,"larger of frame and solid forces, all end forces"
+S2 seat+back static,J09,P09r,0.822,1.448,0.691,0.822,1.401,-46.21,-7.28,388,-575,"larger of frame and solid forces, all end forces"
+S2 seat+back static,J10,P09f,0.35,0.617,0.297,0.35,0.846,29.71,-4.36,445,-201,"larger of frame and solid forces, all end forces"
+S2 seat+back static,J11,P10r,0.355,0.625,0.355,,0.475,-21.98,-1.72,-227,-125,version 1 use scaled by strength
+S2 seat+back static,J12,P10f,0.342,0.602,0.342,,0.457,20.6,1.72,-227,125,version 1 use scaled by strength
+S2 seat+back static,J13,P11r,0.721,1.269,0.721,0.562,0.955,-45.28,-2.7,-465,-241,"larger of frame and solid forces, all end forces"
+S2 seat+back static,J14,P11f,0.591,1.041,0.591,0.382,0.791,36.65,2.7,-465,241,"larger of frame and solid forces, all end forces"
+S4 leg forward 400+1000,J01,P05L,0.854,1.504,0.854,0.744,0.843,15.48,0.85,-218,83,"larger of frame and solid forces, all end forces"
+S4 leg forward 400+1000,J02,P05R,0.401,0.706,0.189,0.401,0.262,-12.73,-0.85,-218,-83,"larger of frame and solid forces, all end forces"
+S4 leg forward 400+1000,J03,P06L,0.443,0.78,0.443,0.269,0.353,3.52,0.54,-66,16,"larger of frame and solid forces, all end forces"
+S4 leg forward 400+1000,J04,P06R,0.197,0.347,0.144,0.197,0.192,-1.78,-0.54,-66,-16,"larger of frame and solid forces, all end forces"
+S4 leg forward 400+1000,J05,P07L,0.043,0.075,0.043,,0.046,0.53,0.33,-15,6,version 1 use scaled by strength
+S4 leg forward 400+1000,J06,P07R,0.042,0.074,0.042,,0.056,-1.44,-0.33,-15,-6,version 1 use scaled by strength
+S4 leg forward 400+1000,J07,P08r,0.443,0.78,0.443,0.269,0.353,9.9,4.42,-46,-155,"larger of frame and solid forces, all end forces"
+S4 leg forward 400+1000,J08,P08f,0.854,1.504,0.854,0.744,0.843,-16.15,2.08,-11,-278,"larger of frame and solid forces, all end forces"
+S4 leg forward 400+1000,J09,P09r,0.264,0.465,0.264,0.19,0.353,13.96,-3.15,118,-149,"larger of frame and solid forces, all end forces"
+S4 leg forward 400+1000,J10,P09f,0.516,0.909,0.507,0.516,0.905,-21.38,-5.13,84,-403,"larger of frame and solid forces, all end forces"
+S4 leg forward 400+1000,J11,P10r,0.241,0.424,0.241,,0.322,14.17,1.32,-145,98,version 1 use scaled by strength
+S4 leg forward 400+1000,J12,P10f,0.309,0.545,0.309,,0.414,-19.09,-1.32,-145,-98,version 1 use scaled by strength
+S4 leg forward 400+1000,J13,P11r,0.346,0.609,0.332,0.346,0.444,20.94,1.35,-324,147,"larger of frame and solid forces, all end forces"
+S4 leg forward 400+1000,J14,P11f,0.545,0.96,0.448,0.545,0.599,-29.01,-1.35,-324,-147,"larger of frame and solid forces, all end forces"
+S5b sideways 300 away +1000,J01,P05L,1.13,1.989,1.13,0.724,1.024,-35.11,0.36,-98,-107,"larger of frame and solid forces, all end forces"
+S5b sideways 300 away +1000,J02,P05R,0.102,0.18,0.069,0.102,0.095,1.42,-0.36,-98,107,"larger of frame and solid forces, all end forces"
+S5b sideways 300 away +1000,J03,P06L,1.036,1.825,1.036,0.643,0.578,-17.49,0.22,-34,-65,"larger of frame and solid forces, all end forces"
+S5b sideways 300 away +1000,J04,P06R,0.102,0.18,0.102,0.054,0.137,4.61,-0.22,-34,65,"larger of frame and solid forces, all end forces"
+S5b sideways 300 away +1000,J05,P07L,0.116,0.205,0.116,,0.125,-2.62,0.26,79,-30,version 1 use scaled by strength
+S5b sideways 300 away +1000,J06,P07R,0.159,0.28,0.159,,0.213,7.56,-0.26,79,30,version 1 use scaled by strength
+S5b sideways 300 away +1000,J07,P08r,1.036,1.825,1.036,0.643,0.578,-2.71,1.1,-40,-168,"larger of frame and solid forces, all end forces"
+S5b sideways 300 away +1000,J08,P08f,1.13,1.989,1.13,0.724,1.024,-3.17,4.53,-41,-207,"larger of frame and solid forces, all end forces"
+S5b sideways 300 away +1000,J09,P09r,0.229,0.403,0.229,0.226,0.306,-5.86,-3.47,-71,-336,"larger of frame and solid forces, all end forces"
+S5b sideways 300 away +1000,J10,P09f,0.487,0.857,0.487,0.308,0.523,-5.21,-5.67,-70,-326,"larger of frame and solid forces, all end forces"
+S5b sideways 300 away +1000,J11,P10r,0.079,0.14,0.079,,0.106,-0.16,-1.26,42,0,version 1 use scaled by strength
+S5b sideways 300 away +1000,J12,P10f,0.071,0.125,0.071,,0.095,-0.21,1.26,42,0,version 1 use scaled by strength
+S5b sideways 300 away +1000,J13,P11r,0.105,0.185,0.07,0.105,0.094,-0.49,0.87,69,-1,"larger of frame and solid forces, all end forces"
+S5b sideways 300 away +1000,J14,P11f,0.107,0.188,0.062,0.107,0.083,-0.09,-0.87,69,1,"larger of frame and solid forces, all end forces"
+D2 durability front corner 800 (lean side),J01,P05L,0.271,0.477,0.271,0.184,0.231,3.69,-0.16,-194,44,"larger of frame and solid forces, all end forces"
+D2 durability front corner 800 (lean side),J02,P05R,0.329,0.58,0.194,0.329,0.268,-11.12,0.16,-194,-44,"larger of frame and solid forces, all end forces"
+D2 durability front corner 800 (lean side),J03,P06L,0.128,0.226,0.128,0.09,0.099,1.56,-0.17,-62,14,"larger of frame and solid forces, all end forces"
+D2 durability front corner 800 (lean side),J04,P06R,0.13,0.229,0.064,0.13,0.085,-3.08,0.17,-62,-14,"larger of frame and solid forces, all end forces"
+D2 durability front corner 800 (lean side),J05,P07L,0.034,0.061,0.034,,0.037,1.12,-0.06,7,5,version 1 use scaled by strength
+D2 durability front corner 800 (lean side),J06,P07R,0.018,0.032,0.018,,0.024,-0.7,0.06,7,-5,version 1 use scaled by strength
+D2 durability front corner 800 (lean side),J07,P08r,0.128,0.226,0.128,0.09,0.081,-1.2,0.48,-11,-17,"larger of frame and solid forces, all end forces"
+D2 durability front corner 800 (lean side),J08,P08f,0.271,0.477,0.271,0.184,0.231,-0.51,1.19,-16,-94,"larger of frame and solid forces, all end forces"
+D2 durability front corner 800 (lean side),J09,P09r,0.227,0.4,0.227,0.152,0.304,-5.28,-2.64,-66,-153,"larger of frame and solid forces, all end forces"
+D2 durability front corner 800 (lean side),J10,P09f,0.419,0.738,0.351,0.419,0.65,-3.25,-7.51,-61,-524,"larger of frame and solid forces, all end forces"
+D2 durability front corner 800 (lean side),J11,P10r,0.02,0.036,0.02,,0.027,-0.46,0.12,11,-2,version 1 use scaled by strength
+D2 durability front corner 800 (lean side),J12,P10f,0.023,0.041,0.023,,0.031,0.36,-0.12,11,2,version 1 use scaled by strength
+D2 durability front corner 800 (lean side),J13,P11r,0.095,0.167,0.088,0.095,0.118,-1.85,1.03,66,-9,"larger of frame and solid forces, all end forces"
+D2 durability front corner 800 (lean side),J14,P11f,0.13,0.229,0.087,0.13,0.116,1.27,-1.03,66,9,"larger of frame and solid forces, all end forces"
+"U2 seated 110 kg, 60 mm to lean side, leaning back",J01,P05L,0.225,0.396,0.162,0.225,0.366,3.43,-0.62,-45,20,"larger of frame and solid forces, all end forces"
+"U2 seated 110 kg, 60 mm to lean side, leaning back",J02,P05R,0.105,0.185,0.1,0.105,0.138,-3.42,0.62,-45,-20,"larger of frame and solid forces, all end forces"
+"U2 seated 110 kg, 60 mm to lean side, leaning back",J03,P06L,0.542,0.954,0.542,0.509,0.396,7.58,-0.44,-183,52,"larger of frame and solid forces, all end forces"
+"U2 seated 110 kg, 60 mm to lean side, leaning back",J04,P06R,0.294,0.518,0.195,0.294,0.261,-10.06,0.44,-183,-52,"larger of frame and solid forces, all end forces"
+"U2 seated 110 kg, 60 mm to lean side, leaning back",J05,P07L,0.156,0.275,0.156,,0.168,3.9,0.03,8,21,version 1 use scaled by strength
+"U2 seated 110 kg, 60 mm to lean side, leaning back",J06,P07R,0.081,0.142,0.081,,0.108,-3.4,-0.03,8,-21,version 1 use scaled by strength
+"U2 seated 110 kg, 60 mm to lean side, leaning back",J07,P08r,0.542,0.954,0.542,0.509,0.396,-12.88,1.57,112,-185,"larger of frame and solid forces, all end forces"
+"U2 seated 110 kg, 60 mm to lean side, leaning back",J08,P08f,0.225,0.396,0.162,0.225,0.366,5.91,2.19,90,-66,"larger of frame and solid forces, all end forces"
+"U2 seated 110 kg, 60 mm to lean side, leaning back",J09,P09r,0.484,0.852,0.425,0.484,0.759,-20.55,-5.78,113,-456,"larger of frame and solid forces, all end forces"
+"U2 seated 110 kg, 60 mm to lean side, leaning back",J10,P09f,0.351,0.618,0.351,0.157,0.377,8.5,-4.01,136,-196,"larger of frame and solid forces, all end forces"
+"U2 seated 110 kg, 60 mm to lean side, leaning back",J11,P10r,0.163,0.287,0.163,,0.218,-8.08,-0.55,-83,-46,version 1 use scaled by strength
+"U2 seated 110 kg, 60 mm to lean side, leaning back",J12,P10f,0.167,0.295,0.167,,0.224,7.54,0.55,-83,46,version 1 use scaled by strength
+"U2 seated 110 kg, 60 mm to lean side, leaning back",J13,P11r,0.274,0.483,0.274,0.233,0.367,-17.23,-1.02,-142,-91,"larger of frame and solid forces, all end forces"
+"U2 seated 110 kg, 60 mm to lean side, leaning back",J14,P11f,0.223,0.392,0.223,0.149,0.298,13.63,1.02,-142,91,"larger of frame and solid forces, all end forces"

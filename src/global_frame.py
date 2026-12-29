@@ -40,20 +40,34 @@ def fast_solve(s):
     K, f = stiffness(s); n = len(f); bi = np.array([nd*6+do for nd, do in s.bc]); bv = np.array([1e9 if do < 3 else 1e13 for _, do in s.bc]); K = (K+sp.csc_matrix((bv, (bi, bi)), shape=(n, n))).tocsc(); lu = sla.splu(K, permc_spec='MMD_AT_PLUS_A', options=dict(SymmetricMode=True), diag_pivot_thresh=0.); s.u = lu.solve(f); s.u += lu.solve(f-K@s.u); s.f = f; s.res = np.abs(K@s.u-f).max(); s.lu = lu; return s
 f3.Frame.solve = fast_solve
 def loads(fr, key, theta=None, dx=0., dz=0., q=1., ps=1.):
-    """load case as in demand.py; dx, dz = shift of the seat load, q = load factor"""
-    jn = fr.jn; rail_y = cp.to_world((185, 785, -185), theta)[1]; top = cp.to_world((15, 800, -185), theta)[1]; sy = 440.; b = lambda F: F*(top-100-sy)/(rail_y-sy)
-    d = cp.derived(theta); xs = (cp.to_world((15, 445, 0), theta)[0]+cp.to_world((355, 445+d['h'], 0), theta)[0])/2
+    """load case at true seat centreline X = xs (including backrest load on P07 at X = xs); dx, dz = seat shift, q = load factor"""
+    jn = fr.jn; d = cp.derived(theta); t = np.radians(d['theta_deg'])
+    xs = (cp.to_world((15, d['seat_left'][1], 0), theta)[0]+cp.to_world((355, d['seat_right'][1], 0), theta)[0])/2
+    sy = (cp.to_world((15, d['seat_left'][1], 0), theta)[1]+cp.to_world((355, d['seat_right'][1], 0), theta)[1])/2
+    ec_mid = (xs - d['A'][0] - 785.*np.sin(t)) / np.cos(t)
+    ec_top = (xs - d['A'][0] - 800.*np.sin(t)) / np.cos(t)
+    rail_y = cp.to_world((ec_mid, 785., -185.), theta)[1]; top = cp.to_world((ec_top, 800., -185.), theta)[1]
+    b = lambda F: F*(top-100-sy)/(rail_y-sy)
+    # Apply backrest load on P07 distributed linearly to nearest rail nodes around true seat centreline e = ec_mid
+    def H_back(F):
+        s_frac = float(np.clip((ec_mid - 15.) / cp.SPAN, 0., 1.))
+        pts = sorted(jn['P07'].items())
+        for (t0, n0), (t1, n1) in zip(pts[:-1], pts[1:]):
+            if t0 - 1e-9 <= s_frac <= t1 + 1e-9:
+                w1 = (s_frac - t0) / (t1 - t0); w0 = 1. - w1
+                fr.load(n0, [q*w0*v for v in F]+[0, 0, 0]); fr.load(n1, [q*w1*v for v in F]+[0, 0, 0]); return
+        fr.load(jn['P07'][.5], [q*v for v in F]+[0, 0, 0])
     L = lambda P, x=xs, z=dm.A_Z: f3.seat_load(fr, P*q, x+dx, z+dz); H = lambda r, F: fr.load(jn[r][.5], [q*v for v in F]+[0, 0, 0]); rear, front = ('P01', 'P02'), ('P03', 'P04')
     if key == 'S1': L(1300); st = []
-    elif key == 'S2': L(1450*ps); H('P07', [0, 0, -b(450)]); st = [(p, 2) for p in rear]
+    elif key == 'S2': L(1450*ps); H_back([0, 0, -b(450)]); st = [(p, 2) for p in rear]
     elif key == 'S3': L(1300, z=100.); st = []
     elif key == 'S4': L(1000); H('P06', [0, 0, 400]); st = [(p, 2) for p in front]
     elif key == 'S5a': L(1000, x=xs-57.8); H('P08', [300, 0, 0]); st = [('P02', 0), ('P04', 0)]
     elif key == 'S5b': L(1000, x=xs+52.2); H('P09', [-300, 0, 0]); st = [('P01', 0), ('P03', 0)]
-    elif key == 'D1': L(1000*ps); H('P07', [0, 0, -b(300)]); st = [(p, 2) for p in rear]
+    elif key == 'D1': L(1000*ps); H_back([0, 0, -b(300)]); st = [(p, 2) for p in rear]
     elif key == 'D2': L(800, x=xs+102.2, z=100.); st = []
     elif key == 'U1': L(1079); st = []
-    elif key == 'U2': L(1079*.85, x=xs+60, z=-20.); H('P07', [0, 0, -140]); st = [(p, 2) for p in rear]
+    elif key == 'U2': L(1079*.85, x=xs+60, z=-20.); H_back([0, 0, -140]); st = [(p, 2) for p in rear]
     elif key == 'R0': L(800); st = [(p, a) for p in fr.post for a in (0, 2)]
     elif key in ('RX+', 'RX-', 'RZ+', 'RZ-', 'RT'):
         L(800); st = [(p, a) for p in fr.post for a in (0, 2)]
@@ -88,7 +102,7 @@ def case(key, theta=None, k=None, sec=None, E=None, G=None, dx=0., dz=0., q=1., 
                 X0, sp0 = list(fr.X), list(fr.sp)
                 for _ in range(40):
                     fr.X, fr.sp, fr.F = list(X0), list(sp0), {}; st = loads(fr, key, theta, dx, dz, q, ps); fr, r, act = contact(fr, st)
-                    if r[(fr.post['P03']['foot'], 1)]+r[(fr.post['P04']['foot'], 1)] >= 10. or not tip_guard: break
+                    if min(r[(fr.post['P03']['foot'], 1)], r[(fr.post['P04']['foot'], 1)]) >= 10. or not tip_guard: break
                     ps *= 1.02
                 fr.ps = ps
             else: st = loads(fr, key, theta, dx, dz, q); fr, r, act = contact(fr, st)

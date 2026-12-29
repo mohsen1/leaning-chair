@@ -8,8 +8,16 @@ from reportlab.pdfbase import pdfmetrics
 from reportlab.pdfbase.ttfonts import TTFont
 from shapely.geometry import Polygon, LineString, MultiLineString, box
 from shapely import affinity
-FD = '/usr/share/fonts/truetype/liberation/LiberationSans-'
-for n, f in (('L', 'Regular'), ('LB', 'Bold'), ('LI', 'Italic')): pdfmetrics.registerFont(TTFont(n, FD+f+'.ttf'))
+def _font_paths():
+    lin = '/usr/share/fonts/truetype/liberation/LiberationSans-'
+    if os.path.exists(lin+'Regular.ttf'):
+        return dict(L=lin+'Regular.ttf', LB=lin+'Bold.ttf', LI=lin+'Italic.ttf', LBI=lin+'BoldItalic.ttf')
+    mac = '/System/Library/Fonts/Supplemental/Arial'
+    if os.path.exists(mac+'.ttf'):
+        return dict(L=mac+'.ttf', LB=mac+' Bold.ttf', LI=mac+' Italic.ttf', LBI=mac+' Bold Italic.ttf')
+    raise FileNotFoundError('Neither LiberationSans nor macOS Arial TTF fonts found')
+_FP = _font_paths()
+for n in ('L', 'LB', 'LI'): pdfmetrics.registerFont(TTFont(n, _FP[n]))
 MM = 72/25.4; W, H = 420., 297.
 LT = dict(vis=(.45, None), sec=(.6, None), hid=(.2, (2.2, 1.1)), cen=(.15, (7, 1.2, 1, 1.2)), dim=(.15, None), thin=(.2, None), hatch=(.12, None), cut=(.35, (9, 1.5, 1.5, 1.5)), frame=(.6, None), phantom=(.18, (6, 1.2, 1, 1.2, 1, 1.2)))
 unit = lambda a, b: (lambda d: ((b[0]-a[0])/d, (b[1]-a[1])/d))(math.dist(a, b) or 1)

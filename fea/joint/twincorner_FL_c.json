@@ -1,6 +1,6 @@
 {
  "variant": "FL_c",
- "note": "long twin 2 x 5 x 20 x 23, short twin 2 x 6 x 20 x 9",
+ "note": "Version 3 FL: long loose twin H05 (2x5x20x48) + short loose twin H07 (2x6x20x34)",
  "over": {
   "P05L": {
    "T": 5.0,
@@ -9,7 +9,9 @@
    "H": 20.0,
    "LO": 3.0,
    "LEN": 23.0,
-   "MD": 24.0
+   "MD": 25.0,
+   "LR": 25.0,
+   "MDR": 27.0
   },
   "P08f": {
    "T": 6.0,
@@ -18,19 +20,21 @@
    "H": 20.0,
    "LO": 3.0,
    "LEN": 9.0,
-   "MD": 10.5
+   "MD": 10.0,
+   "LR": 25.0,
+   "MDR": 27.0
   }
  },
  "P05L strong+": [
-  50.8,
+  51.3,
   "glue line / wood next to it"
  ],
  "P05L strong-": [
-  49.5,
+  48.0,
   "glue line / wood next to it"
  ],
  "P08f strong+": [
-  25.1,
+  25.3,
   "glue line / wood next to it"
  ],
  "P08f strong-": [

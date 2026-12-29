@@ -8,11 +8,11 @@ const film = (T, boxes) => { const m = new T.MeshStandardMaterial({ color: 0xe89
 const addBoxes = (T, boxes, m) => { const g = new T.Group(); for (const [a, b] of boxes) { const o = new T.Mesh(new T.BoxGeometry(...b.map((v, i) => v - a[i])), m); o.position.set(...a.map((v, i) => (v + b[i]) / 2)); o.noShadow = true; g.add(o); } g.matrixAutoUpdate = false; return g; };
 export default {
   beats: [
-    { d: 4.0, li: 0, cap: 'Glue and clamp the short stub first. A waxed dummy tenon keeps the glue out', cam: [34, 36, 590, [-492, 604, 92]] },
-    { d: 4.6, li: 0, cap: 'Pull the dummy out after about 30 minutes. Glue the long rail a day later', cam: [30, 38, 1150, [-335, 585, 70]] },
-    { d: 3.4, li: 0, cap: 'Glue three samples of each kind and let them dry for seven days', cam: [20, 46, 1300, [-320, 570, 5]] },
+    { d: 4.0, li: 0, cap: 'Epoxy the short stub first. A poly-taped or HDPE plug keeps epoxy out (no wax!)', cam: [34, 36, 590, [-492, 604, 92]] },
+    { d: 4.6, li: 0, cap: 'Pull the plug at gel stage (2 to 3 h). Epoxy the long rail a day later', cam: [30, 38, 1150, [-335, 585, 70]] },
+    { d: 3.4, li: 0, cap: 'Glue three samples of each kind and cure epoxy 72 hours at 21 °C', cam: [20, 46, 1300, [-320, 570, 5]] },
     { d: 3.4, li: 1, cap: 'Clamp the leg piece upright in the vice, open end up', cam: [28, 22, 1900, [-70, 560, 0]] },
-    { d: 3.4, li: 1, cap: 'Hang the bucket 300 mm from the joint, at most 50 mm above the floor', cam: [22, 13, 1880, [150, 372, 0]] },
+    { d: 3.4, li: 1, cap: 'Hang bucket 300 mm from joint, <= 30 mm above a solid catch pad', cam: [22, 13, 1880, [150, 372, 0]] },
     { d: 2.6, li: 1, cap: 'Wear eye protection and keep your feet away', cam: SPECS },
     { d: 4.2, li: 2, cap: 'Add 1 kg every ten seconds. For J01, only 0.5 kg from about 7 kg on', cam: [20, 26, 1860, [190, 372, 0]] },
     { d: 2.4, li: 2, cap: 'Go on until the joint breaks. J09 needs sand or weights, not water' },
@@ -41,7 +41,7 @@ export default {
     put(k.make('test_glueRail', T => film(T, [...J.map(j => fat(j, .3)), [[14.6, 416, 171], [15.3, 444, 199]]]), g2), [rail, 0, 0], P);
     /* dummy tenon: in before the stub, out before the rail */
     const dIn = b(0, .06, .36), dOut = b(1, .04, .24); k.framed('dummy_J01', b(0, 0, .14) * (1 - b(1, .2, .28)), [92 * (1 - dIn) + 92 * dOut, 0, 0], P);
-    k.label('dum', 'dummy tenon, waxed', k.w([62 + 92 * (1 - dIn), 472, 200], P), b(0, .3, .42) * (1 - b(1, 0, .06)));
+    k.label('dum', 'dummy plug, poly-taped (no wax)', k.w([62 + 92 * (1 - dIn), 472, 200], P), b(0, .3, .42) * (1 - b(1, 0, .06)));
     k.label('leg', 'leg piece of sample J01', k.w([72, 262, 176], P), b(0, .02, .12) * (1 - b(0, .8, .92)));
     k.label('stub', 'short stub', k.w([46, 430, 138 - stub], P), b(0, .36, .48) * (1 - b(1, 0, .08)));
     k.label('rail', 'long rail', k.w([190 + rail, 486, 200], P), b(1, .6, .7) * (1 - b(2, 0, .1)));
@@ -49,8 +49,8 @@ export default {
     /* ---- one night between stub and rail, seven while the samples dry ---- */
     const days = seg(b(2, .22, .96, E.linear), 0, 1, E.linear) * 7, one = b(1, .26, .34) * (1 - b(1, .42, .52));
     k.night(Math.max(.75 * one, days > 0 && days < 7 ? .27 * (1 - Math.cos(days * 2 * Math.PI)) : 0));
-    if (b(1, .02, .04) > 0 && b(1, .5, .52) < 1) k.readout(b(1, .3, .32) > 0 ? '1 day' : '30 min');
-    if (b(2, .1, .2) > 0 && b(3, 0, .12) < 1) { const n = Math.max(1, Math.min(7, Math.floor(days) + 1)); k.readout(n === 1 ? '1 day' : n + ' days'); }
+    if (b(1, .02, .04) > 0 && b(1, .5, .52) < 1) k.readout(b(1, .3, .32) > 0 ? '1 day' : '2 to 3 h');
+    if (b(2, .1, .2) > 0 && b(3, 0, .12) < 1) { const n = Math.max(1, Math.min(3, Math.floor(days * 3 / 7) + 1)); k.readout(n === 1 ? '1 day' : n + ' days'); }
     /* one sample of each of the two other kinds: J09 without stub, J03 with stub. Both have the post going on above and below the rail */
     const kinds = b(2, .06, .24), wood = (T, boxes) => { const g = new T.Group(); for (const [p, q] of boxes) { const o = new T.Mesh(new T.BoxGeometry(...q.map((v, i) => v - p[i])), new T.MeshStandardMaterial({ color: 0xcfa878, roughness: .72 })), e = new T.LineSegments(new T.EdgesGeometry(o.geometry), new T.LineBasicMaterial({ color: 0x2b2118, transparent: true, opacity: .34 })); e.isEdge = true; o.add(e); o.position.set(...p.map((v, i) => (v + q[i]) / 2)); g.add(o); } return g; };
     k.make('test_J09', T => wood(T, [[[-130, 555, -50], [-100, 585, 150]], [[-467, 555, 35], [-130, 585, 65]]]), kinds);
@@ -62,7 +62,7 @@ export default {
     const rope = k.make('test_rope', () => PROPS.rope(k.mat, LEN), here); rope.position.set(hang.x + slip + weigh, hang.y + lift, 0);
     const bucket = k.prop('bucket', here), drop = HANG * fall; bucket.level(Math.min(1, kg / 12.9)); bucket.position.set(hang.x + slip + weigh, HANG - drop + lift, 0);
     const d1 = b(4, .5, .66) * (1 - b(7, .1, .16)); k.dim('d300', [15, 688, 0], [X, 688, 0], '', d1); k.label('t300', '300 mm', [(15 + X) / 2, 730, 0], d1, 'dim'); const d2 = b(4, .66, .82) * (1 - b(6, 0, .08));
-    k.dim('d50', [X + 175, 0, 0], [X + 175, HANG, 0], '', d2, [1, 0, 0]); k.line('d50b', [X + 60, HANG, 0], [X + 184, HANG, 0], { w: 1.1, alpha: d2 }); k.label('t50', 'at most 50 mm', [X + 205, 116, 0], d2, 'dim');
+    k.dim('d50', [X + 175, 0, 0], [X + 175, HANG, 0], '', d2, [1, 0, 0]); k.line('d50b', [X + 60, HANG, 0], [X + 184, HANG, 0], { w: 1.1, alpha: d2 }); k.label('t50', 'catch pad <= 30 mm', [X + 205, 116, 0], d2, 'dim');
     /* ---- glasses go to the eyes of the viewer; a ring on the floor marks where feet must not be ---- */
     const [az, el, far, aim] = SPECS, A = az * D2R, H = el * D2R, eye = [Math.sin(A) * Math.cos(H), Math.sin(H), Math.cos(A) * Math.cos(H)], gl = b(5, .16, .86), q0 = [-330, 575.5, 108], q1 = aim.map((v, i) => v + eye[i] * far * .86);
     const specs = k.prop('glasses', b(4, .1, .3) * (1 - b(5, .66, .82)), 'test_specs'); specs.position.set(...q0.map((v, i) => lerp(v, q1[i], gl))); specs.rotation.order = 'YXZ'; specs.rotation.set(H * gl, Math.PI + lerp(.25, A, gl), 0);

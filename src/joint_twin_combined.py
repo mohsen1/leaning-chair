@@ -12,12 +12,12 @@ import joint_twin_corner as twc
 import joint_capacity as cap, joint_real as jr, joint_loads as jl
 FACTOR = 0.80
 ROOT = tw.HERE.parent
-MODEL = {'A': ('twin_2', ['P06R'], tw.V[2][2]), 'B': ('twin_6', ['P07L'], tw.V[6][2]), 'FL': ('twc_FL_c', *twc.V['FL_c'][:2]), 'RL': ('twc_RL_c', *twc.V['RL_c'][:2])}
-OPTION = {'RL_t': ('twc_RL_t', *twc.V['RL_t'][:2])}          # not built, see joint_twin_corner.py; result only in combined_RL_t.json
-JOBS = {'RL_t': ['P08r'], 'A': ['P09r', 'P11r', 'P05R', 'P06R', 'P11f'], 'B': ['P09f'], 'FL': ['P05L'], 'RL': ['P08r']}
+MODEL = {'A': ('v3_twin_2', ['P06R'], tw.V[2][2]), 'B': ('v3_twin_6', ['P07L'], tw.V[6][2]), 'FL': ('v3_twc_FL_c', *twc.V['FL_c'][:2]), 'RL': ('v3_twc_RL_c', *twc.V['RL_c'][:2])}
+OPTION = {}
+JOBS = {'A': ['P09r', 'P11r', 'P05R', 'P06R', 'P11f'], 'B': ['P09f'], 'FL': ['P05L'], 'RL': ['P08r']}
 JID = {t: jr.JO[t]['id'] for t in jr.JO}
-KEEP_SUM = {('S2', 'P05R')}      # lightly loaded joint for which the solver did not settle within 8 minutes: the safe-side sum is kept
-LIGHT = .15          # below this share of the mean the sum of single-load shares is used instead of the full model
+KEEP_SUM = set()      # run all non-light cases through the full cohesive model (no forced skip)
+LIGHT = .15
 
 
 def linear(v, m, ref):
@@ -44,7 +44,7 @@ def main(m, cases):
         for t in JOBS[m]:
             tags = ids if len(ids) > 1 else [t]
             v = {q: end_forces(c, q) for q in tags}
-            key = hashlib.md5(json.dumps({q: np.round(x, 0).tolist() for q, x in v.items()}).encode()).hexdigest()[:10]
+            key = hashlib.md5(json.dumps(dict(m=name, v={q: np.round(x, 0).tolist() for q, x in v.items()})).encode()).hexdigest()[:10]
             out = json.loads(f.read_text()) if f.exists() else {}
             old = out.get(f'{c} {t}', {})
             if old.get('key') == key and not (old['mode'].startswith('light') and old['use_of_mean'] >= LIGHT and (c, t) not in KEEP_SUM): continue

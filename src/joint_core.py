@@ -13,7 +13,7 @@ Rail load vector at the SHOULDER plane, rail cross-section centre: [N, Vy, Vt, T
   + = rail end pushed UP, i.e. bottom of the joint opens... see SIGN below), My = weak-axis bending (about y)."""
 import os
 os.environ.setdefault('OMP_NUM_THREADS','1'); os.environ.setdefault('MKL_NUM_THREADS','1')
-import numpy as np, scipy.sparse as sp, scipy.linalg as sla, pypardiso, gmsh, time, itertools
+import numpy as np, scipy.sparse as sp, scipy.linalg as sla, sparse_solve, gmsh, time, itertools
 import warnings, ofe
 warnings.filterwarnings('ignore',message='An ill-conditioned')
 def lin_factory(C):
@@ -143,7 +143,7 @@ class Joint:
                 if T: rr=(w*(y*y+z*z)).sum(); F[:,1]+=-T*w*z/rr; F[:,t]+=T*w*y/rr
                 f_=np.zeros(n); f_[(nd[:,None]*3+[0,1,2]).ravel()]=F.ravel(); return f_*f
             for c in(('N','Vy','Mt') if half else('N','Vy','Vt','T','Mt','My')): LV.append(unit(**{c:1.})); s.obs.append((k,c))
-        s.F=np.array(LV).T; s.free=free; A=sp.triu(K[free][:,free],format='csr'); s.ps=pypardiso.PyPardisoSolver(mtype=-2); s.ps.factorize(A); s.Aff=A
+        s.F=np.array(LV).T; s.free=free; A=sp.triu(K[free][:,free],format='csr'); s.ps=sparse_solve.Solver(mtype=-2); s.ps.factorize(A); s.Aff=A
         s.UF=np.zeros_like(s.F); s.UF[free]=s._sol(s.F[free]); s.UC=np.zeros((n,s.G.shape[0]))
         GT=s.G.T.tocsr()[free].toarray()
         for a in range(0,GT.shape[1],400): s.UC[np.ix_(free,np.arange(a,min(a+400,GT.shape[1])))]=s._sol(GT[:,a:a+400])

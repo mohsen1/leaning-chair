@@ -18,10 +18,14 @@ const chairs = []; let colour = store.get('colour') || DATA.colours[0].fin, seat
 if (!DATA.colours.some(c => c.fin === colour)) colour = DATA.colours[0].fin; if (!DATA.seats[seat]) seat = 'wedge';
 function join(ch) { chairs.push(ch); ch.finish(colour); if (seat !== 'wedge') ch.seat(seat); else ch.form = 'wedge'; return ch; }   // a new 3D chair takes over colour and seat
 const setColour = fin => {
-  colour = fin; store.set('colour', fin); chairs.forEach(c => c.finish(fin)); $$('#finish button').forEach(b => b.setAttribute('aria-pressed', b.dataset.f === 'paint')); films.forEach(f => f.kit.colour(fin)); pageColour(fin); const c = DATA.colours.find(x => x.fin === fin) || DATA.colours[0];
+  colour = fin; store.set('colour', fin); chairs.forEach(c => c.finish(fin));
+  $$('#finish button').forEach(b => b.setAttribute('aria-pressed', String(fin === 'natural' ? b.dataset.f === 'natural' : b.dataset.f === 'paint')));
+  films.forEach(f => f.kit.colour(fin)); pageColour(fin); const c = DATA.colours.find(x => x.fin === fin) || DATA.colours[0];
   $$('[data-colour]').forEach(b => b.setAttribute('aria-pressed', b.dataset.colour === fin)); $$('[data-colour-name]').forEach(e => { e.textContent = c.label; });
   const t = $('#colour-text'); if (t) t.textContent = c.text; const m = $('#mail-colour'); if (m) m.textContent = c.order; const n = $('#colour-note'); if (n) n.hidden = fin === DATA.colours[0].fin;
-  const pic = $('#colour-stage>img'), g = $(`[data-col="${c.code}"] img`); if (pic && g) pic.src = g.src;      // picture for devices without 3D
+  const pn = $('#paint-colour-banner'); if (pn) { pn.hidden = fin === DATA.colours[0].fin; pn.textContent = `You selected ${c.label}: ask for ${c.code} (or ${c.order}) instead of RAL 3020 when ordering finish below.`; }
+  const pic = $('#colour-stage>img'), g = $(`[data-col="${c.code}"] img`);
+  if (pic) { if (g) { pic.src = g.src; pic.alt = g.alt; } else { pic.alt = `The chair in ${c.label}`; } }
 };
 /* the chosen colour also colours the opening and the small marks; ink on it is black or white, whichever reads better */
 function pageColour(fin) {
@@ -76,12 +80,12 @@ guard('colour', () => {
 });
 
 guard('explorer', () => { const list = $('#part-list'), spec = $('#part-spec'); const P = DATA.parts; let ch = null, cur = null, iso = false;
-  when3D($('#ex-stage'), () => { const el = $('#ex-stage'), st = new Stage(el, { from: [1.5, 1.1, 2.6], target: [0, .4, 0], fov: 26 }); ch = join(new Chair(st, DATA.chair)); ch.explode = $('#explode').value / 100; ch.update(); if ($('#finish [aria-pressed=true]').dataset.f === 'natural') ch.finish('natural'); ch.select(cur); if (iso) ch.ghost(idsOf(cur), true); let down = null; const cv = st.r.domElement; cv.addEventListener('pointerdown', e => down = [e.clientX, e.clientY]); cv.addEventListener('pointerup', e => { if (down && Math.hypot(e.clientX - down[0], e.clientY - down[1]) < 6) { const id = ch.pick(e); if (id) show(id.startsWith('H01') ? 'H01' : id); } }); window.__ch = ch; });
-  const show = id => { cur = id; $$('button', list).forEach(b => b.setAttribute('aria-pressed', b.dataset.id === id)); const p = P.find(x => x.id === id); $('#part-title').textContent = `${p.id} ${p.name}`; const even = $('[data-seat=even]')?.getAttribute('aria-pressed') === 'true'; spec.replaceChildren(...((even && p.specE) || p.spec).flatMap(([k, v]) => { const a = document.createElement('dt'), b = document.createElement('dd'); a.textContent = k; b.textContent = v; return [a, b]; })); ch?.select(id); if (iso) ch?.ghost(idsOf(id), true); };
-  document.addEventListener('seatform', () => { if (cur === 'P12') show(cur); }); const idsOf = id => id === 'H01' ? DATA.chair.parts.map(p => p.id).filter(i => i.startsWith('H01')) : [id];
+  when3D($('#ex-stage'), () => { const el = $('#ex-stage'), st = new Stage(el, { from: [1.5, 1.1, 2.6], target: [0, .4, 0], fov: 26 }); ch = join(new Chair(st, DATA.chair)); ch.explode = $('#explode').value / 100; ch.update(); if ($('#finish [aria-pressed=true]')?.dataset.f === 'natural') ch.finish('natural'); ch.select(cur); if (iso) ch.ghost(idsOf(cur), true); let down = null; const cv = st.r.domElement; cv.addEventListener('pointerdown', e => down = [e.clientX, e.clientY]); cv.addEventListener('pointerup', e => { if (down && Math.hypot(e.clientX - down[0], e.clientY - down[1]) < 6) { const id = ch.pick(e); if (id) show(id.startsWith('H01') ? 'H01' : /^H0[2-7]_/.test(id) ? 'H02_H07' : id); } }); window.__ch = ch; });
+  const show = id => { cur = id; $$('button', list).forEach(b => b.setAttribute('aria-pressed', b.dataset.id === id)); const p = P.find(x => x.id === id); if (!p) return; $('#part-title').textContent = `${p.id.replace('_', ' to ')} ${p.name}`; const even = $('[data-seat=even]')?.getAttribute('aria-pressed') === 'true'; spec.replaceChildren(...((even && p.specE) || p.spec).flatMap(([k, v]) => { const a = document.createElement('dt'), b = document.createElement('dd'); a.textContent = k; b.textContent = v; return [a, b]; })); ch?.select(id); if (iso) ch?.ghost(idsOf(id), true); };
+  document.addEventListener('seatform', () => { if (cur === 'P12') show(cur); }); const idsOf = id => id === 'H01' ? DATA.chair.parts.map(p => p.id).filter(i => i.startsWith('H01')) : id === 'H02_H07' ? DATA.chair.parts.map(p => p.id).filter(i => /^H0[2-7]_/.test(i)) : [id];
   list.addEventListener('click', e => { const b = e.target.closest('button'); if (b) show(b.dataset.id); }); show('P01');
   const x = $('#explode'); x.addEventListener('input', () => { if (ch) { ch.explode = x.value / 100; ch.update(); } }); $('#explode-play').addEventListener('click', () => { const a = +x.value, b = a > 50 ? 0 : 100; anim(a, b, 2200, v => { x.value = v; if (ch) { ch.explode = v / 100; ch.update(); } }); });
-  $$('#finish button').forEach(b => b.addEventListener('click', () => { $$('#finish button').forEach(q => q.setAttribute('aria-pressed', q === b)); ch?.finish(b.dataset.f === 'paint' ? colour : b.dataset.f); if (iso) ch?.ghost(idsOf(cur), true); }));
+  $$('#finish button').forEach(b => b.addEventListener('click', () => { $$('#finish button').forEach(q => q.setAttribute('aria-pressed', q === b)); ch?.finish(b.dataset.f === 'paint' ? (colour === 'natural' ? DATA.colours[0].fin : colour) : b.dataset.f); if (iso) ch?.ghost(idsOf(cur), true); }));
   $('#isolate').addEventListener('click', e => { iso = !iso; e.currentTarget.setAttribute('aria-pressed', iso); ch?.ghost(idsOf(cur), iso); }); });
 
 setColour(colour);
@@ -97,15 +101,31 @@ guard('joints', () => { const box = $('#joint-svg'), sel = $('#joint-sel'); cons
 guard('stability', () => stability(DATA));
 guard('region', () => {      // the country for the shop links: saved choice, else a guess from the language of the browser
   const P = $$('select[data-region]'); if (!P.length) return; const l = (navigator.language || '').toLowerCase(), cc = l.split('-')[1];
-  const guess = { us: 'us', ca: 'ca', gb: 'uk', ie: 'uk', au: 'au', nz: 'nz' }[cc] || (/^(de|fr|nl|da|it|es|pt|sv|fi|pl|cs|sk|hu|el|ro|bg|hr|sl|et|lv|lt)\b/.test(l) && !/-(br|mx|ar|co|cl|pe)$/.test(l) ? 'eu' : 'us');
+  const guess = { us: 'us', ca: 'ca', gb: 'uk', ie: 'eu', au: 'au', nz: 'nz' }[cc] || (/^(de|fr|nl|da|it|es|pt|sv|fi|pl|cs|sk|hu|el|ro|bg|hr|sl|et|lv|lt)\b/.test(l) && !/-(br|mx|ar|co|cl|pe)$/.test(l) ? 'eu' : 'us');
   const set = r => { P.forEach(s => { s.value = r; }); $$('.rg').forEach(e => e.toggleAttribute('data-on', e.dataset.r === r)); }, saved = store.get('region');
   P.forEach(s => s.addEventListener('change', () => { const y = s.getBoundingClientRect().top; store.set('region', s.value); set(s.value); scrollBy(0, s.getBoundingClientRect().top - y); })); set([...P[0].options].some(o => o.value === saved) ? saved : guess);
 });
 guard('checks', () => $$('input[data-k]').forEach(i => { i.checked = store.get(i.dataset.k) === '1'; i.addEventListener('change', () => { store.set(i.dataset.k, i.checked ? '1' : '0'); count(); }); }));
 const count = () => { document.dispatchEvent(new Event('ticks')); $$('[data-count]').forEach(c => { const a = $$('input[data-k]', $(c.dataset.count)); c.textContent = `${a.filter(i => i.checked).length} of ${a.length} done`; }); }; count();
-$('#reset-checks')?.addEventListener('click', () => { $$('input[data-k]').forEach(i => { i.checked = false; store.set(i.dataset.k, '0'); }); count(); });
+// Scoped to #need so clearing shopping ticks never wipes Steps 1-12 or Arrival checklist!
+$('#reset-checks')?.addEventListener('click', () => { $$('#need input[data-k]').forEach(i => { i.checked = false; store.set(i.dataset.k, '0'); }); count(); });
 guard('gap', () => { const g = $('#gap-sel'); g.addEventListener('change', () => { $$('[data-gap]').forEach(t => { t.textContent = (+g.value).toFixed(1); }); $$('[data-gapin]').forEach(i => { i.dataset.nom = g.value; i.dispatchEvent(new Event('input')); }); }); });
-guard('measure', () => $$('[data-nom]').forEach(i => { const out = i.closest('tr').querySelector('.res'), f = () => { const v = parseFloat(i.value); if (!isFinite(v)) { out.textContent = ''; out.className = 'res'; return; } const dp = +i.dataset.dp || 1, d = v - +(+i.dataset.nom).toFixed(dp), ok = Math.abs(d) <= +i.dataset.tol + 1e-4; out.textContent = (d >= 0 ? '+' : '') + d.toFixed(+i.dataset.dp || 1) + (ok ? ' in tolerance' : ' out of tolerance'); out.className = 'res ' + (ok ? 'pass' : 'fail'); }; i.addEventListener('input', f); }));
+guard('measure', () => {
+  const gapIns = $$('[data-gapin]');
+  const judgeOne = i => {
+    const out = i.closest('tr').querySelector('.res'), v = parseFloat(i.value);
+    if (!isFinite(v)) { out.textContent = ''; out.className = 'res'; return; }
+    const dp = +i.dataset.dp || 1, d = v - +(+i.dataset.nom).toFixed(dp);
+    let ok = Math.abs(d) <= +i.dataset.tol + 1e-4, msg = (d >= 0 ? '+' : '') + d.toFixed(dp);
+    if (i.dataset.min != null && v < +i.dataset.min - 1e-6) { ok = false; msg += ' (cannot be negative)'; }
+    else if (ok && i.hasAttribute('data-gapin') && gapIns.length === 2) {
+      const a = parseFloat(gapIns[0].value), b = parseFloat(gapIns[1].value);
+      if (isFinite(a) && isFinite(b) && Math.abs(a - b) > 0.4 + 1e-4) { ok = false; msg += ` (front/rear differ by ${Math.abs(a - b).toFixed(1)} > 0.4)`; }
+    }
+    out.textContent = msg + (ok ? ' in tolerance' : ' out of tolerance'); out.className = 'res ' + (ok ? 'pass' : 'fail');
+  };
+  $$('[data-nom]').forEach(i => i.addEventListener('input', () => { if (i.hasAttribute('data-gapin')) gapIns.forEach(judgeOne); else judgeOne(i); }));
+});
 guard('keep', () => {      // measured values and the choice of wood stay in this browser, and are judged again after a reload or a step back
   const N = $$('[data-nom]'), g = $('#gap-sel'), again = () => { g.dispatchEvent(new Event('change')); N.forEach(i => i.dispatchEvent(new Event('input'))); };
   const old = store.get('gap'); if (old && [...g.options].some(o => o.text === old)) g.selectedIndex = [...g.options].findIndex(o => o.text === old); N.forEach((i, n) => { const v = store.get('m' + n); if (v) i.value = v; i.addEventListener('input', () => store.set('m' + n, i.value)); }); g.addEventListener('change', () => store.set('gap', g.selectedOptions[0].text));

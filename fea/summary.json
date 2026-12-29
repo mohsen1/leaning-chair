@@ -1,37 +1,37 @@
 {
- "status": "complete, version 2 (twin tenons). Calculated, not tested.",
- "note": "Moments in N.m from the solid model of the whole chair with perfect glue. Strength = 0.80 x calibrated joint model, mean value. use_percent = bending alone; combined_use_percent = same joint with all end forces together. Seen from the front the chair leans right, for the person sitting on it left.",
+ "status": "complete, version 3 (loose twin tenons H02..H07 + structural toughened epoxy + flat-cut 10 deg feet). Calculated, not tested.",
+ "note": "Moments in N.m from the solid model of the whole chair with flat-cut feet and backrest load on the true seat centreline. Strength = 0.80 x calibrated loose-twin-tenon joint model (epoxy bondline stiffness, conservative Kasal cohesive baseline), mean value. use_percent = bending alone; combined_use_percent = same joint with all end forces together. Seen from the front the chair leans right, for the person sitting on it left.",
  "capacity": {
-  "J01": 39.6,
-  "J02": 68.2,
-  "J03": 25.5,
-  "J04": 68.2,
-  "J05": 51.0,
-  "J06": 68.2,
-  "J07": 50.9,
-  "J08": 20.1,
-  "J09": 68.2,
-  "J10": 51.0,
-  "J11": 68.2,
-  "J12": 68.2,
-  "J13": 68.2,
-  "J14": 68.2
+  "J01": 38.4,
+  "J02": 64.6,
+  "J03": 25.7,
+  "J04": 64.6,
+  "J05": 42.3,
+  "J06": 64.6,
+  "J07": 52.6,
+  "J08": 20.2,
+  "J09": 64.6,
+  "J10": 42.3,
+  "J11": 64.6,
+  "J12": 64.6,
+  "J13": 64.6,
+  "J14": 64.6
  },
  "capacity_weak_piece": {
-  "J01": 22.5,
-  "J02": 38.7,
-  "J03": 14.5,
-  "J04": 38.7,
-  "J05": 28.9,
-  "J06": 38.7,
-  "J07": 28.9,
-  "J08": 11.4,
-  "J09": 38.7,
-  "J10": 28.9,
-  "J11": 38.7,
-  "J12": 38.7,
-  "J13": 38.7,
-  "J14": 38.7
+  "J01": 21.8,
+  "J02": 36.7,
+  "J03": 14.6,
+  "J04": 36.7,
+  "J05": 24.0,
+  "J06": 36.7,
+  "J07": 29.8,
+  "J08": 11.5,
+  "J09": 36.7,
+  "J10": 24.0,
+  "J11": 36.7,
+  "J12": 36.7,
+  "J13": 36.7,
+  "J14": 36.7
  },
  "cases": [
   {
@@ -39,36 +39,36 @@
    "name": "Daily use: 110 kg seated, centred",
    "plain_name": "A heavy person (110 kg) sits in the middle",
    "worst_joint": "J03",
-   "moment_Nm": 9.2,
-   "mean_strength_Nm": 25.5,
+   "moment_Nm": 9.3,
+   "mean_strength_Nm": 25.7,
    "use_percent": 36,
    "combined_use_percent": 41,
-   "back_movement_mm": 1.8,
+   "back_movement_mm": 1.9,
    "combined_worst_joint": "J07",
    "combined_worst_use_percent": 41,
-   "report_joint": "J03",
-   "report_joint_pair": "J03 with J07",
-   "report_use_percent": 41,
-   "report_use_percent_weak_joint": 72,
+   "report_joint": "J01",
+   "report_joint_pair": "J01 with J08",
+   "report_use_percent": 48,
+   "report_use_percent_weak_joint": 84,
    "report_basis": "short-term strength",
-   "report_model": "solid model"
+   "report_model": "beam model"
   },
   {
    "id": "U2",
    "name": "Daily use: 110 kg, 60 mm to lean side, leaning back",
    "plain_name": "A heavy person (110 kg) sits off centre and leans back",
    "worst_joint": "J03",
-   "moment_Nm": 10.2,
-   "mean_strength_Nm": 25.5,
-   "use_percent": 40,
-   "combined_use_percent": 49,
-   "back_movement_mm": 3.7,
-   "combined_worst_joint": "J09",
-   "combined_worst_use_percent": 50,
-   "report_joint": "J09",
-   "report_joint_pair": "J09",
-   "report_use_percent": 51,
-   "report_use_percent_weak_joint": 90,
+   "moment_Nm": 11.0,
+   "mean_strength_Nm": 25.7,
+   "use_percent": 43,
+   "combined_use_percent": 51,
+   "back_movement_mm": 3.8,
+   "combined_worst_joint": "J07",
+   "combined_worst_use_percent": 51,
+   "report_joint": "J03",
+   "report_joint_pair": "J03 with J07",
+   "report_use_percent": 54,
+   "report_use_percent_weak_joint": 95,
    "report_basis": "short-term strength",
    "report_model": "beam model"
   },
@@ -77,55 +77,55 @@
    "name": "Seat static 1300 N",
    "plain_name": "Laboratory test: 1300 N (130 kg) pressed on the seat",
    "worst_joint": "J03",
-   "moment_Nm": 11.1,
-   "mean_strength_Nm": 25.5,
-   "use_percent": 43,
+   "moment_Nm": 11.2,
+   "mean_strength_Nm": 25.7,
+   "use_percent": 44,
    "combined_use_percent": 49,
-   "back_movement_mm": 2.1,
+   "back_movement_mm": 2.3,
    "combined_worst_joint": "J07",
    "combined_worst_use_percent": 49,
-   "report_joint": "J03",
-   "report_joint_pair": "J03 with J07",
-   "report_use_percent": 50,
-   "report_use_percent_weak_joint": 88,
+   "report_joint": "J01",
+   "report_joint_pair": "J01 with J08",
+   "report_use_percent": 58,
+   "report_use_percent_weak_joint": 102,
    "report_basis": "short-term strength",
    "report_model": "beam model"
   },
   {
    "id": "S2",
-   "name": "Seat 1450 N + back rail 367 N",
+   "name": "Seat 1450 N + back rail 328 N",
    "plain_name": "Laboratory test: hard push against the back while 145 kg press on the seat",
    "worst_joint": "J03",
-   "moment_Nm": 21.0,
-   "mean_strength_Nm": 25.5,
-   "use_percent": 82,
-   "combined_use_percent": 108,
-   "back_movement_mm": 11.3,
+   "moment_Nm": 21.5,
+   "mean_strength_Nm": 25.7,
+   "use_percent": 84,
+   "combined_use_percent": 106,
+   "back_movement_mm": 8.7,
    "combined_worst_joint": "J07",
-   "combined_worst_use_percent": 108,
+   "combined_worst_use_percent": 106,
    "report_joint": "J03",
    "report_joint_pair": "J03 with J07",
    "report_use_percent": 108,
-   "report_use_percent_weak_joint": 189,
+   "report_use_percent_weak_joint": 190,
    "report_basis": "short-term strength",
-   "report_model": "solid model"
+   "report_model": "beam model"
   },
   {
    "id": "S3",
    "name": "Front edge 1300 N",
    "plain_name": "Laboratory test: 130 kg on the front edge of the seat",
    "worst_joint": "J01",
-   "moment_Nm": 18.9,
-   "mean_strength_Nm": 40.6,
+   "moment_Nm": 19.1,
+   "mean_strength_Nm": 41.0,
    "use_percent": 47,
-   "combined_use_percent": 45,
-   "back_movement_mm": 1.2,
+   "combined_use_percent": 49,
+   "back_movement_mm": 1.3,
    "combined_worst_joint": "J01",
-   "combined_worst_use_percent": 45,
-   "report_joint": "J10",
-   "report_joint_pair": "J10",
-   "report_use_percent": 50,
-   "report_use_percent_weak_joint": 88,
+   "combined_worst_use_percent": 49,
+   "report_joint": "J01",
+   "report_joint_pair": "J01 with J08",
+   "report_use_percent": 63,
+   "report_use_percent_weak_joint": 111,
    "report_basis": "short-term strength",
    "report_model": "beam model"
   },
@@ -137,14 +137,14 @@
    "moment_Nm": 12.4,
    "mean_strength_Nm": 21.4,
    "use_percent": 58,
-   "combined_use_percent": 73,
+   "combined_use_percent": 74,
    "back_movement_mm": 5.4,
    "combined_worst_joint": "J01",
-   "combined_worst_use_percent": 73,
+   "combined_worst_use_percent": 74,
    "report_joint": "J01",
    "report_joint_pair": "J01 with J08",
-   "report_use_percent": 87,
-   "report_use_percent_weak_joint": 153,
+   "report_use_percent": 85,
+   "report_use_percent_weak_joint": 150,
    "report_basis": "short-term strength",
    "report_model": "beam model"
   },
@@ -153,367 +153,367 @@
    "name": "Sideways 300 N to lean side + 1000 N",
    "plain_name": "Laboratory test: chair pushed sideways, in the direction it leans",
    "worst_joint": "J02",
-   "moment_Nm": 58.0,
-   "mean_strength_Nm": 68.7,
-   "use_percent": 84,
+   "moment_Nm": 57.3,
+   "mean_strength_Nm": 65.4,
+   "use_percent": 88,
    "combined_use_percent": 84,
    "back_movement_mm": 9.0,
    "combined_worst_joint": "J02",
    "combined_worst_use_percent": 84,
-   "report_joint": "J02",
-   "report_joint_pair": "J02",
-   "report_use_percent": 84,
-   "report_use_percent_weak_joint": 149,
+   "report_joint": "J03",
+   "report_joint_pair": "J03 with J07",
+   "report_use_percent": 102,
+   "report_use_percent_weak_joint": 180,
    "report_basis": "short-term strength",
-   "report_model": "solid model"
+   "report_model": "beam model"
   },
   {
    "id": "S5b",
    "name": "Sideways 300 N away from lean + 1000 N",
    "plain_name": "Laboratory test: chair pushed sideways, against the lean",
    "worst_joint": "J01",
-   "moment_Nm": 34.8,
-   "mean_strength_Nm": 39.6,
-   "use_percent": 88,
-   "combined_use_percent": 80,
-   "back_movement_mm": 4.6,
+   "moment_Nm": 29.6,
+   "mean_strength_Nm": 38.4,
+   "use_percent": 77,
+   "combined_use_percent": 72,
+   "back_movement_mm": 3.0,
    "combined_worst_joint": "J01",
-   "combined_worst_use_percent": 80,
+   "combined_worst_use_percent": 72,
    "report_joint": "J01",
    "report_joint_pair": "J01 with J08",
-   "report_use_percent": 87,
-   "report_use_percent_weak_joint": 153,
+   "report_use_percent": 113,
+   "report_use_percent_weak_joint": 199,
    "report_basis": "short-term strength",
    "report_model": "beam model"
   },
   {
    "id": "D1",
-   "name": "Durability 1000 N + back rail 245 N",
+   "name": "Durability 1000 N + back rail 219 N",
    "plain_name": "Laboratory test: seat and back loaded 25,000 times",
    "worst_joint": "J03",
-   "moment_Nm": 14.2,
-   "mean_strength_Nm": 25.5,
-   "use_percent": 56,
-   "combined_use_percent": 72,
-   "back_movement_mm": 7.2,
+   "moment_Nm": 14.6,
+   "mean_strength_Nm": 25.7,
+   "use_percent": 57,
+   "combined_use_percent": 73,
+   "back_movement_mm": 5.8,
    "combined_worst_joint": "J07",
-   "combined_worst_use_percent": 72,
+   "combined_worst_use_percent": 73,
    "cycles": 25000,
    "strength_left_percent": 65,
-   "use_of_reduced_strength_percent": 111,
+   "use_of_reduced_strength_percent": 112,
    "report_joint": "J03",
    "report_joint_pair": "J03 with J07",
-   "report_use_percent": 111,
-   "report_use_percent_weak_joint": 196,
+   "report_use_percent": 113,
+   "report_use_percent_weak_joint": 199,
    "report_basis": "strength left after 25,000 loads, 65 % of the short-term strength",
-   "report_model": "solid model"
+   "report_model": "beam model"
   },
   {
    "id": "D2",
    "name": "Durability front corner 800 N, lean side",
    "plain_name": "Laboratory test: front corner loaded 20,000 times",
    "worst_joint": "J02",
-   "moment_Nm": 21.3,
-   "mean_strength_Nm": 68.7,
-   "use_percent": 31,
-   "combined_use_percent": 32,
-   "back_movement_mm": 1.4,
-   "combined_worst_joint": "J02",
-   "combined_worst_use_percent": 32,
+   "moment_Nm": 22.1,
+   "mean_strength_Nm": 65.4,
+   "use_percent": 34,
+   "combined_use_percent": 33,
+   "back_movement_mm": 1.5,
+   "combined_worst_joint": "J10",
+   "combined_worst_use_percent": 42,
    "cycles": 20000,
    "strength_left_percent": 66,
-   "use_of_reduced_strength_percent": 49,
+   "use_of_reduced_strength_percent": 64,
    "report_joint": "J10",
    "report_joint_pair": "J10",
-   "report_use_percent": 77,
-   "report_use_percent_weak_joint": 135,
+   "report_use_percent": 64,
+   "report_use_percent_weak_joint": 113,
    "report_basis": "strength left after 20,000 loads, 66 % of the short-term strength",
-   "report_model": "beam model"
+   "report_model": "solid model"
   }
  ],
  "report_note": "report_joint, report_use_percent: the larger value of the beam model and the solid model, all end forces together, share of the mean strength. D1 and D2 count against the strength that is left after the load cycles (report_basis). report_use_percent_weak_joint: the same divided by 0.57, the share for a weak joint (1 in 20). Over 100 = the joint is overloaded. In per_joint the value counts against the short-term strength in every case.",
  "per_joint": {
   "J01": {
    "U1": {
-    "moment_Nm": 10.8,
+    "moment_Nm": 10.9,
     "use_percent": 27,
-    "combined_use_percent": 38,
-    "report_use_percent": 38
+    "combined_use_percent": 39,
+    "report_use_percent": 48
    },
    "U2": {
-    "moment_Nm": 2.4,
-    "use_percent": 6,
-    "combined_use_percent": 14,
-    "report_use_percent": 34
+    "moment_Nm": 1.5,
+    "use_percent": 4,
+    "combined_use_percent": 22,
+    "report_use_percent": 22
    },
    "S1": {
-    "moment_Nm": 13.0,
+    "moment_Nm": 13.1,
     "use_percent": 32,
-    "combined_use_percent": 45,
-    "report_use_percent": 45
+    "combined_use_percent": 47,
+    "report_use_percent": 58
    },
    "S2": {
-    "moment_Nm": 7.8,
-    "use_percent": 19,
-    "combined_use_percent": 42,
-    "report_use_percent": 98
+    "moment_Nm": 6.0,
+    "use_percent": 15,
+    "combined_use_percent": 52,
+    "report_use_percent": 52
    },
    "S3": {
-    "moment_Nm": 18.9,
+    "moment_Nm": 19.1,
     "use_percent": 47,
-    "combined_use_percent": 45,
-    "report_use_percent": 50
+    "combined_use_percent": 49,
+    "report_use_percent": 63
    },
    "S4": {
-    "moment_Nm": 14.5,
-    "use_percent": 36,
-    "combined_use_percent": 73,
-    "report_use_percent": 87
+    "moment_Nm": 15.1,
+    "use_percent": 37,
+    "combined_use_percent": 74,
+    "report_use_percent": 85
    },
    "S5a": {
     "moment_Nm": 11.4,
     "use_percent": 28,
-    "combined_use_percent": 58,
-    "report_use_percent": 58
+    "combined_use_percent": 61,
+    "report_use_percent": 96
    },
    "S5b": {
-    "moment_Nm": 34.8,
-    "use_percent": 88,
-    "combined_use_percent": 80,
-    "report_use_percent": 87
+    "moment_Nm": 29.6,
+    "use_percent": 77,
+    "combined_use_percent": 72,
+    "report_use_percent": 113
    },
    "D1": {
-    "moment_Nm": 5.6,
-    "use_percent": 14,
-    "combined_use_percent": 27,
-    "report_use_percent": 65
+    "moment_Nm": 4.3,
+    "use_percent": 11,
+    "combined_use_percent": 34,
+    "report_use_percent": 34
    },
    "D2": {
     "moment_Nm": 4.3,
     "use_percent": 11,
-    "combined_use_percent": 16,
-    "report_use_percent": 16
+    "combined_use_percent": 18,
+    "report_use_percent": 27
    }
   },
   "J02": {
    "U1": {
-    "moment_Nm": 14.9,
-    "use_percent": 22,
-    "combined_use_percent": 23,
-    "report_use_percent": 23
+    "moment_Nm": 15.5,
+    "use_percent": 24,
+    "combined_use_percent": 24,
+    "report_use_percent": 24
    },
    "U2": {
-    "moment_Nm": 7.2,
+    "moment_Nm": 6.7,
     "use_percent": 10,
-    "combined_use_percent": 12,
-    "report_use_percent": 12
+    "combined_use_percent": 10,
+    "report_use_percent": 10
    },
    "S1": {
-    "moment_Nm": 18.0,
-    "use_percent": 26,
-    "combined_use_percent": 27,
-    "report_use_percent": 27
+    "moment_Nm": 18.7,
+    "use_percent": 29,
+    "combined_use_percent": 28,
+    "report_use_percent": 28
    },
    "S2": {
-    "moment_Nm": 7.0,
-    "use_percent": 10,
-    "combined_use_percent": 29,
-    "report_use_percent": 29
+    "moment_Nm": 7.5,
+    "use_percent": 11,
+    "combined_use_percent": 14,
+    "report_use_percent": 19
    },
    "S3": {
-    "moment_Nm": 26.1,
-    "use_percent": 38,
+    "moment_Nm": 27.1,
+    "use_percent": 41,
+    "combined_use_percent": 42,
+    "report_use_percent": 42
+   },
+   "S4": {
+    "moment_Nm": 25.3,
+    "use_percent": 39,
     "combined_use_percent": 40,
     "report_use_percent": 40
    },
-   "S4": {
-    "moment_Nm": 23.3,
-    "use_percent": 34,
-    "combined_use_percent": 37,
-    "report_use_percent": 37
-   },
    "S5a": {
-    "moment_Nm": 58.0,
-    "use_percent": 84,
+    "moment_Nm": 57.3,
+    "use_percent": 88,
     "combined_use_percent": 84,
     "report_use_percent": 84
    },
    "S5b": {
-    "moment_Nm": 4.9,
-    "use_percent": 7,
+    "moment_Nm": 6.2,
+    "use_percent": 9,
+    "combined_use_percent": 10,
+    "report_use_percent": 10
+   },
+   "D1": {
+    "moment_Nm": 5.4,
+    "use_percent": 8,
     "combined_use_percent": 15,
     "report_use_percent": 15
    },
-   "D1": {
-    "moment_Nm": 4.5,
-    "use_percent": 7,
-    "combined_use_percent": 11,
-    "report_use_percent": 12
-   },
    "D2": {
-    "moment_Nm": 21.3,
-    "use_percent": 31,
-    "combined_use_percent": 32,
-    "report_use_percent": 32
+    "moment_Nm": 22.1,
+    "use_percent": 34,
+    "combined_use_percent": 33,
+    "report_use_percent": 33
    }
   },
   "J03": {
    "U1": {
-    "moment_Nm": 9.2,
+    "moment_Nm": 9.3,
     "use_percent": 36,
     "combined_use_percent": 41,
-    "report_use_percent": 41
+    "report_use_percent": 44
    },
    "U2": {
-    "moment_Nm": 10.2,
-    "use_percent": 40,
-    "combined_use_percent": 49,
-    "report_use_percent": 49
+    "moment_Nm": 11.0,
+    "use_percent": 43,
+    "combined_use_percent": 51,
+    "report_use_percent": 54
    },
    "S1": {
-    "moment_Nm": 11.1,
-    "use_percent": 43,
+    "moment_Nm": 11.2,
+    "use_percent": 44,
     "combined_use_percent": 49,
-    "report_use_percent": 50
+    "report_use_percent": 53
    },
    "S2": {
-    "moment_Nm": 21.0,
-    "use_percent": 82,
-    "combined_use_percent": 108,
+    "moment_Nm": 21.5,
+    "use_percent": 84,
+    "combined_use_percent": 106,
     "report_use_percent": 108
    },
    "S3": {
-    "moment_Nm": 6.0,
+    "moment_Nm": 6.1,
     "use_percent": 24,
     "combined_use_percent": 26,
-    "report_use_percent": 37
+    "report_use_percent": 27
    },
    "S4": {
-    "moment_Nm": 5.5,
+    "moment_Nm": 5.6,
     "use_percent": 22,
-    "combined_use_percent": 26,
-    "report_use_percent": 26
+    "combined_use_percent": 27,
+    "report_use_percent": 44
    },
    "S5a": {
-    "moment_Nm": 17.7,
-    "use_percent": 69,
-    "combined_use_percent": 75,
-    "report_use_percent": 75
+    "moment_Nm": 17.5,
+    "use_percent": 68,
+    "combined_use_percent": 74,
+    "report_use_percent": 102
    },
    "S5b": {
-    "moment_Nm": 20.4,
-    "use_percent": 79,
-    "combined_use_percent": 77,
-    "report_use_percent": 77
+    "moment_Nm": 17.3,
+    "use_percent": 66,
+    "combined_use_percent": 64,
+    "report_use_percent": 104
    },
    "D1": {
-    "moment_Nm": 14.2,
-    "use_percent": 56,
-    "combined_use_percent": 72,
-    "report_use_percent": 72
+    "moment_Nm": 14.6,
+    "use_percent": 57,
+    "combined_use_percent": 73,
+    "report_use_percent": 73
    },
    "D2": {
     "moment_Nm": 2.2,
     "use_percent": 8,
     "combined_use_percent": 9,
-    "report_use_percent": 12
+    "report_use_percent": 13
    }
   },
   "J04": {
    "U1": {
-    "moment_Nm": 12.0,
-    "use_percent": 17,
+    "moment_Nm": 12.4,
+    "use_percent": 19,
     "combined_use_percent": 18,
     "report_use_percent": 18
    },
    "U2": {
-    "moment_Nm": 17.9,
-    "use_percent": 26,
-    "combined_use_percent": 28,
-    "report_use_percent": 28
+    "moment_Nm": 19.6,
+    "use_percent": 30,
+    "combined_use_percent": 29,
+    "report_use_percent": 29
    },
    "S1": {
-    "moment_Nm": 14.4,
-    "use_percent": 21,
+    "moment_Nm": 15.0,
+    "use_percent": 23,
     "combined_use_percent": 22,
     "report_use_percent": 22
    },
    "S2": {
-    "moment_Nm": 29.1,
-    "use_percent": 42,
+    "moment_Nm": 30.3,
+    "use_percent": 46,
     "combined_use_percent": 48,
     "report_use_percent": 48
    },
    "S3": {
-    "moment_Nm": 8.1,
-    "use_percent": 12,
+    "moment_Nm": 8.4,
+    "use_percent": 13,
     "combined_use_percent": 12,
     "report_use_percent": 12
    },
    "S4": {
-    "moment_Nm": 6.7,
-    "use_percent": 10,
-    "combined_use_percent": 19,
-    "report_use_percent": 19
+    "moment_Nm": 7.0,
+    "use_percent": 11,
+    "combined_use_percent": 20,
+    "report_use_percent": 20
    },
    "S5a": {
-    "moment_Nm": 43.0,
-    "use_percent": 63,
+    "moment_Nm": 42.7,
+    "use_percent": 65,
     "combined_use_percent": 61,
-    "report_use_percent": 61
+    "report_use_percent": 66
    },
    "S5b": {
-    "moment_Nm": 2.2,
-    "use_percent": 3,
-    "combined_use_percent": 8,
+    "moment_Nm": 0.9,
+    "use_percent": 1,
+    "combined_use_percent": 5,
     "report_use_percent": 10
    },
    "D1": {
-    "moment_Nm": 20.1,
-    "use_percent": 29,
+    "moment_Nm": 20.6,
+    "use_percent": 31,
     "combined_use_percent": 32,
     "report_use_percent": 32
    },
    "D2": {
-    "moment_Nm": 5.8,
-    "use_percent": 8,
-    "combined_use_percent": 12,
-    "report_use_percent": 12
+    "moment_Nm": 5.9,
+    "use_percent": 9,
+    "combined_use_percent": 13,
+    "report_use_percent": 13
    }
   },
   "J05": {
    "U1": {
-    "moment_Nm": 2.5,
+    "moment_Nm": 2.6,
     "use_percent": 5,
-    "combined_use_percent": null,
-    "report_use_percent": 7
-   },
-   "U2": {
-    "moment_Nm": 4.1,
-    "use_percent": 8,
-    "combined_use_percent": null,
-    "report_use_percent": 13
-   },
-   "S1": {
-    "moment_Nm": 3.0,
-    "use_percent": 6,
     "combined_use_percent": null,
     "report_use_percent": 8
    },
-   "S2": {
-    "moment_Nm": 6.7,
-    "use_percent": 13,
+   "U2": {
+    "moment_Nm": 5.0,
+    "use_percent": 10,
     "combined_use_percent": null,
-    "report_use_percent": 27
+    "report_use_percent": 16
+   },
+   "S1": {
+    "moment_Nm": 3.1,
+    "use_percent": 6,
+    "combined_use_percent": null,
+    "report_use_percent": 10
+   },
+   "S2": {
+    "moment_Nm": 8.1,
+    "use_percent": 16,
+    "combined_use_percent": null,
+    "report_use_percent": 32
    },
    "S3": {
-    "moment_Nm": 1.7,
-    "use_percent": 3,
+    "moment_Nm": 1.8,
+    "use_percent": 4,
     "combined_use_percent": null,
-    "report_use_percent": 5
+    "report_use_percent": 6
    },
    "S4": {
-    "moment_Nm": 0.5,
+    "moment_Nm": 0.6,
     "use_percent": 1,
     "combined_use_percent": null,
     "report_use_percent": 4
@@ -522,37 +522,37 @@
     "moment_Nm": 9.7,
     "use_percent": 19,
     "combined_use_percent": null,
-    "report_use_percent": 25
+    "report_use_percent": 30
    },
    "S5b": {
     "moment_Nm": 0.5,
     "use_percent": 1,
     "combined_use_percent": null,
-    "report_use_percent": 10
+    "report_use_percent": 12
    },
    "D1": {
-    "moment_Nm": 4.7,
-    "use_percent": 9,
+    "moment_Nm": 5.5,
+    "use_percent": 11,
     "combined_use_percent": null,
-    "report_use_percent": 18
+    "report_use_percent": 22
    },
    "D2": {
     "moment_Nm": 1.3,
-    "use_percent": 2,
+    "use_percent": 3,
     "combined_use_percent": null,
     "report_use_percent": 3
    }
   },
   "J06": {
    "U1": {
-    "moment_Nm": 2.3,
-    "use_percent": 3,
+    "moment_Nm": 2.4,
+    "use_percent": 4,
     "combined_use_percent": null,
     "report_use_percent": 6
    },
    "U2": {
-    "moment_Nm": 2.3,
-    "use_percent": 3,
+    "moment_Nm": 2.9,
+    "use_percent": 4,
     "combined_use_percent": null,
     "report_use_percent": 8
    },
@@ -560,16 +560,16 @@
     "moment_Nm": 2.8,
     "use_percent": 4,
     "combined_use_percent": null,
-    "report_use_percent": 7
+    "report_use_percent": 8
    },
    "S2": {
-    "moment_Nm": 5.1,
-    "use_percent": 7,
+    "moment_Nm": 5.9,
+    "use_percent": 9,
     "combined_use_percent": null,
-    "report_use_percent": 19
+    "report_use_percent": 20
    },
    "S3": {
-    "moment_Nm": 1.5,
+    "moment_Nm": 1.6,
     "use_percent": 2,
     "combined_use_percent": null,
     "report_use_percent": 5
@@ -581,276 +581,276 @@
     "report_use_percent": 4
    },
    "S5a": {
-    "moment_Nm": 3.0,
-    "use_percent": 4,
-    "combined_use_percent": null,
-    "report_use_percent": 14
-   },
-   "S5b": {
-    "moment_Nm": 6.7,
-    "use_percent": 10,
+    "moment_Nm": 3.1,
+    "use_percent": 5,
     "combined_use_percent": null,
     "report_use_percent": 15
    },
+   "S5b": {
+    "moment_Nm": 5.8,
+    "use_percent": 9,
+    "combined_use_percent": null,
+    "report_use_percent": 16
+   },
    "D1": {
-    "moment_Nm": 3.4,
-    "use_percent": 5,
+    "moment_Nm": 4.0,
+    "use_percent": 6,
     "combined_use_percent": null,
     "report_use_percent": 13
    },
    "D2": {
     "moment_Nm": 0.3,
-    "use_percent": 0,
+    "use_percent": 1,
     "combined_use_percent": null,
     "report_use_percent": 2
    }
   },
   "J07": {
    "U1": {
-    "moment_Nm": 7.4,
+    "moment_Nm": 7.3,
     "use_percent": 14,
     "combined_use_percent": 41,
-    "report_use_percent": 41
+    "report_use_percent": 44
    },
    "U2": {
-    "moment_Nm": 15.6,
-    "use_percent": 29,
-    "combined_use_percent": 49,
-    "report_use_percent": 49
+    "moment_Nm": 18.1,
+    "use_percent": 34,
+    "combined_use_percent": 51,
+    "report_use_percent": 54
    },
    "S1": {
-    "moment_Nm": 8.9,
-    "use_percent": 17,
+    "moment_Nm": 8.8,
+    "use_percent": 16,
     "combined_use_percent": 49,
-    "report_use_percent": 50
+    "report_use_percent": 53
    },
    "S2": {
-    "moment_Nm": 41.2,
-    "use_percent": 78,
-    "combined_use_percent": 108,
+    "moment_Nm": 44.2,
+    "use_percent": 82,
+    "combined_use_percent": 106,
     "report_use_percent": 108
    },
    "S3": {
-    "moment_Nm": 7.8,
-    "use_percent": 15,
+    "moment_Nm": 7.7,
+    "use_percent": 14,
     "combined_use_percent": 26,
-    "report_use_percent": 37
+    "report_use_percent": 27
    },
    "S4": {
-    "moment_Nm": 7.9,
+    "moment_Nm": 8.0,
     "use_percent": 15,
-    "combined_use_percent": 26,
-    "report_use_percent": 26
+    "combined_use_percent": 27,
+    "report_use_percent": 44
    },
    "S5a": {
     "moment_Nm": 8.8,
-    "use_percent": 17,
-    "combined_use_percent": 75,
-    "report_use_percent": 75
+    "use_percent": 16,
+    "combined_use_percent": 74,
+    "report_use_percent": 102
    },
    "S5b": {
-    "moment_Nm": 5.6,
-    "use_percent": 11,
-    "combined_use_percent": 77,
-    "report_use_percent": 77
+    "moment_Nm": 5.5,
+    "use_percent": 10,
+    "combined_use_percent": 64,
+    "report_use_percent": 104
    },
    "D1": {
-    "moment_Nm": 27.5,
-    "use_percent": 52,
-    "combined_use_percent": 72,
-    "report_use_percent": 72
+    "moment_Nm": 29.7,
+    "use_percent": 55,
+    "combined_use_percent": 73,
+    "report_use_percent": 73
    },
    "D2": {
     "moment_Nm": 2.1,
     "use_percent": 4,
     "combined_use_percent": 9,
-    "report_use_percent": 10
+    "report_use_percent": 13
    }
   },
   "J08": {
    "U1": {
     "moment_Nm": 6.0,
     "use_percent": 28,
-    "combined_use_percent": 38,
-    "report_use_percent": 38
+    "combined_use_percent": 39,
+    "report_use_percent": 48
    },
    "U2": {
-    "moment_Nm": 2.4,
-    "use_percent": 12,
-    "combined_use_percent": 14,
-    "report_use_percent": 34
+    "moment_Nm": 4.0,
+    "use_percent": 20,
+    "combined_use_percent": 22,
+    "report_use_percent": 22
    },
    "S1": {
-    "moment_Nm": 7.3,
+    "moment_Nm": 7.2,
     "use_percent": 34,
-    "combined_use_percent": 45,
-    "report_use_percent": 45
+    "combined_use_percent": 47,
+    "report_use_percent": 58
    },
    "S2": {
-    "moment_Nm": 7.9,
-    "use_percent": 39,
-    "combined_use_percent": 42,
-    "report_use_percent": 98
+    "moment_Nm": 10.2,
+    "use_percent": 50,
+    "combined_use_percent": 52,
+    "report_use_percent": 52
    },
    "S3": {
     "moment_Nm": 4.8,
-    "use_percent": 22,
-    "combined_use_percent": 45,
-    "report_use_percent": 50
+    "use_percent": 23,
+    "combined_use_percent": 49,
+    "report_use_percent": 63
    },
    "S4": {
     "moment_Nm": 12.4,
     "use_percent": 58,
-    "combined_use_percent": 73,
-    "report_use_percent": 87
+    "combined_use_percent": 74,
+    "report_use_percent": 85
    },
    "S5a": {
-    "moment_Nm": 9.4,
-    "use_percent": 44,
-    "combined_use_percent": 58,
-    "report_use_percent": 58
+    "moment_Nm": 9.3,
+    "use_percent": 43,
+    "combined_use_percent": 61,
+    "report_use_percent": 96
    },
    "S5b": {
-    "moment_Nm": 6.9,
-    "use_percent": 32,
-    "combined_use_percent": 80,
-    "report_use_percent": 87
+    "moment_Nm": 6.4,
+    "use_percent": 30,
+    "combined_use_percent": 72,
+    "report_use_percent": 113
    },
    "D1": {
-    "moment_Nm": 5.0,
-    "use_percent": 25,
-    "combined_use_percent": 27,
-    "report_use_percent": 65
+    "moment_Nm": 6.6,
+    "use_percent": 33,
+    "combined_use_percent": 34,
+    "report_use_percent": 34
    },
    "D2": {
-    "moment_Nm": 2.0,
+    "moment_Nm": 2.1,
     "use_percent": 10,
-    "combined_use_percent": 16,
-    "report_use_percent": 16
+    "combined_use_percent": 18,
+    "report_use_percent": 27
    }
   },
   "J09": {
    "U1": {
     "moment_Nm": 8.3,
-    "use_percent": 12,
-    "combined_use_percent": 21,
-    "report_use_percent": 23
-   },
-   "U2": {
-    "moment_Nm": 24.2,
-    "use_percent": 35,
-    "combined_use_percent": 50,
-    "report_use_percent": 51
-   },
-   "S1": {
-    "moment_Nm": 10.0,
-    "use_percent": 15,
-    "combined_use_percent": 25,
+    "use_percent": 13,
+    "combined_use_percent": 22,
     "report_use_percent": 25
    },
+   "U2": {
+    "moment_Nm": 21.9,
+    "use_percent": 34,
+    "combined_use_percent": 48,
+    "report_use_percent": 48
+   },
+   "S1": {
+    "moment_Nm": 9.9,
+    "use_percent": 15,
+    "combined_use_percent": 27,
+    "report_use_percent": 27
+   },
    "S2": {
-    "moment_Nm": 51.2,
-    "use_percent": 75,
-    "combined_use_percent": 96,
-    "report_use_percent": 97
+    "moment_Nm": 40.6,
+    "use_percent": 62,
+    "combined_use_percent": 82,
+    "report_use_percent": 82
    },
    "S3": {
     "moment_Nm": 9.1,
-    "use_percent": 13,
-    "combined_use_percent": 16,
-    "report_use_percent": 23
-   },
-   "S4": {
-    "moment_Nm": 7.8,
-    "use_percent": 11,
-    "combined_use_percent": 16,
+    "use_percent": 14,
+    "combined_use_percent": 17,
     "report_use_percent": 25
    },
+   "S4": {
+    "moment_Nm": 7.4,
+    "use_percent": 11,
+    "combined_use_percent": 19,
+    "report_use_percent": 26
+   },
    "S5a": {
-    "moment_Nm": 6.2,
+    "moment_Nm": 6.1,
     "use_percent": 9,
-    "combined_use_percent": 20,
-    "report_use_percent": 20
+    "combined_use_percent": 24,
+    "report_use_percent": 24
    },
    "S5b": {
     "moment_Nm": 10.2,
-    "use_percent": 15,
-    "combined_use_percent": 22,
-    "report_use_percent": 22
+    "use_percent": 16,
+    "combined_use_percent": 23,
+    "report_use_percent": 23
    },
    "D1": {
-    "moment_Nm": 34.6,
-    "use_percent": 50,
-    "combined_use_percent": 65,
-    "report_use_percent": 66
+    "moment_Nm": 27.3,
+    "use_percent": 42,
+    "combined_use_percent": 55,
+    "report_use_percent": 55
    },
    "D2": {
     "moment_Nm": 8.4,
-    "use_percent": 12,
+    "use_percent": 13,
     "combined_use_percent": 15,
-    "report_use_percent": 22
+    "report_use_percent": 23
    }
   },
   "J10": {
    "U1": {
     "moment_Nm": 7.2,
-    "use_percent": 14,
-    "combined_use_percent": 25,
-    "report_use_percent": 34
+    "use_percent": 17,
+    "combined_use_percent": 28,
+    "report_use_percent": 40
    },
    "U2": {
-    "moment_Nm": 2.6,
-    "use_percent": 5,
-    "combined_use_percent": 8,
-    "report_use_percent": 29
+    "moment_Nm": 1.0,
+    "use_percent": 2,
+    "combined_use_percent": 16,
+    "report_use_percent": 35
    },
    "S1": {
     "moment_Nm": 8.7,
-    "use_percent": 17,
-    "combined_use_percent": 30,
-    "report_use_percent": 40
+    "use_percent": 21,
+    "combined_use_percent": 33,
+    "report_use_percent": 49
    },
    "S2": {
-    "moment_Nm": 19.0,
-    "use_percent": 37,
-    "combined_use_percent": 40,
-    "report_use_percent": 66
+    "moment_Nm": 11.4,
+    "use_percent": 22,
+    "combined_use_percent": 35,
+    "report_use_percent": 35
    },
    "S3": {
     "moment_Nm": 5.9,
-    "use_percent": 12,
-    "combined_use_percent": 30,
-    "report_use_percent": 50
+    "use_percent": 14,
+    "combined_use_percent": 48,
+    "report_use_percent": 61
    },
    "S4": {
-    "moment_Nm": 17.1,
-    "use_percent": 34,
-    "combined_use_percent": 48,
-    "report_use_percent": 65
+    "moment_Nm": 16.9,
+    "use_percent": 40,
+    "combined_use_percent": 52,
+    "report_use_percent": 52
    },
    "S5a": {
     "moment_Nm": 4.6,
-    "use_percent": 9,
-    "combined_use_percent": 24,
-    "report_use_percent": 46
+    "use_percent": 11,
+    "combined_use_percent": 47,
+    "report_use_percent": 55
    },
    "S5b": {
-    "moment_Nm": 8.1,
-    "use_percent": 16,
-    "combined_use_percent": 28,
-    "report_use_percent": 40
+    "moment_Nm": 8.2,
+    "use_percent": 19,
+    "combined_use_percent": 31,
+    "report_use_percent": 49
    },
    "D1": {
-    "moment_Nm": 12.5,
-    "use_percent": 24,
-    "combined_use_percent": 27,
-    "report_use_percent": 44
+    "moment_Nm": 7.4,
+    "use_percent": 14,
+    "combined_use_percent": 24,
+    "report_use_percent": 24
    },
    "D2": {
     "moment_Nm": 5.6,
-    "use_percent": 11,
-    "combined_use_percent": 28,
-    "report_use_percent": 50
+    "use_percent": 13,
+    "combined_use_percent": 42,
+    "report_use_percent": 42
    }
   },
   "J11": {
@@ -861,10 +861,10 @@
     "report_use_percent": 4
    },
    "U2": {
-    "moment_Nm": 6.6,
-    "use_percent": 10,
+    "moment_Nm": 10.1,
+    "use_percent": 15,
     "combined_use_percent": null,
-    "report_use_percent": 15
+    "report_use_percent": 16
    },
    "S1": {
     "moment_Nm": 0.7,
@@ -873,22 +873,22 @@
     "report_use_percent": 5
    },
    "S2": {
-    "moment_Nm": 18.0,
-    "use_percent": 26,
+    "moment_Nm": 24.3,
+    "use_percent": 37,
     "combined_use_percent": null,
-    "report_use_percent": 34
+    "report_use_percent": 36
    },
    "S3": {
     "moment_Nm": 2.3,
-    "use_percent": 3,
+    "use_percent": 4,
     "combined_use_percent": null,
-    "report_use_percent": 11
+    "report_use_percent": 12
    },
    "S4": {
-    "moment_Nm": 13.3,
-    "use_percent": 19,
+    "moment_Nm": 13.4,
+    "use_percent": 21,
     "combined_use_percent": null,
-    "report_use_percent": 23
+    "report_use_percent": 24
    },
    "S5a": {
     "moment_Nm": 1.2,
@@ -903,10 +903,10 @@
     "report_use_percent": 8
    },
    "D1": {
-    "moment_Nm": 12.0,
-    "use_percent": 17,
+    "moment_Nm": 16.2,
+    "use_percent": 25,
     "combined_use_percent": null,
-    "report_use_percent": 22
+    "report_use_percent": 23
    },
    "D2": {
     "moment_Nm": 0.7,
@@ -917,40 +917,40 @@
   },
   "J12": {
    "U1": {
-    "moment_Nm": 1.3,
+    "moment_Nm": 1.4,
     "use_percent": 2,
     "combined_use_percent": null,
     "report_use_percent": 3
    },
    "U2": {
-    "moment_Nm": 5.8,
-    "use_percent": 8,
+    "moment_Nm": 8.5,
+    "use_percent": 13,
     "combined_use_percent": null,
-    "report_use_percent": 16
+    "report_use_percent": 17
    },
    "S1": {
     "moment_Nm": 1.6,
-    "use_percent": 2,
+    "use_percent": 3,
     "combined_use_percent": null,
     "report_use_percent": 4
    },
    "S2": {
-    "moment_Nm": 16.0,
-    "use_percent": 23,
+    "moment_Nm": 20.5,
+    "use_percent": 32,
     "combined_use_percent": null,
-    "report_use_percent": 32
+    "report_use_percent": 34
    },
    "S3": {
     "moment_Nm": 0.6,
     "use_percent": 1,
     "combined_use_percent": null,
-    "report_use_percent": 8
+    "report_use_percent": 9
    },
    "S4": {
-    "moment_Nm": 21.4,
-    "use_percent": 31,
+    "moment_Nm": 21.6,
+    "use_percent": 33,
     "combined_use_percent": null,
-    "report_use_percent": 29
+    "report_use_percent": 31
    },
    "S5a": {
     "moment_Nm": 2.1,
@@ -959,16 +959,16 @@
     "report_use_percent": 7
    },
    "S5b": {
-    "moment_Nm": 1.1,
+    "moment_Nm": 1.0,
     "use_percent": 2,
     "combined_use_percent": null,
     "report_use_percent": 7
    },
    "D1": {
-    "moment_Nm": 10.5,
-    "use_percent": 15,
+    "moment_Nm": 13.6,
+    "use_percent": 21,
     "combined_use_percent": null,
-    "report_use_percent": 21
+    "report_use_percent": 22
    },
    "D2": {
     "moment_Nm": 0.5,
@@ -985,10 +985,10 @@
     "report_use_percent": 4
    },
    "U2": {
-    "moment_Nm": 17.6,
-    "use_percent": 26,
-    "combined_use_percent": 28,
-    "report_use_percent": 28
+    "moment_Nm": 14.8,
+    "use_percent": 23,
+    "combined_use_percent": 23,
+    "report_use_percent": 27
    },
    "S1": {
     "moment_Nm": 0.9,
@@ -997,46 +997,46 @@
     "report_use_percent": 5
    },
    "S2": {
-    "moment_Nm": 49.1,
-    "use_percent": 71,
-    "combined_use_percent": 75,
-    "report_use_percent": 75
+    "moment_Nm": 35.6,
+    "use_percent": 54,
+    "combined_use_percent": 56,
+    "report_use_percent": 72
    },
    "S3": {
-    "moment_Nm": 2.9,
-    "use_percent": 4,
-    "combined_use_percent": 9,
-    "report_use_percent": 9
+    "moment_Nm": 3.0,
+    "use_percent": 5,
+    "combined_use_percent": 10,
+    "report_use_percent": 10
    },
    "S4": {
-    "moment_Nm": 22.4,
-    "use_percent": 33,
+    "moment_Nm": 21.9,
+    "use_percent": 34,
     "combined_use_percent": 35,
     "report_use_percent": 35
    },
    "S5a": {
-    "moment_Nm": 1.2,
-    "use_percent": 2,
-    "combined_use_percent": 11,
-    "report_use_percent": 11
+    "moment_Nm": 0.9,
+    "use_percent": 1,
+    "combined_use_percent": 10,
+    "report_use_percent": 10
    },
    "S5b": {
-    "moment_Nm": 1.5,
+    "moment_Nm": 1.4,
     "use_percent": 2,
-    "combined_use_percent": 11,
-    "report_use_percent": 11
+    "combined_use_percent": 10,
+    "report_use_percent": 10
    },
    "D1": {
-    "moment_Nm": 32.7,
-    "use_percent": 48,
-    "combined_use_percent": 50,
-    "report_use_percent": 50
+    "moment_Nm": 23.7,
+    "use_percent": 36,
+    "combined_use_percent": 38,
+    "report_use_percent": 48
    },
    "D2": {
     "moment_Nm": 2.7,
     "use_percent": 4,
-    "combined_use_percent": 9,
-    "report_use_percent": 9
+    "combined_use_percent": 10,
+    "report_use_percent": 10
    }
   },
   "J14": {
@@ -1047,188 +1047,188 @@
     "report_use_percent": 5
    },
    "U2": {
-    "moment_Nm": 11.2,
-    "use_percent": 16,
-    "combined_use_percent": 18,
-    "report_use_percent": 21
+    "moment_Nm": 9.2,
+    "use_percent": 14,
+    "combined_use_percent": 15,
+    "report_use_percent": 22
    },
    "S1": {
-    "moment_Nm": 1.4,
+    "moment_Nm": 1.5,
     "use_percent": 2,
     "combined_use_percent": 6,
     "report_use_percent": 6
    },
    "S2": {
-    "moment_Nm": 34.7,
-    "use_percent": 51,
-    "combined_use_percent": 53,
-    "report_use_percent": 56
+    "moment_Nm": 24.4,
+    "use_percent": 38,
+    "combined_use_percent": 38,
+    "report_use_percent": 59
    },
    "S3": {
-    "moment_Nm": 1.2,
+    "moment_Nm": 1.3,
     "use_percent": 2,
-    "combined_use_percent": 13,
-    "report_use_percent": 13
+    "combined_use_percent": 14,
+    "report_use_percent": 14
    },
    "S4": {
-    "moment_Nm": 36.0,
-    "use_percent": 52,
-    "combined_use_percent": 54,
-    "report_use_percent": 54
+    "moment_Nm": 35.3,
+    "use_percent": 54,
+    "combined_use_percent": 55,
+    "report_use_percent": 55
    },
    "S5a": {
     "moment_Nm": 1.5,
     "use_percent": 2,
-    "combined_use_percent": 12,
-    "report_use_percent": 12
+    "combined_use_percent": 11,
+    "report_use_percent": 11
    },
    "S5b": {
-    "moment_Nm": 1.4,
+    "moment_Nm": 1.5,
     "use_percent": 2,
     "combined_use_percent": 11,
     "report_use_percent": 11
    },
    "D1": {
-    "moment_Nm": 23.1,
-    "use_percent": 34,
-    "combined_use_percent": 35,
-    "report_use_percent": 37
+    "moment_Nm": 16.2,
+    "use_percent": 25,
+    "combined_use_percent": 25,
+    "report_use_percent": 39
    },
    "D2": {
     "moment_Nm": 1.2,
     "use_percent": 2,
-    "combined_use_percent": 12,
-    "report_use_percent": 12
+    "combined_use_percent": 13,
+    "report_use_percent": 13
    }
   }
  },
  "sway": {
   "back_movement_mm": {
-   "U1": 1.8,
-   "U2": 3.7,
-   "S1": 2.1,
-   "S2": 11.3,
-   "S3": 1.2,
+   "U1": 1.9,
+   "U2": 3.8,
+   "S1": 2.3,
+   "S2": 8.7,
+   "S3": 1.3,
    "S4": 5.4,
    "S5a": 9.0,
-   "S5b": 4.6,
-   "D1": 7.2,
-   "D2": 1.4
+   "S5b": 3.0,
+   "D1": 5.8,
+   "D2": 1.5
   },
   "stiffness_N_per_mm": {
-   "sideways, towards the lean side": 90,
-   "sideways, away from the lean side": 90,
-   "forwards": 211,
-   "backwards": 215
+   "sideways, towards the lean side": 92,
+   "sideways, away from the lean side": 103,
+   "forwards": 205,
+   "backwards": 207
   },
-  "twist_Nm_per_degree": 184,
+  "twist_Nm_per_degree": 193,
   "first_frequencies_Hz": [
-   23,
    33,
-   43
+   37,
+   53
   ],
   "note": "perfect joints; a real chair moves more"
  },
  "monte_carlo": {
-  "S1": 0.0,
-  "S2": 38.5,
-  "S4": 3.1,
-  "S5a": 5.1,
-  "S5b": 44.4,
+  "S1": 1.0,
+  "S2": 45.8,
+  "S4": 8.1,
+  "S5a": 20.8,
+  "S5b": 63.7,
   "D2": 0.3,
-  "U1": 0.0,
-  "U2": 1.1
+  "U1": 0.2,
+  "U2": 3.0
  },
- "monte_carlo_note": "BENDING ONLY, too low in most cases, kept for comparison: share of 2000 simulated chairs in which at least one joint is overloaded, percent (beam model). Show monte_carlo_all_forces instead",
+ "monte_carlo_note": "BENDING ONLY, too low in most cases, kept for comparison: share of 3000 simulated chairs in which at least one joint is overloaded, percent (beam model). Show monte_carlo_all_forces instead",
  "monte_carlo_all_forces": {
-  "U1": 0.3,
-  "U2": 1.6,
-  "S1": 0.5,
-  "S2": 74.2,
-  "S3": 0.5,
-  "S4": 29.8,
-  "S5a": 24.9,
-  "S5b": 30.0,
-  "D1": 78.5,
-  "D2": 12.3
+  "U1": 3.7,
+  "U2": 6.4,
+  "S1": 8.3,
+  "S2": 60.5,
+  "S3": 12.4,
+  "S4": 34.7,
+  "S5a": 58.5,
+  "S5b": 67.1,
+  "D1": 65.2,
+  "D2": 10.9
  },
- "monte_carlo_all_forces_note": "share of 2000 simulated chairs in which at least one joint is overloaded, percent, with all joint forces together (larger of beam and solid model); D1 and D2 against the strength left after the load cycles",
+ "monte_carlo_all_forces_note": "share of 3000 simulated chairs in which at least one joint is overloaded, percent, with all joint forces together (larger of beam and solid model); D1 and D2 against the strength left after the load cycles",
  "monte_carlo_all_forces_solid_model_only": {
-  "U1": 0.3,
-  "U2": 1.6,
-  "S1": 0.5,
-  "S2": 66.2,
-  "S3": 0.3,
-  "S4": 12.3,
-  "S5a": 24.9,
-  "S5b": 23.7,
-  "D1": 71.5,
-  "D2": 0.9
+  "U1": 1.5,
+  "U2": 5.3,
+  "S1": 3.4,
+  "S2": 58.2,
+  "S3": 3.9,
+  "S4": 23.1,
+  "S5a": 33.1,
+  "S5b": 20.1,
+  "D1": 63.7,
+  "D2": 10.8
  },
  "drop": [
   {
    "height_mm": 5,
-   "force_N": 1800.0,
+   "force_N": 1810.0,
    "joint": "J03",
-   "moment_Nm": 15.6,
-   "use_percent": 61,
-   "use_percent_second_assumption": 59
+   "moment_Nm": 17.7,
+   "use_percent": 69,
+   "use_percent_second_assumption": 66
   },
   {
    "height_mm": 10,
-   "force_N": 2100.0,
+   "force_N": 2090.0,
    "joint": "J03",
-   "moment_Nm": 18.2,
-   "use_percent": 71,
-   "use_percent_second_assumption": 81
+   "moment_Nm": 20.3,
+   "use_percent": 79,
+   "use_percent_second_assumption": 90
   },
   {
    "height_mm": 15,
-   "force_N": 2360.0,
+   "force_N": 2350.0,
    "joint": "J03",
-   "moment_Nm": 21.1,
-   "use_percent": 83,
-   "use_percent_second_assumption": 97
+   "moment_Nm": 22.9,
+   "use_percent": 89,
+   "use_percent_second_assumption": 108
   },
   {
    "height_mm": 25,
-   "force_N": 2760.0,
+   "force_N": 2770.0,
    "joint": "J03",
-   "moment_Nm": 24.8,
-   "use_percent": 97,
-   "use_percent_second_assumption": 124
+   "moment_Nm": 28.6,
+   "use_percent": 111,
+   "use_percent_second_assumption": 138
   },
   {
    "height_mm": 50,
-   "force_N": 3650.0,
+   "force_N": 3620.0,
    "joint": "J03",
-   "moment_Nm": 31.2,
-   "use_percent": 122,
-   "use_percent_second_assumption": 172
+   "moment_Nm": 35.8,
+   "use_percent": 139,
+   "use_percent_second_assumption": 191
   },
   {
    "height_mm": 100,
-   "force_N": 5000.0,
+   "force_N": 4940.0,
    "joint": "J03",
-   "moment_Nm": 49.4,
-   "use_percent": 194,
-   "use_percent_second_assumption": 240
+   "moment_Nm": 52.6,
+   "use_percent": 205,
+   "use_percent_second_assumption": 267
   },
   {
    "height_mm": 200,
-   "force_N": 6890.0,
+   "force_N": 6820.0,
    "joint": "J03",
-   "moment_Nm": 76.4,
-   "use_percent": 300,
-   "use_percent_second_assumption": 336
+   "moment_Nm": 83.5,
+   "use_percent": 325,
+   "use_percent_second_assumption": 375
   }
  ],
  "impact_test": {
   "name": "EN 1728 seat impact, 25 kg from 180 mm, assumed pad stiffness 200 N/mm",
-  "force_N": 3120.0,
+  "force_N": 3110.0,
   "joint": "J03",
-  "moment_Nm": 32.8,
-  "use_percent": 129
+  "moment_Nm": 35.6,
+  "use_percent": 139
  },
  "triangle": {
   "unit": "N per mm sideways push at the middle of the front rail",
@@ -1237,12 +1237,12 @@
    "with": 32.8
   },
   "solid": {
-   "without": 33.2,
-   "with": 36.0
+   "without": 33.7,
+   "with": 36.6
   },
   "solid_shoulders_open": {
-   "without": 32.1,
-   "with": 34.8
+   "without": 32.6,
+   "with": 35.3
   },
   "beam_by_joint_stiffness": [
    {
@@ -1290,16 +1290,32 @@
   ]
  },
  "stability": {
-  "sideways_right_margin_Nm": -12.6,
-  "corner_right_margin_Nm": -3.3,
-  "sideways_left_margin_Nm": 69.8,
-  "corner_left_margin_Nm": 24.3,
+  "sideways_right_margin_Nm": -12.1,
+  "corner_right_margin_Nm": -3.1,
+  "sideways_left_margin_Nm": 88.0,
+  "corner_left_margin_Nm": 24.2,
   "forwards_margin_Nm": 38.7,
-  "rearwards_margin_Nm": 13.8,
-  "push_down_on_lean_side_edge_tips_empty_chair_N": 91,
+  "rearwards_margin_Nm": 13.4,
+  "push_down_on_lean_side_edge_tips_empty_chair_N": 92,
   "recommended_offset_limit_mm": 60,
-  "offset_limit_everyday_mm": 117,
+  "offset_limit_everyday_mm": 119,
+  "flat_foot_area_mm2": 797.0,
+  "flat_foot_pressure_MPa": {
+   "14": 0.02,
+   "440": 0.55,
+   "970": 1.22
+  },
+  "en12520_backward_fall_note": "EN 12520 Test 13 (backward fall impact onto rear posts) is not dynamically simulated; chair mass is ~5.5 kg with flat-cut rear feet and should be checked on a physical prototype.",
   "note": "right = seen from the front = the left hand of the person sitting on the chair. Negative = fails EN 1022 by calculation"
+ },
+ "seat_dominos": {
+  "worst_case": "S3",
+  "worst_domino": "D6",
+  "max_V_vert_N": 584.4,
+  "max_lip_shear_MPa": 1.98,
+  "max_slot_bearing_MPa": 1.06,
+  "max_lip_shear_use_p05": 0.22,
+  "note": "Explicit check of all 6 beech 8x40 seat Dominos (D1..D6) and the 5.9 mm ash seat lip above/below the 8 mm slot"
  },
  "seat_even": {
   "note": "the alternative part P12, an even board (chair_params.SEAT_FORM 'even'); all other parts are the same. Both seats fail the same two EN 1022 cases by calculation. The solid model was not run with the even seat; in the beam model no joint moment changes by more than the value in joint_moment_change_max_Nm",
@@ -1308,77 +1324,81 @@
     29.46,
     29.46
    ],
-   "seat_mass_kg": 2.354,
-   "mass_kg": 5.385,
+   "seat_mass_kg": 2.326,
+   "mass_kg": 5.336,
    "centre_of_gravity_mm": [
     0.3,
-    398.0,
-    -22.4
+    393.1,
+    -22.5
    ],
    "en1022_margin_Nm": {
-    "sideways, lean side": -12.7,
-    "corner, lean side": -3.5,
-    "sideways, other side": 69.2,
-    "corner, other side": 23.9,
+    "sideways, lean side": -12.2,
+    "corner, lean side": -3.3,
+    "sideways, other side": 87.3,
+    "corner, other side": 23.8,
     "forwards": 38.3,
-    "rearwards": 13.4
+    "rearwards": 13.0
    },
-   "limit_80kg_lean_side_mm": 133.4,
-   "push_down_on_lean_side_edge_tips_empty_chair_N": 89.4,
-   "sideways_push_at_seat_tips_empty_chair_N": 15.8
+   "limit_80kg_lean_side_mm": 134.1,
+   "push_down_on_lean_side_edge_tips_empty_chair_N": 89.9,
+   "sideways_push_at_seat_tips_empty_chair_N": 16.0
   },
   "wedge": {
    "seat_thickness_mm": [
     29.54,
     34.75
    ],
-   "seat_mass_kg": 2.563,
-   "mass_kg": 5.594,
+   "seat_mass_kg": 2.533,
+   "mass_kg": 5.543,
    "centre_of_gravity_mm": [
     2.5,
-    398.5,
-    -21.5
+    393.6,
+    -21.6
    ],
    "en1022_margin_Nm": {
-    "sideways, lean side": -12.6,
-    "corner, lean side": -3.3,
-    "sideways, other side": 69.8,
-    "corner, other side": 24.3,
+    "sideways, lean side": -12.1,
+    "corner, lean side": -3.1,
+    "sideways, other side": 88.0,
+    "corner, other side": 24.2,
     "forwards": 38.7,
-    "rearwards": 13.8
+    "rearwards": 13.4
    },
-   "limit_80kg_lean_side_mm": 133.6,
-   "push_down_on_lean_side_edge_tips_empty_chair_N": 91.3,
-   "sideways_push_at_seat_tips_empty_chair_N": 16.2
+   "limit_80kg_lean_side_mm": 134.3,
+   "push_down_on_lean_side_edge_tips_empty_chair_N": 91.8,
+   "sideways_push_at_seat_tips_empty_chair_N": 16.3
   },
   "difference": {
-   "mass_kg": -0.209,
+   "mass_kg": -0.207,
    "en1022_margin_Nm": {
     "sideways, lean side": -0.1,
     "corner, lean side": -0.2,
-    "sideways, other side": -0.6,
+    "sideways, other side": -0.7,
     "corner, other side": -0.4,
     "forwards": -0.4,
     "rearwards": -0.4
    }
   },
-  "joint_moment_change_max_Nm": 0.41,
-  "joint_moment_change_where": "J07, S2, beam model"
+  "joint_moment_change_max_Nm": 0.25,
+  "joint_moment_change_where": "J09, S5b, beam model"
  },
  "back_load": {
-  "note": "the back load is a deliberate careful choice: top of the back measured at the high end of the rail. On the centre line, where the force acts, it would be lower",
-  "S2_used_N": 367,
-  "S2_centre_line_N": 324,
-  "D1_used_N": 245,
-  "D1_centre_line_N": 216,
+  "note": "Version 3 applies the EN 1728 backrest load at the true seat centreline X = xs (where the loading pad acts); the old high-end bound is reported for comparison",
+  "S2_used_N": 328,
+  "S2_centre_line_N": 328,
+  "S2_high_end_bound_N": 356,
+  "D1_used_N": 219,
+  "D1_centre_line_N": 219,
+  "D1_high_end_bound_N": 237,
   "use_in_S2_all_forces_percent": {
    "J07": {
-    "used": 108,
-    "centre_line": 102
+    "used": 106,
+    "centre_line": 106,
+    "high_end_bound": 112
    },
    "J09": {
-    "used": 96,
-    "centre_line": 89
+    "used": 82,
+    "centre_line": 82,
+    "high_end_bound": 86
    }
   },
   "estimate": "end forces superposed from the solid model, then the joint model"
@@ -1389,56 +1409,56 @@
    "case": "S5a",
    "moment_v1": 56.5,
    "strength_v1": 48.0,
-   "moment_v2": 58.0,
-   "strength_v2": 68.7
+   "moment_v2": 57.3,
+   "strength_v2": 65.4
   },
   {
    "joint": "J04",
    "case": "S5a",
    "moment_v1": 40.7,
    "strength_v1": 48.5,
-   "moment_v2": 43.0,
-   "strength_v2": 68.7
+   "moment_v2": 42.7,
+   "strength_v2": 65.4
   },
   {
    "joint": "J09",
    "case": "S2",
    "moment_v1": 49.7,
    "strength_v1": 48.5,
-   "moment_v2": 51.2,
-   "strength_v2": 68.7
+   "moment_v2": 40.6,
+   "strength_v2": 65.4
   },
   {
    "joint": "J13",
    "case": "S2",
    "moment_v1": 48.0,
    "strength_v1": 48.5,
-   "moment_v2": 49.1,
-   "strength_v2": 68.7
+   "moment_v2": 35.6,
+   "strength_v2": 65.4
   },
   {
    "joint": "J07",
    "case": "S2",
    "moment_v1": 39.9,
    "strength_v1": 43.3,
-   "moment_v2": 41.2,
-   "strength_v2": 53.0
+   "moment_v2": 44.2,
+   "strength_v2": 53.7
   },
   {
    "joint": "J03",
    "case": "S2",
    "moment_v1": 21.1,
    "strength_v1": 29.9,
-   "moment_v2": 21.0,
-   "strength_v2": 25.5
+   "moment_v2": 21.5,
+   "strength_v2": 25.7
   },
   {
    "joint": "J01",
    "case": "S5b",
    "moment_v1": 36.2,
    "strength_v1": 34.2,
-   "moment_v2": 34.8,
-   "strength_v2": 39.6
+   "moment_v2": 29.6,
+   "strength_v2": 38.4
   },
   {
    "joint": "J08",
@@ -1453,84 +1473,84 @@
    "case": "S4",
    "moment_v1": 17.5,
    "strength_v1": 39.4,
-   "moment_v2": 17.1,
-   "strength_v2": 51.0
+   "moment_v2": 16.9,
+   "strength_v2": 42.3
   },
   {
    "joint": "J09",
    "case": "D1",
    "moment_v1": 33.5,
    "strength_v1": 48.5,
-   "moment_v2": 34.6,
-   "strength_v2": 68.7
+   "moment_v2": 27.3,
+   "strength_v2": 65.4
   },
   {
    "joint": "J09",
    "case": "U2",
    "moment_v1": 23.1,
    "strength_v1": 48.5,
-   "moment_v2": 24.2,
-   "strength_v2": 68.7
+   "moment_v2": 21.9,
+   "strength_v2": 65.4
   },
   {
    "joint": "J02",
    "case": "U1",
    "moment_v1": 14.5,
    "strength_v1": 48.0,
-   "moment_v2": 14.9,
-   "strength_v2": 68.7
+   "moment_v2": 15.5,
+   "strength_v2": 65.4
   }
  ],
  "sample_test": {
-  "rule": "go: mean of three samples at least 1.15 x the highest calculated laboratory moment, none below 0.90 x; do not build: mean below 1.00 x; in between: improve fit or glue and break three new samples",
+  "rule": "go: mean of three samples at least 1.15 x the highest calculated laboratory moment (capped at the calculated expected mean when demand approaches capacity), none below 0.90 x; do not build: mean below 1.00 x; in between: improve fit or epoxy gluing and break three new samples",
   "outcomes": [
    "As strong as calculated: build, for normal careful sitting",
    "Weaker than calculated: only for one calm adult, loading stops at 100 kg, or improve the gluing and break three new samples",
    "Do not build"
   ],
-  "outcomes_note": "None of this shows that the chair passes the European strength test EN 12520. For that, J09 would need about 76 N.m and J01 about 45 N.m.",
+  "outcomes_note": "None of this shows that the chair passes the European strength test EN 12520. For that, J09 would need about 74 N.m, J01 about 44 N.m, and J03 about 30 N.m.",
   "samples_total": 9,
   "type_A": {
    "joint": "J09",
-   "demand_Nm": 58.0,
-   "demand_from": "J02, S5a, solid model version 2",
-   "demand_second_model_Nm": 58,
+   "demand_Nm": 57.3,
+   "demand_from": "J02, S5a, solid model version 3",
+   "demand_second_model_Nm": 43,
    "demand_second_model_from": "J13, S2, beam model",
-   "expected_mean_Nm": 68,
-   "go_mean_Nm": 67,
-   "go_min_Nm": 53,
+   "expected_mean_Nm": 65,
+   "go_mean_Nm": 64,
+   "go_min_Nm": 52,
    "stop_below_Nm": 58,
-   "full_test_needed_Nm": 76,
-   "all_forces_equivalent_Nm": 65.7,
-   "all_forces_from": "J09, S2: use 96 % with all end forces"
+   "full_test_needed_Nm": 74,
+   "all_forces_equivalent_Nm": 54.2,
+   "all_forces_from": "J02, S5a: use 84 % with all end forces"
   },
   "type_CB": {
    "joint": "J01",
-   "demand_Nm": 34.8,
-   "demand_from": "J01, S5b, solid model version 2",
-   "demand_second_model_Nm": 39,
+   "demand_Nm": 29.6,
+   "demand_from": "J01, S5b, solid model version 3",
+   "demand_second_model_Nm": 43,
    "demand_second_model_from": "J01, S5b, beam model",
-   "expected_mean_Nm": 40,
-   "go_mean_Nm": 41,
-   "go_min_Nm": 32,
-   "stop_below_Nm": 35,
-   "full_test_needed_Nm": 45,
-   "all_forces_equivalent_Nm": 31.7,
-   "all_forces_from": "J01, S5b: use 80 % with all end forces"
+   "expected_mean_Nm": 38,
+   "go_mean_Nm": 35,
+   "go_min_Nm": 27,
+   "stop_below_Nm": 30,
+   "full_test_needed_Nm": 44,
+   "all_forces_equivalent_Nm": 28.6,
+   "all_forces_from": "J01, S4: use 74 % with all end forces"
   },
   "type_KA": {
    "joint": "J03",
-   "demand_Nm": 21.0,
-   "demand_from": "J03, S2, solid model version 2",
-   "demand_second_model_Nm": 22,
+   "demand_Nm": 21.5,
+   "demand_from": "J03, S2, solid model version 3",
+   "demand_second_model_Nm": 24,
    "demand_second_model_from": "J03, S2, beam model",
-   "expected_mean_Nm": 25.5,
-   "go_mean_Nm": 24,
-   "go_min_Nm": 19,
-   "stop_below_Nm": 21,
-   "full_test_needed_Nm": 29,
-   "all_forces_equivalent_Nm": 27.4,
-   "all_forces_from": "J03, S2: use 108 % with all end forces"
+   "expected_mean_Nm": 25.7,
+   "go_mean_Nm": 25,
+   "go_min_Nm": 20,
+   "stop_below_Nm": 22,
+   "full_test_needed_Nm": 30,
+   "all_forces_equivalent_Nm": 27.2,
+   "all_forces_from": "J03, S2: use 106 % with all end forces"
   }
  }
 }

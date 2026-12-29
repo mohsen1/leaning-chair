@@ -1,4 +1,5 @@
-"""Parametric B-rep model (CadQuery / OpenCascade) built from chair_params."""
+"""Parametric B-rep model (CadQuery / OpenCascade) built from chair_params.
+Version 3: flat-cut floor-parallel feet (10 deg bevel) + milled ash loose twin tenons (H02..H07) in all 14 frame joints."""
 import cadquery as cq, math, functools, os
 import chair_params as cp
 R0 = 1e-3
@@ -15,21 +16,25 @@ def slot(b, d, r):  # tenon / mortise with rounded top & bottom, axis d
     return rbox(b, d, r-R0)
 
 
-def tenon_solids(j, fit=True):
-    """the two tenons of a joint, each running 1 mm into the rail for a clean union"""
+def loose_tenon_solids(j, fit=True):
+    """the two loose ash tenons of a joint (a = nearer outer face, b = inner), chamfered 0.8 x 45 deg at BOTH tips"""
     out = []; k = 0 if j['dir'] == 'e' else 2; i = 2-k
     for box in j['tenons']:
         b = [list(r) for r in box]
         if fit: b[i][0] += cp.FIT_T/2; b[i][1] -= cp.FIT_T/2; b[1][0] += cp.FIT_H/2; b[1][1] -= cp.FIT_H/2
         r = (b[i][1]-b[i][0])/2
-        if j['side'] < 0: b[k][1] += 1
-        else: b[k][0] -= 1
-        tip = ('<' if j['side'] < 0 else '>')+('X' if j['dir'] == 'e' else 'Z')
-        out.append(slot(b, j['dir'], r).faces(tip).chamfer(0.8))
+        ax = 'X' if j['dir'] == 'e' else 'Z'
+        out.append(slot(b, j['dir'], r).faces(f'<{ax} or >{ax}').chamfer(0.8))
     return out
 
 
+# Backward-compatible alias used by manual_film.py sample()
+def tenon_solids(j, fit=True):
+    return loose_tenon_solids(j, fit=fit)
+
+
 def mortise_solids(j):
+    """post mortise voids (extended 1 mm out of the post face for clean boolean cut)"""
     out = []; k = 0 if j['dir'] == 'e' else 2
     for box in j['mortises']:
         b = [list(r) for r in box]
@@ -39,9 +44,28 @@ def mortise_solids(j):
     return out
 
 
+def rail_mortise_solids(j):
+    """rail-end mortise voids (extended 1 mm out of the rail shoulder for clean boolean cut)"""
+    out = []; k = 0 if j['dir'] == 'e' else 2
+    for box in j['rail_mortises']:
+        b = [list(r) for r in box]
+        if j['side'] < 0: b[k][0] -= 1
+        else: b[k][1] += 1
+        out.append(slot(b, j['dir'], j['T']/2))
+    return out
+
+
 def domino_box(d, l_rail, l_seat, w, t=None):
     t = t or cp.DOM_T; e = d['e_face']; s = d['into_seat']; a, b = sorted((e-s*l_rail, e+s*l_seat))
     return rbox(((a, b), (d['f']-t/2, d['f']+t/2), (d['z']-w/2, d['z']+w/2)), 'e', t/2-R0)
+
+
+def foot_cut_solid(m, theta=None):
+    """half-space solid removing the wedge below Y_world = 0 on a post/leg foot end"""
+    t = math.radians(cp.THETA if theta is None else theta)
+    (e0, _), (f0, _), (z0, z1) = m['box']
+    pl = cq.Plane(origin=(e0, f0, (z0+z1)/2), xDir=(0, 0, 1), normal=(math.sin(t), -math.cos(t), 0))
+    return cq.Workplane(pl).rect(100, 100).extrude(40)
 
 
 def seat_plain(theta=None, gap=None, seat=None):
@@ -69,18 +93,25 @@ def build(theta=None, joinery=True, arris=True, seat=None):
     M = cp.members(theta); J = cp.joints(theta); out = {}
     for pid, m in M.items():
         w = rbox(m['box'])
+        if cp.FLAT_FEET and m['axis'] == 'f':
+            w = w.cut(foot_cut_solid(m, theta))
         if arris and cp.ARRIS:
             w = w.edges({'e': '|X', 'f': '|Y', 'z': '|Z'}[m['axis']]).fillet(cp.ARRIS)
-            if m['axis'] == 'f': w = w.faces('<Y or >Y').edges().fillet(cp.ARRIS*.999)      # foot and top end of every post and leg
+            if m['axis'] == 'f':
+                # Top end and flat-cut foot end both get R1 break (foot end is the face with smallest Y)
+                w = w.faces('<Y or >Y').edges().fillet(cp.ARRIS*.999)
             for z in sharp_zones(pid, theta): w = w.union(rbox(z), clean=True)              # joint lines stay sharp and closed
         if joinery:
             for j in J:
                 if j['rail'] == pid:
-                    for s in tenon_solids(j): w = w.union(s)
+                    for s in rail_mortise_solids(j): w = w.cut(s)
                 if j['post'] == pid:
                     for s in mortise_solids(j): w = w.cut(s)
             for d in cp.dominos(theta):
-                if d['rail'] == pid: w = w.cut(domino_box(d, cp.DOM_RAIL+1, 1, cp.DOM_W+(0 if d['glued'] else cp.DOM_SLOT_EXTRA)))
+                if d['rail'] == pid:
+                    sl_w = cp.DOM_W + (0 if d['glued'] else cp.DOM_SLOT_EXTRA)
+                    sl_t = cp.DOM_T + (0 if d['glued'] else cp.DOM_SLIDE_T_CLEAR)
+                    w = w.cut(domino_box(d, cp.DOM_RAIL+1, 1, sl_w, sl_t))
         out[pid] = w
     s = seat_plain(theta, None if joinery else 0.0, seat)
     if arris and joinery: s = s.faces('>Z or <Z').edges('>Y or <Y').fillet(.8)              # front and rear edges only; the ends butt against the side rails
@@ -89,6 +120,9 @@ def build(theta=None, joinery=True, arris=True, seat=None):
     out['P12'] = s
     if joinery:
         for d in cp.dominos(theta): out['H01_'+d['id']] = domino_box(d, cp.DOM_RAIL, cp.DOM_SEAT, cp.DOM_W-.2, cp.DOM_T-.05)
+        for j in J:
+            for ch, sol in zip('ab', loose_tenon_solids(j)):
+                out[f"{j['loose_part']}_{j['id']}{ch}"] = sol
     return out
 
 
@@ -101,15 +135,7 @@ def in_cad(w, theta=None): return w.val().moved(frame_to_cad(theta)) if w.solids
 
 
 if __name__ == '__main__':
-    import trimesh, numpy as np, time, itertools; t = time.time()
-    plain = build(joinery=False, arris=False); g = trimesh.load(os.path.join(os.path.dirname(os.path.abspath(__file__)), '../reference/original/95_chair.glb'), process=False)
-    G = {}
-    for n in g.graph.nodes_geometry:
-        T, k = g.graph[n]; m = g.geometry[k].copy(); m.apply_transform(T); m.apply_scale(1000); m.merge_vertices(merge_tex=True, merge_norm=True); G[n] = m
-    for pid, w in plain.items():
-        s = in_cad(w); v = np.array([p.toTuple() for p in s.Vertices()])[:, [0, 2, 1]]*[1, 1, -1]; vol = s.Volume()/1000
-        best = min(G.items(), key=lambda kv: np.linalg.norm(kv[1].centroid-v.mean(0))); gv = best[1].vertices
-        dd = max(np.min(np.linalg.norm(gv-p, axis=1)) for p in v); print(pid, best[0][:24], 'max vertex deviation %.3f mm' % dd, 'vol %.1f / %.1f cm3' % (vol, best[1].volume/1000))
+    import numpy as np, time, itertools; t = time.time()
     J = build(); bad = []
     for a, b in itertools.combinations(J, 2):
         A, B = J[a].val().BoundingBox(), J[b].val().BoundingBox()
@@ -117,4 +143,10 @@ if __name__ == '__main__':
             v = J[a].val().intersect(J[b].val()).Volume()
             if v > 1e-3: bad.append((a, b, round(v, 3)))
     print('INTERFERENCES (mm3):', bad or 'none')
-    vols = {k: round(w.val().Volume()/1000, 1) for k, w in J.items()}; print('with joinery', vols, 'not a single solid:', {k: w.solids().size() for k, w in J.items() if w.solids().size() != 1} or 'none', 'invalid:', [k for k, w in J.items() if not w.val().isValid()] or 'none', round(time.time()-t, 1), 's')
+    # Verify all four flat feet lie flush on Z_cad = Y_world = 0
+    for pid in ('P01', 'P02', 'P03', 'P04'):
+        s = in_cad(J[pid])
+        bb = s.BoundingBox(1e-5)
+        print(f'  {pid}: world Y_min={bb.zmin:.4f} mm, Y_max={bb.zmax:.2f} mm, vol={s.Volume()/1000:.2f} cm3, valid={s.isValid()}')
+    print('total parts:', len(J), 'not a single solid:', {k: w.solids().size() for k, w in J.items() if w.solids().size() != 1} or 'none',
+          'invalid:', [k for k, w in J.items() if not w.val().isValid()] or 'none', round(time.time()-t, 1), 's')

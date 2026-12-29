@@ -12,7 +12,7 @@ export default {
     { d: 2.6, li: 1, cap: 'Only if they were as strong as calculated: 115 kg for 5, 130 kg for 10 minutes' },
     { d: 3.2, li: 2, cap: 'Water only for the first 50 kg: more of it stands too high and can fall over', cam: [-13, 9, 3250, [80, 672, 0]] },
     { d: 2.8, li: 3, cap: 'With 100 kg on the seat, pull the back gently with a luggage scale', cam: [-104, 13, 2320, [0, 412, -25]] },
-    { d: 2.8, li: 3, cap: 'Then the sides. After that, 100 kg off and on again, 50 times', cam: [-24, 17, 2280, [40, 410, 0]] },
+    { d: 2.8, li: 3, cap: 'Then sideways up to 200 N, followed by 5 gentle 100 kg cycles', cam: [-24, 17, 2280, [40, 410, 0]] },
     { d: 2.4, li: 4, cap: 'Unload, wait half an hour, measure the seat height again', cam: [-20, 16, 2280, [66, 408, 0]] },
     { d: 2.6, li: 4, cap: 'Try the feeler gauge at all fourteen joint lines', cam: [-24, 12, 2200, [48, 396, 0]] },
     { d: 3.2, li: 5, cap: 'Only then sit down, in the middle, holding on to a table', cam: [-20, 12, 2260, [10, 402, 0]] },

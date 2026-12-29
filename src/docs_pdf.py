@@ -14,8 +14,16 @@ from reportlab.pdfbase.ttfonts import TTFont
 from reportlab.pdfgen import canvas
 from reportlab.platypus import BaseDocTemplate, PageTemplate, Frame, Paragraph, Table, TableStyle, Spacer, Image, KeepTogether, CondPageBreak, PageBreak, Flowable
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); PIC = f'{ROOT}/renders/web'; MM = 72/25.4
-FD = '/usr/share/fonts/truetype/liberation/LiberationSans-'
-for n, f in (('L', 'Regular'), ('LB', 'Bold'), ('LI', 'Italic'), ('LBI', 'BoldItalic')): pdfmetrics.registerFont(TTFont(n, FD+f+'.ttf'))
+def _font_paths():
+    lin = '/usr/share/fonts/truetype/liberation/LiberationSans-'
+    if os.path.exists(lin+'Regular.ttf'):
+        return dict(L=lin+'Regular.ttf', LB=lin+'Bold.ttf', LI=lin+'Italic.ttf', LBI=lin+'BoldItalic.ttf')
+    mac = '/System/Library/Fonts/Supplemental/Arial'
+    if os.path.exists(mac+'.ttf'):
+        return dict(L=mac+'.ttf', LB=mac+' Bold.ttf', LI=mac+' Italic.ttf', LBI=mac+' Bold Italic.ttf')
+    raise FileNotFoundError('Neither LiberationSans nor macOS Arial TTF fonts found')
+_FP = _font_paths()
+for n in ('L', 'LB', 'LI', 'LBI'): pdfmetrics.registerFont(TTFont(n, _FP[n]))
 registerFontFamily('L', normal='L', bold='LB', italic='LI', boldItalic='LBI')
 INK, GREY, PALE, LINE, RED, ROSE = (HexColor(c) for c in ('#1B1B1B', '#666666', '#F1EFEC', '#C9C5BF', '#BE1622', '#FBECEC'))
 MARGIN = 17*MM; TOP = 17*MM; BOTTOM = 17*MM

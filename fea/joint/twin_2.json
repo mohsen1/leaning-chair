@@ -1,101 +1,103 @@
 {
- "variant": "twin 6x26x23, rib 6",
+ "variant": "loose twin 6x26x23+25 (type A / H02)",
  "joint": "P06R",
- "note": "side walls 6 mm, blind wall 6 mm",
+ "note": "Version 3 type A: 23 post + 25 rail, 2 mm epoxy pockets",
  "geometry": {
   "T": 6.0,
   "H": 26.0,
   "LEN": 23.0,
-  "MD": 24.0,
+  "MD": 25.0,
+  "LR": 25.0,
+  "MDR": 27.0,
   "LO": 2.0,
   "TW": 12.0
  },
  "info": {
-  "dof": 26715.0,
-  "npts": 799.0,
-  "ng": 624.0,
+  "dof": 35844.0,
+  "npts": 1423.0,
+  "ng": 1248.0,
   "nc": 175.0,
-  "t": 61.86984968185425
+  "t": 17.55583095550537
  },
  "strong+": {
-  "capacity": 85.2,
+  "capacity": 80.8,
   "mode": "glue line / wood next to it",
-  "glue": 85.2,
+  "glue": 80.8,
   "runs": [
-   85.2,
-   85.1
+   80.8,
+   80.5
   ],
-  "tenon_stress": 64.0,
+  "tenon_stress": 60.4,
   "post": {
-   "t90": 4.2,
-   "tauL": 5.79,
-   "tauR": 2.14,
-   "c90": 9.51
+   "t90": 3.9,
+   "tauL": 5.58,
+   "tauR": 2.03,
+   "c90": 9.45
   }
  },
- "seconds": 457,
+ "seconds": 175,
  "strong-": {
-  "capacity": 85.9,
+  "capacity": 81.8,
   "mode": "glue line / wood next to it",
-  "glue": 85.9,
+  "glue": 81.8,
   "runs": [
-   85.9,
-   85.9
+   81.8,
+   81.4
   ],
-  "tenon_stress": 64.5,
+  "tenon_stress": 60.7,
   "post": {
-   "t90": 4.55,
-   "tauL": 5.87,
-   "tauR": 2.06,
-   "c90": 9.71
+   "t90": 4.29,
+   "tauL": 5.64,
+   "tauR": 1.92,
+   "c90": 9.59
   }
  },
  "weak+": {
-  "capacity": 61.2,
+  "capacity": 58.6,
   "mode": "glue line / wood next to it",
-  "glue": 61.2,
+  "glue": 58.6,
   "runs": [
-   61.2,
-   60.1
+   58.6,
+   57.7
   ],
-  "tenon_stress": 39.7,
+  "tenon_stress": 37.4,
   "post": {
-   "t90": 3.85,
-   "tauL": 6.12,
-   "tauR": 2.42,
-   "c90": 10.17
+   "t90": 3.58,
+   "tauL": 5.98,
+   "tauR": 2.32,
+   "c90": 10.06
   }
  },
  "weak-": {
-  "capacity": 60.8,
+  "capacity": 57.7,
   "mode": "glue line / wood next to it",
-  "glue": 60.8,
+  "glue": 57.7,
   "runs": [
-   60.8,
-   60.7
+   57.7,
+   57.6
   ],
-  "tenon_stress": 38.7,
+  "tenon_stress": 36.6,
   "post": {
-   "t90": 3.77,
-   "tauL": 6.13,
-   "tauR": 2.4,
-   "c90": 9.89
+   "t90": 3.56,
+   "tauL": 5.85,
+   "tauR": 2.27,
+   "c90": 9.77
   }
  },
  "withdrawal": {
-  "capacity": 6317.1,
+  "capacity": 6316.2,
   "mode": "glue line / wood next to it",
-  "glue": 6317.1,
+  "glue": 6316.2,
   "runs": [
-   6317.1,
-   6286.0
+   6316.2,
+   6304.6
   ],
-  "tenon_stress": 21.7,
+  "tenon_stress": 21.6,
   "post": {
-   "t90": 3.4,
-   "tauL": 4.96,
-   "tauR": 1.48,
-   "c90": 0.81
+   "t90": 3.33,
+   "tauL": 4.9,
+   "tauR": 1.46,
+   "c90": 0.79
   }
  }
 }
