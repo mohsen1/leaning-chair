@@ -1,5 +1,5 @@
 {
- "model": "twc_FL_c",
+ "model": "v3_twc_FL_c",
  "tenons": {
   "P05L": {
    "T": 5.0,
@@ -8,7 +8,9 @@
    "H": 20.0,
    "LO": 3.0,
    "LEN": 23.0,
-   "MD": 24.0
+   "MD": 25.0,
+   "LR": 25.0,
+   "MDR": 27.0
   },
   "P08f": {
    "T": 6.0,
@@ -17,12 +19,15 @@
    "H": 20.0,
    "LO": 3.0,
    "LEN": 9.0,
-   "MD": 10.5
+   "MD": 10.0,
+   "LR": 25.0,
+   "MDR": 27.0
   }
  },
+ "force_source": "calibrated beam frame (frame_calibration.json)",
  "stiffness_fe_Nmm_rad": {
-  "P05L": 5145000.0,
-  "P08f": 4298000.0
+  "P05L": 5110000.0,
+  "P08f": 4062000.0
  },
  "cases": [
   {
@@ -32,18 +37,12 @@
     "J01",
     "J08"
    ],
-   "load_factor": 1.443,
-   "use_raw": 0.693,
-   "mode": "glue line",
+   "load_factor": 1.107,
+   "use_raw": 0.903,
+   "mode": "glue line / wood next to it",
    "runs": [
-    1.2271,
-    1.2338,
-    1.4432,
-    1.2233,
-    1.3638,
-    0.7317,
-    1.2203,
-    1.4416
+    1.1066,
+    1.1063
    ],
    "use_v1": 1.024
   },
@@ -54,11 +53,12 @@
     "J01",
     "J08"
    ],
-   "load_factor": 1.27,
-   "use_raw": 0.787,
-   "mode": "glue line",
+   "load_factor": 3.652,
+   "use_raw": 0.274,
+   "mode": "glue line / wood next to it",
    "runs": [
-    1.2701
+    3.6518,
+    3.6517
    ],
    "use_v1": 1.059
   },
@@ -69,13 +69,12 @@
     "J01",
     "J08"
    ],
-   "load_factor": 1.437,
-   "use_raw": 0.696,
-   "mode": "glue line",
+   "load_factor": 1.464,
+   "use_raw": 0.683,
+   "mode": "glue line / wood next to it",
    "runs": [
-    1.4366,
-    1.3177,
-    1.4373
+    1.4639,
+    1.4619
    ],
    "use_v1": 0.843
   },
@@ -86,11 +85,12 @@
     "J01",
     "J08"
    ],
-   "load_factor": 1.922,
-   "use_raw": 0.52,
-   "mode": "glue line",
+   "load_factor": 5.616,
+   "use_raw": 0.178,
+   "mode": "glue line / wood next to it",
    "runs": [
-    1.9219
+    5.6162,
+    5.6026
    ],
    "use_v1": 0.705
   },
@@ -101,11 +101,12 @@
     "J01",
     "J08"
    ],
-   "load_factor": 2.498,
-   "use_raw": 0.4,
-   "mode": "glue line",
+   "load_factor": 1.986,
+   "use_raw": 0.504,
+   "mode": "glue line / wood next to it",
    "runs": [
-    2.4979
+    1.9861,
+    1.9456
    ],
    "use_v1": 0.785
   },
@@ -116,11 +117,12 @@
     "J01",
     "J08"
    ],
-   "load_factor": 3.454,
-   "use_raw": 0.29,
-   "mode": "glue line",
+   "load_factor": 2.612,
+   "use_raw": 0.383,
+   "mode": "glue line / wood next to it",
    "runs": [
-    3.4539
+    2.6119,
+    2.6037
    ],
    "use_v1": 0.525
   },
@@ -131,11 +133,12 @@
     "J01",
     "J08"
    ],
-   "load_factor": 2.369,
-   "use_raw": 0.422,
-   "mode": "glue line",
+   "load_factor": 1.308,
+   "use_raw": 0.765,
+   "mode": "glue line / wood next to it",
    "runs": [
-    2.3688
+    1.3084,
+    1.3024
    ],
    "use_v1": 0.78
   },
@@ -146,11 +149,12 @@
     "J01",
     "J08"
    ],
-   "load_factor": 2.867,
-   "use_raw": 0.349,
-   "mode": "glue line",
+   "load_factor": 2.168,
+   "use_raw": 0.461,
+   "mode": "glue line / wood next to it",
    "runs": [
-    2.8668
+    2.168,
+    2.1611
    ],
    "use_v1": 0.633
   },
@@ -161,11 +165,12 @@
     "J01",
     "J08"
    ],
-   "load_factor": 12.55,
-   "use_raw": 0.08,
-   "mode": "glue line",
+   "load_factor": 4.617,
+   "use_raw": 0.217,
+   "mode": "glue line / wood next to it",
    "runs": [
-    12.5505
+    4.6175,
+    4.6162
    ],
    "use_v1": 0.231
   },
@@ -176,11 +181,12 @@
     "J01",
     "J08"
    ],
-   "load_factor": 3.732,
-   "use_raw": 0.268,
-   "mode": "glue line",
+   "load_factor": 7.733,
+   "use_raw": 0.129,
+   "mode": "glue line / wood next to it",
    "runs": [
-    3.7325
+    7.733,
+    7.7268
    ],
    "use_v1": 0.366
   }

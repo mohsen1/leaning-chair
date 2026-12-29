@@ -4,8 +4,8 @@
  "joints": {
   "J01": {
    "point": [
-    -180.0,
-    423.6,
+    -180.5,
+    418.5,
     187.0
    ],
    "post": "P03",
@@ -13,8 +13,8 @@
   },
   "J02": {
    "point": [
-    178.8,
-    362.3,
+    179.3,
+    357.0,
     185.0
    ],
    "post": "P04",
@@ -23,7 +23,7 @@
   "J03": {
    "point": [
     -172.8,
-    424.3,
+    419.1,
     -185.0
    ],
    "post": "P01",
@@ -31,8 +31,8 @@
   },
   "J04": {
    "point": [
-    178.8,
-    362.3,
+    179.3,
+    357.0,
     -185.0
    ],
    "post": "P02",
@@ -40,8 +40,8 @@
   },
   "J05": {
    "point": [
-    -118.4,
-    773.2,
+    -118.9,
+    768.1,
     -185.0
    ],
    "post": "P01",
@@ -49,8 +49,8 @@
   },
   "J06": {
    "point": [
-    240.4,
-    711.9,
+    240.9,
+    706.7,
     -185.0
    ],
    "post": "P02",
@@ -59,8 +59,8 @@
   "J07": {
    "point": [
     -184.6,
-    426.4,
-    -182.0
+    421.2,
+    -182.5
    ],
    "post": "P01",
    "rail": "P08"
@@ -68,7 +68,7 @@
   "J08": {
    "point": [
     -183.0,
-    424.1,
+    418.9,
     175.0
    ],
    "post": "P03",
@@ -77,8 +77,8 @@
   "J09": {
    "point": [
     193.1,
-    426.1,
-    -182.0
+    420.9,
+    -182.5
    ],
    "post": "P02",
    "rail": "P09"
@@ -86,8 +86,8 @@
   "J10": {
    "point": [
     192.7,
-    424.1,
-    182.0
+    418.9,
+    182.5
    ],
    "post": "P04",
    "rail": "P09"
@@ -95,8 +95,8 @@
   "J11": {
    "point": [
     -208.7,
-    278.4,
-    -182.0
+    273.1,
+    -182.5
    ],
    "post": "P01",
    "rail": "P10"
@@ -104,8 +104,8 @@
   "J12": {
    "point": [
     -208.7,
-    278.4,
-    182.0
+    273.1,
+    182.5
    ],
    "post": "P03",
    "rail": "P10"
@@ -113,8 +113,8 @@
   "J13": {
    "point": [
     167.0,
-    278.4,
-    -182.0
+    273.1,
+    -182.5
    ],
    "post": "P02",
    "rail": "P11"
@@ -122,8 +122,8 @@
   "J14": {
    "point": [
     167.0,
-    278.4,
-    182.0
+    273.1,
+    182.5
    ],
    "post": "P04",
    "rail": "P11"
@@ -135,54 +135,54 @@
    "file": "case_U1.json",
    "name": "Daily use: 110 kg seated, centred",
    "text": "A 110 kg person sits in the middle of the seat. Vertical load only.",
-   "maxDisplacement": 1.85,
+   "maxDisplacement": 1.99,
    "worstJoint": "J02",
-   "worstJointMoment_Nm": 14.9
+   "worstJointMoment_Nm": 15.5
   },
   {
    "id": "S1",
    "file": "case_S1.json",
    "name": "Seat static 1300 N",
    "text": "EN 1728 seat static test: 1300 N on the seat.",
-   "maxDisplacement": 2.23,
+   "maxDisplacement": 2.39,
    "worstJoint": "J02",
-   "worstJointMoment_Nm": 18.0
+   "worstJointMoment_Nm": 18.7
   },
   {
    "id": "S2",
    "file": "case_S2.json",
-   "name": "Seat 1450 N + back rail 367 N",
-   "text": "EN 1728 seat and back static test: 1450 N on the seat, 367 N backwards on the back rail, stops behind the rear feet.",
-   "maxDisplacement": 14.58,
-   "worstJoint": "J09",
-   "worstJointMoment_Nm": 51.2
+   "name": "Seat 1450 N + back rail 328 N",
+   "text": "EN 1728 seat and back static test: 1450 N on the seat, 328 N backwards on the back rail at the seat centreline, stops behind the rear feet.",
+   "maxDisplacement": 9.62,
+   "worstJoint": "J07",
+   "worstJointMoment_Nm": 44.2
   },
   {
    "id": "S4",
    "file": "case_S4.json",
    "name": "Leg forward 400 N + 1000 N",
    "text": "EN 1728 leg forward test: 400 N forwards at the rear seat rail, 1000 N on the seat, stops in front of the front feet.",
-   "maxDisplacement": 7.28,
+   "maxDisplacement": 7.34,
    "worstJoint": "J14",
-   "worstJointMoment_Nm": 36.0
+   "worstJointMoment_Nm": 35.3
   },
   {
    "id": "S5a",
    "file": "case_S5a.json",
    "name": "Sideways 300 N to lean side + 1000 N",
    "text": "EN 1728 leg sideways test towards the lean side: 300 N sideways, 1000 N on the seat, stops beside the lean-side feet.",
-   "maxDisplacement": 9.94,
+   "maxDisplacement": 9.72,
    "worstJoint": "J02",
-   "worstJointMoment_Nm": 58.0
+   "worstJointMoment_Nm": 57.3
   },
   {
    "id": "S5b",
    "file": "case_S5b.json",
    "name": "Sideways 300 N away from lean + 1000 N",
    "text": "EN 1728 leg sideways test away from the lean side: 300 N sideways, 1000 N on the seat, stops beside the other feet.",
-   "maxDisplacement": 9.19,
+   "maxDisplacement": 7.75,
    "worstJoint": "J01",
-   "worstJointMoment_Nm": 34.8
+   "worstJointMoment_Nm": 29.6
   }
  ]
 }

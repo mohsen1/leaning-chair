@@ -15,12 +15,13 @@ function table(k) {      // everything follows from the seat form that is chosen
   const low = at(l0, r0), top = at(l1, r1), turn = -Math.atan2(r0 - l0, 340), P = k.turned('stand', [0, 0, 1], turn * 180 / Math.PI), c = k.w([185, low(185), 0], P);
   return { low, top, pose: k.moved(P, [-c.x, Y0 - c.y, 0]), tilt: Math.atan2(r1 - l1, 340) + turn, front: k.moved(k.turned('stand', [1, 0, 0], 90), [0, Y0 + 200, -155]), rear: k.moved(k.turned('stand', [1, 0, 0], -90), [0, Y0 + 200, 155]), r0, r1 };
 }
-/* paint and tape on the right side edge of the seat, frame coordinates. paint: how far the brush has come from the front edge, tape: 0..1 for each of the three pieces */
-const PAINT = [[128, 167.5], [35, 102], [-102, -35], [-167.5, -128]], TAPE = [[102, 128], [-35, 35], [-128, -102]];
-function rightEdge(k, T, paint, tape) {
-  const g = k.make('st_end', () => { const o = { roughness: .5, polygonOffset: true, polygonOffsetFactor: -2, polygonOffsetUnits: -2 }, p = std(0xffffff, .5, o), t = std(0x3d79a8, .85, o), G = grp(...PAINT.map(() => BM(.5, 1, 1, p)), ...TAPE.map(() => BM(1, 1, 1, t))); G.p = p; G.children.forEach(m => { m.noShadow = true; }); G.matrixAutoUpdate = false; return G; });
-  g.matrix.copy(k.matrix(T.pose)); g.matrixWorldNeedsUpdate = true; g.p.color.copy(k.hiddenSkins[0].material.color);
-  [...PAINT, ...TAPE].forEach(([a, z], i) => { const m = g.children[i], from = i < 4 ? Math.max(a, paint) : lerp(z, a, tape[i - 4]); m.visible = from < z - .01; if (!m.visible) return; const d = i < 4 ? .7 : .4; m.scale.set(1, T.r1 - T.r0 - 2 * d, z - from); m.position.set(i < 4 ? 355.05 : 355.3, (T.r0 + T.r1) / 2, (from + z) / 2); });
+/* Full-end masking tape on the right seat end (Version 3 keeps BOTH seat ends 100 % bare before assembly; no pre-paint on end faces) */
+function rightEdge(k, T, tape) {
+  const g = k.make('st_end', () => { const o = { roughness: .85, polygonOffset: true, polygonOffsetFactor: -2, polygonOffsetUnits: -2 }, t = std(0x3d79a8, .85, o), G = grp(BM(1, 1, 1, t)); G.children.forEach(m => { m.noShadow = true; }); G.matrixAutoUpdate = false; return G; });
+  g.matrix.copy(k.matrix(T.pose)); g.matrixWorldNeedsUpdate = true;
+  const zs = 170 - (k.data.chair.params.gap || 3.5), m = g.children[0], p = Math.max(0, Math.min(1, tape));
+  m.visible = p > .01; if (!m.visible) return;
+  const z0 = lerp(zs - 1, -(zs - 1), p); m.scale.set(1, T.r1 - T.r0 - .8, (zs - 1) - z0); m.position.set(355.3, (T.r0 + T.r1) / 2, (z0 + (zs - 1)) / 2);
 }
 
 /* own small things */
@@ -39,8 +40,8 @@ export default {
     { d: 3.4, li: 0, cap: 'Measure the seat depth. The right value depends on the wood moisture', cam: [22, 44, 1260, [-20, 50, 34]] },
     { d: 3.8, li: 1, cap: 'Round the long edges by about 1 mm, but stop at the joint lines', cam: [28, 38, 1090, [0, 48, 100]] },
     { d: 4.6, li: 1, cap: 'Sand to P180, dampen, let dry, take off the raised fibres', cam: [24, 40, 1100, [-16, 48, 78]] },
-    { d: 3.1, li: 2, cap: 'Tape over tenons, shoulders, slots, glue faces, top and underside', cam: [36, 40, 1330, [-6, 46, 28]] },
-    { d: 3.8, li: 3, cap: 'Paint the front and rear edge, then one thin coat on the side edges', cam: [42, 36, 1080, [8, 50, 72]] },
+    { d: 3.1, li: 2, cap: 'Tape over BOTH entire seat ends (keep ends bare!), tenons, slots, top and underside', cam: [36, 40, 1330, [-6, 46, 28]] },
+    { d: 3.8, li: 3, cap: 'Pre-paint ONLY the front and rear seat edges (+5 mm wrap) and leave both ends bare', cam: [42, 36, 1080, [8, 50, 72]] },
     { d: 3.3, li: 3, cap: 'Then the inner faces of P05 and P06. At most three thin coats', cam: [32, 40, 1330, [-14, 52, 24]] },
     { d: 2.5, li: 4, cap: 'When the paint is hard, take off the tape', cam: [36, 40, 1330, [-6, 46, 28]] },
     { d: 3.3, li: 4, cap: 'Glue all six loose tenons 25 mm deep into the seat', cam: [30, 50, 1110, [6, 46, 12]] },
@@ -52,7 +53,7 @@ export default {
     /* 0 depth: rule from the front edge, then the line of the table that belongs to the measured moisture */
     { const p = b(0, .04, .34, E.out), a = b(0, .02, .16) * (1 - b(1, 0, .14)), g = k.make('st_rule', steelRule, a), at = S(66, 168.5, .3); g.position.set(at.x, at.y + 60 * (1 - p), at.z + 70 * (1 - p)); g.rotation.set(0, Math.PI / 2, 0);
       const q = b(0, .32, .54), off = 1 - b(1, 0, .12); k.dim('st_d', S(112, 168.5, 3), S(112, lerp(168.5, -168.5, q), 3), '', q * off, [1, 0, 0]);
-      const row = (key, text, z, x, c) => k.label(key, text, S(238, z, 3), x * off, c), pick = b(0, .8, .9); row('st_t0', 'European ash', -100, b(0, .46, .56), ''); row('st_t1', '8 %: 335.3 mm', -38, b(0, .5, .6) * (1 - .45 * pick), 'soft'); row('st_t2', '9 %: 336.6 mm', 24, b(0, .54, .64) * (1 - pick), 'soft'); row('st_t4', '9 %: 336.6 mm', 24, pick, 'good'); row('st_t3', '10 %: 337.9 mm', 86, b(0, .58, .68) * (1 - .45 * pick), 'soft'); }
+      const row = (key, text, z, x, c) => k.label(key, text, S(238, z, 3), x * off, c), pick = b(0, .8, .9); row('st_t0', 'European ash (14% MC)', -100, b(0, .46, .56), ''); row('st_t1', '8 %: 331.2 mm', -38, b(0, .5, .6) * (1 - .45 * pick), 'soft'); row('st_t2', '9 %: 332.6 mm', 24, b(0, .54, .64) * (1 - pick), 'soft'); row('st_t4', '9 %: 332.6 mm', 24, pick, 'good'); row('st_t3', '10 %: 333.8 mm', 86, b(0, .58, .68) * (1 - .45 * pick), 'soft'); }
     /* 1 rounding: front edge of the seat, then the inner edge of the front rail. The block leans at 45 degrees on the edge */
     { const a = b(1, .06, .16) * (1 - b(1, .94, 1)), u = b(1, .16, .5), v = b(1, .6, .92), m = b(1, .5, .6), A = S(lerp(68, 302, u), 168.2, -.3), B = k.at('P05', [lerp(302, 68, v), 444.7, 170.3]), at = A.clone().lerp(B, m), idle = m > 0 && m < 1; at.y += 40 * Math.sin(Math.PI * m) + 50 * (1 - b(1, .06, .16)) + 50 * b(1, .93, 1);
       const w = 45 + 16 * Math.sin(t * 7), g = k.prop('sander', a, 'st_s1'); g.position.copy(at); g.rotation.set(w * Math.PI / 180, 0, T.tilt * (1 - m));
@@ -64,17 +65,17 @@ export default {
       const W = k.make('st_wet', wet, (w > 0 ? 1 : 0) * (1 - b(2, .62, .76))); W.children.forEach((o, j) => { const q = f[j], len = 344 * q, c = j ? 354 - len * .491 : 16 + len * .491; o.visible = q > .02; o.position.copy(S(c, j ? -84.2 : 84.2, .1)); o.scale.set(Math.max(1, len), 1, 168.3); o.rotation.set(0, 0, T.tilt); });
       k.label('st_dry', 'let it dry', S(185, 0, 4), b(2, .62, .67) * (1 - b(2, .72, .77)), 'soft');
       const v = b(2, .79, .97, E.linear), r = k.prop('sander', b(2, .73, .79) * (1 - b(2, .97, 1)), 'st_s2'), q = S(185 - 112 * Math.cos(v * Math.PI * 2), lerp(118, -60, v), .2); r.position.copy(q); r.position.y += 50 * (1 - b(2, .73, .79)) + 40 * b(2, .97, 1); r.rotation.set(0, 0, T.tilt); dust('st_d2', q, [0, .15, 1], v > 0 && v < 1 ? .8 : 0, { reach: 120 }); }
-    /* 3 tape on, 6 tape off. The tape on the seat stops about 5 mm before the front and rear edge */
-    const q6 = b(6, .06, .74), right = [0, 1, 2].map(i => b(3, .44 + i * .08, .6 + i * .08) * (1 - b(6, .1 + i * .14, .3 + i * .14)));
-    { const p = b(3, .08, .58), K = k.tapeSkins; k.skinTo(K.slice(6, 8), p * (1 - q6)); k.skinTo(K.slice(0, 3), b(3, .4, .7) * (1 - q6)); K.slice(8).forEach((s, i) => k.skinTo([s], b(3, .5 + .08 * (i % 2), .72 + .08 * (i % 2)), 1 - b(6, .2 + .1 * i, .4 + .1 * i)));
+    /* 3 tape on, 6 tape off. Both entire seat ends stay taped (100% bare wood) */
+    const q6 = b(6, .06, .74), rightT = b(3, .44, .66) * (1 - b(6, .12, .34));
+    { const p = b(3, .08, .58), K = k.tapeSkins; k.skinTo(K.slice(2, 4), p * (1 - q6)); k.skinTo([K[0]], b(3, .4, .7) * (1 - q6)); K.slice(4).forEach((s, i) => k.skinTo([s], b(3, .5 + .08 * (i % 2), .72 + .08 * (i % 2)), 1 - b(6, .2 + .1 * i, .4 + .1 * i)));
       const e = lerp(15, 356, p); for (const z of [146, -146]) { const r = k.make('st_roll' + z, roll, b(3, 0, .1) * (1 - b(3, .58, .7))); r.position.copy(S(Math.min(e, 352), z, 30.6)); r.position.y += 60 * (1 - b(3, 0, .1)) + 70 * b(3, .58, .7); r.rotation.z = -e / 30; }
-      const l = b(3, .72, .86) * (1 - b(4, 0, .12)); k.label('st_t6', 'glue face: 70 mm', [236, 14, 34], l); k.label('st_t5', 'tenon and shoulder', [286, 24, 226], l);
+      const l = b(3, .72, .86) * (1 - b(4, 0, .12)); k.label('st_t6', 'keep BOTH ends bare', [236, 14, 34], l); k.label('st_t5', 'tenon and shoulder', [286, 24, 226], l);
       const f = lerp(356, 15, q6), n = Math.min(110, 8 + 356 - f), A = Math.PI * .86, c = Math.cos(.25), d = Math.sin(.25);
       for (const z of [146, -146]) { const g = k.make('st_peel' + z, peel, q6 > 0 ? b(6, .03, .1) * (1 - b(6, .74, .86)) : 0); g.position.copy(S(Math.max(f, 17), z, 13.6)); g.position.y += 70 * b(6, .74, .9); g.rotation.set(0, 0, T.tilt); g.tail.scale.x = n; g.tail.position.set(13 * Math.sin(A) - c * n / 2, -13 * Math.cos(A) + d * n / 2, 0); g.tail.rotation.z = -.25; } }
-    /* 4 the edges of the seat, round the front corner; the rear and left edge keep pace out of sight. 5 inner faces of the rails */
-    { const H = k.hiddenSkins, u = b(4, .08, .5), m = b(4, .5, .62), x = b(4, .62, .93), v = b(5, .2, .48), n = b(5, .48, .66), y = b(5, .66, .93); k.skinTo([H[2], H[3]], u); border(k, u); k.skinTo(H.slice(4, 8), x); k.skinTo([H[0]], v);
-      rightEdge(k, T, lerp(170, -168, x), right);
-      if (b(4) > 0 && b(4) < 1) { const e = lerp(26, 344, u), A = k.at('P12', [e, (T.low(e) + T.top(e)) / 2 + 2, 171]), B = k.at('P12', [357.5, (T.low(355) + T.top(355)) / 2 + 2, lerp(156, -156, x)]), at = A.lerp(B, m), g = k.prop('paintbrush', b(4, .02, .1) * (1 - b(4, .94, 1))), o = 26 * Math.sin(Math.PI * m) + 40 * (1 - b(4, .02, .1)) + 50 * b(4, .93, 1); at.x += o * m; at.z += o * (1 - m); at.y += .5 * o; g.position.copy(at); aim(g, [0, 1, 0], mix([-.34 + .08 * Math.sin(t * 6), .42, .84], [.84, .42, .34 + .08 * Math.sin(t * 6)], m)); }
+    /* 4 front and rear edges of the seat ONLY (ends stay bare); 5 inner faces of P05 and P06 */
+    { const H = k.hiddenSkins, u = b(4, .08, .88), v = b(5, .2, .48), n = b(5, .48, .66), y = b(5, .66, .93); k.skinTo([H[2], H[3]], u); border(k, u); k.skinTo([H[0]], v);
+      rightEdge(k, T, rightT);
+      if (b(4) > 0 && b(4) < 1) { const e = lerp(26, 344, u), at = k.at('P12', [e, (T.low(e) + T.top(e)) / 2 + 2, 171]), g = k.prop('paintbrush', b(4, .02, .1) * (1 - b(4, .92, 1))), o = 40 * (1 - b(4, .02, .1)) + 50 * b(4, .91, 1); at.z += o; at.y += .5 * o; g.position.copy(at); aim(g, [0, 1, 0], [-.34 + .08 * Math.sin(t * 6), .42, .84]); }
       if (b(5) > 0 && b(5) < 1) { const A = k.at('P05', [lerp(26, 344, v), 430, 169.6]), B = k.at('P06', [lerp(344, 26, y), 430, -169.6]), at = A.lerp(B, n), s = lerp(-1, 1, n), g = k.prop('paintbrush', b(5, .08, .18) * (1 - b(5, .94, 1))); at.y += 90 * Math.sin(Math.PI * n) + 40 * (1 - b(5, .08, .18)) + 50 * b(5, .93, 1); g.position.copy(at); aim(g, [0, 0, 1], [.42 * s, .9, 0]); }
       rearRail(k, y, col);
       const a = b(4, 0, .1) * (1 - b(6, 0, .2)), tin = k.prop('tin', a), top = k.make('st_paint', paintTop, a); tin.position.set(-268, 0, -70); top.m.color.copy(col); top.position.set(-268, 112, -70); }

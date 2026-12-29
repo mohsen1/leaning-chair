@@ -1,13 +1,15 @@
 {
  "schema": "FILE_SCHEMA(('AUTOMOTIVE_DESIGN { 1 0 10303 214 1 1 1 1 }'))",
  "theta_deg": 10.0,
+ "flat_feet": true,
+ "loose_tenons": true,
  "assembly_bounds_mm": [
-  -271.926,
+  -271.893,
   271.928,
   -200.0,
   200.0,
-  0.158,
-  792.897
+  0.0,
+  787.688
  ],
  "datum": {
   "P01": {
@@ -347,6 +349,162 @@
    "faceY0": "centre",
    "faceZ0": "centre",
    "endX0": "centre"
+  },
+  "H02": {
+   "o": [
+    354.0,
+    430.0,
+    191.0
+   ],
+   "X": [
+    1,
+    0,
+    0
+   ],
+   "Y": [
+    0,
+    0,
+    -1
+   ],
+   "Z": [
+    0,
+    1,
+    0
+   ],
+   "L": 48.0,
+   "faceY0": "centre",
+   "faceZ0": "centre",
+   "endX0": "centre"
+  },
+  "H03": {
+   "o": [
+    16.0,
+    783.0,
+    -191.0
+   ],
+   "X": [
+    1,
+    0,
+    0
+   ],
+   "Y": [
+    0,
+    0,
+    -1
+   ],
+   "Z": [
+    0,
+    1,
+    0
+   ],
+   "L": 48.0,
+   "faceY0": "centre",
+   "faceZ0": "centre",
+   "endX0": "centre"
+  },
+  "H04": {
+   "o": [
+    -6.5,
+    430.0,
+    -169.0
+   ],
+   "X": [
+    0,
+    0,
+    1
+   ],
+   "Y": [
+    1,
+    0,
+    0
+   ],
+   "Z": [
+    0,
+    1,
+    0
+   ],
+   "L": 48.0,
+   "faceY0": "centre",
+   "faceZ0": "centre",
+   "endX0": "centre"
+  },
+  "H05": {
+   "o": [
+    16.0,
+    428.0,
+    191.5
+   ],
+   "X": [
+    1,
+    0,
+    0
+   ],
+   "Y": [
+    0,
+    0,
+    -1
+   ],
+   "Z": [
+    0,
+    1,
+    0
+   ],
+   "L": 48.0,
+   "faceY0": "centre",
+   "faceZ0": "centre",
+   "endX0": "centre"
+  },
+  "H06": {
+   "o": [
+    23.0,
+    430.0,
+    -191.0
+   ],
+   "X": [
+    1,
+    0,
+    0
+   ],
+   "Y": [
+    0,
+    0,
+    -1
+   ],
+   "Z": [
+    0,
+    1,
+    0
+   ],
+   "L": 34.0,
+   "faceY0": "centre",
+   "faceZ0": "centre",
+   "endX0": "centre"
+  },
+  "H07": {
+   "o": [
+    -6.0,
+    428.0,
+    162.0
+   ],
+   "X": [
+    0,
+    0,
+    1
+   ],
+   "Y": [
+    1,
+    0,
+    0
+   ],
+   "Z": [
+    0,
+    1,
+    0
+   ],
+   "L": 34.0,
+   "faceY0": "centre",
+   "faceZ0": "centre",
+   "endX0": "centre"
   }
  },
  "clashes_main_model_mm3": [],
@@ -355,6 +513,9 @@
    "pieces": [
     "TP4",
     "TP5"
+   ],
+   "loose_tenons": [
+    "H02"
    ],
    "clashes_mm3": [],
    "gap_post_to_piece_mm": {
@@ -366,6 +527,10 @@
     "TP1",
     "TP3",
     "TP2"
+   ],
+   "loose_tenons": [
+    "H07",
+    "H05"
    ],
    "clashes_mm3": [],
    "gap_post_to_piece_mm": {
@@ -379,6 +544,10 @@
     "TP8",
     "TP7"
    ],
+   "loose_tenons": [
+    "H04",
+    "H06"
+   ],
    "clashes_mm3": [],
    "gap_post_to_piece_mm": {
     "TP8": 0.0,
@@ -390,35 +559,35 @@
   "version": "even",
   "file": "cad/options/P12_even_board.step",
   "clashes_with_all_other_parts_mm3": [],
-  "bodies_compared": 18,
-  "bodies_identical_to_the_main_model": 17,
+  "bodies_compared": 46,
+  "bodies_identical_to_the_main_model": 45,
   "only_different_part": "P12",
   "distance_to_mm": {
    "P08": 0.0,
    "P09": 0.0,
-   "P05": 1.5,
-   "P06": 1.5
+   "P05": 3.5,
+   "P06": 3.5
   },
   "seat": {
    "form": "even",
    "length_mm": 351.856,
-   "depth_mm": 337.0,
+   "depth_mm": 333.0,
    "height_mm": 29.462,
    "thick_left_mm": 29.462,
    "thick_right_mm": 29.462,
-   "volume_cm3": 3412.07,
-   "mass_g_at_690": 2354,
+   "volume_cm3": 3371.27,
+   "mass_g_at_690": 2326,
    "least_wood_beside_a_slot_mm": 5.9
   },
   "main_seat": {
    "form": "wedge",
    "length_mm": 351.373,
-   "depth_mm": 337.0,
+   "depth_mm": 333.0,
    "height_mm": 34.754,
    "thick_left_mm": 29.544,
    "thick_right_mm": 34.754,
-   "volume_cm3": 3715.12,
-   "mass_g_at_690": 2563,
+   "volume_cm3": 3670.72,
+   "mass_g_at_690": 2533,
    "least_wood_beside_a_slot_mm": 5.9
   }
  },
@@ -428,16 +597,16 @@
    "name": "P01",
    "solids": 1,
    "valid": true,
-   "volume_cm3": 697.86,
-   "rel_volume_error": 1.81e-12,
+   "volume_cm3": 694.71,
+   "rel_volume_error": 1.83e-11,
    "max_bound_error_mm": 0.0,
    "bounds_mm": [
-    -271.926,
+    -271.893,
     -103.621,
     170.0,
     200.0,
-    0.158,
-    792.897
+    0.0,
+    787.688
    ],
    "ok": true
   },
@@ -446,16 +615,16 @@
    "name": "P02",
    "solids": 1,
    "valid": true,
-   "volume_cm3": 690.845,
-   "rel_volume_error": 1.95e-12,
+   "volume_cm3": 687.28,
+   "rel_volume_error": 9.76e-11,
    "max_bound_error_mm": 0.0,
    "bounds_mm": [
-    103.782,
+    103.815,
     271.928,
     170.0,
     200.0,
-    0.158,
-    792.897
+    0.0,
+    787.688
    ],
    "ok": true
   },
@@ -464,16 +633,16 @@
    "name": "P03",
    "solids": 1,
    "valid": true,
-   "volume_cm3": 386.207,
-   "rel_volume_error": 6.33e-12,
+   "volume_cm3": 383.342,
+   "rel_volume_error": 7.28e-12,
    "max_bound_error_mm": 0.0,
    "bounds_mm": [
-    -271.926,
+    -271.893,
     -165.266,
     -200.0,
     -170.0,
-    0.158,
-    443.449
+    0.0,
+    438.239
    ],
    "ok": true
   },
@@ -482,16 +651,16 @@
    "name": "P04",
    "solids": 1,
    "valid": true,
-   "volume_cm3": 380.489,
-   "rel_volume_error": 1.1e-11,
+   "volume_cm3": 377.292,
+   "rel_volume_error": 5.38e-11,
    "max_bound_error_mm": 0.0,
    "bounds_mm": [
-    103.782,
+    103.815,
     210.441,
     -200.0,
     -170.0,
-    0.158,
-    443.449
+    0.0,
+    438.239
    ],
    "ok": true
   },
@@ -500,16 +669,16 @@
    "name": "P05",
    "solids": 1,
    "valid": true,
-   "volume_cm3": 316.529,
-   "rel_volume_error": 1.47e-15,
+   "volume_cm3": 292.591,
+   "rel_volume_error": 1.39e-15,
    "max_bound_error_mm": 0.0,
    "bounds_mm": [
-    -192.449,
-    191.715,
+    -170.476,
+    169.568,
     -200.0,
     -170.0,
-    347.868,
-    438.239
+    344.445,
+    433.03
    ],
    "ok": true
   },
@@ -518,16 +687,16 @@
    "name": "P06",
    "solids": 1,
    "valid": true,
-   "volume_cm3": 314.9,
-   "rel_volume_error": 1.11e-15,
+   "volume_cm3": 289.694,
+   "rel_volume_error": 1.21e-15,
    "max_bound_error_mm": 0.0,
    "bounds_mm": [
-    -178.836,
-    191.715,
+    -170.476,
+    169.568,
     170.0,
     200.0,
-    347.868,
-    438.239
+    344.445,
+    433.03
    ],
    "ok": true
   },
@@ -536,16 +705,16 @@
    "name": "P07",
    "solids": 1,
    "valid": true,
-   "volume_cm3": 317.332,
-   "rel_volume_error": 0.0,
+   "volume_cm3": 291.638,
+   "rel_volume_error": 1.6e-15,
    "max_bound_error_mm": 0.0,
    "bounds_mm": [
-    -130.804,
-    253.36,
+    -108.831,
+    231.213,
     170.0,
     200.0,
-    697.475,
-    787.846
+    694.052,
+    782.637
    ],
    "ok": true
   },
@@ -554,16 +723,16 @@
    "name": "P08",
    "solids": 1,
    "valid": true,
-   "volume_cm3": 303.938,
-   "rel_volume_error": 2.49e-15,
+   "volume_cm3": 282.894,
+   "rel_volume_error": 3.09e-15,
    "max_bound_error_mm": 0.0,
    "bounds_mm": [
     -199.862,
     -165.266,
-    -179.0,
-    193.0,
-    408.854,
-    443.29
+    -170.0,
+    170.0,
+    403.644,
+    438.081
    ],
    "ok": true
   },
@@ -572,16 +741,16 @@
    "name": "P09",
    "solids": 1,
    "valid": true,
-   "volume_cm3": 308.08,
-   "rel_volume_error": 1.89e-15,
+   "volume_cm3": 281.618,
+   "rel_volume_error": 2.07e-15,
    "max_bound_error_mm": 0.0,
    "bounds_mm": [
     175.846,
     210.283,
-    -193.0,
-    193.0,
-    408.854,
-    443.449
+    -170.0,
+    170.0,
+    403.644,
+    438.239
    ],
    "ok": true
   },
@@ -590,16 +759,16 @@
    "name": "P10",
    "solids": 1,
    "valid": true,
-   "volume_cm3": 318.953,
-   "rel_volume_error": 1.09e-15,
+   "volume_cm3": 289.694,
+   "rel_volume_error": 6.03e-16,
    "max_bound_error_mm": 0.0,
    "bounds_mm": [
     -225.909,
     -191.472,
-    -193.0,
-    193.0,
-    261.133,
-    295.569
+    -170.0,
+    170.0,
+    255.923,
+    290.36
    ],
    "ok": true
   },
@@ -608,16 +777,16 @@
    "name": "P11",
    "solids": 1,
    "valid": true,
-   "volume_cm3": 318.953,
-   "rel_volume_error": 1.64e-15,
+   "volume_cm3": 289.694,
+   "rel_volume_error": 2.01e-16,
    "max_bound_error_mm": 0.0,
    "bounds_mm": [
     149.799,
     184.236,
-    -193.0,
-    193.0,
-    261.133,
-    295.569
+    -170.0,
+    170.0,
+    255.923,
+    290.36
    ],
    "ok": true
   },
@@ -626,16 +795,16 @@
    "name": "P12",
    "solids": 1,
    "valid": true,
-   "volume_cm3": 3715.121,
-   "rel_volume_error": 5.89e-15,
+   "volume_cm3": 3670.724,
+   "rel_volume_error": 7.99e-15,
    "max_bound_error_mm": 0.0,
    "bounds_mm": [
     -170.476,
     180.897,
-    -168.5,
-    168.5,
-    408.695,
-    443.449
+    -166.5,
+    166.5,
+    403.486,
+    438.239
    ],
    "ok": true
   },
@@ -645,15 +814,15 @@
    "solids": 1,
    "valid": true,
    "volume_cm3": 6.39,
-   "rel_volume_error": 3.66e-14,
+   "rel_volume_error": 3.67e-14,
    "max_bound_error_mm": 0.0,
    "bounds_mm": [
     -183.334,
     -142.561,
     104.1,
     125.9,
-    415.212,
-    429.987
+    410.002,
+    424.777
    ],
    "ok": true
   },
@@ -670,8 +839,8 @@
     -142.561,
     -10.9,
     10.9,
-    415.212,
-    429.987
+    410.002,
+    424.777
    ],
    "ok": true
   },
@@ -681,15 +850,15 @@
    "solids": 1,
    "valid": true,
    "volume_cm3": 6.39,
-   "rel_volume_error": 3.66e-14,
+   "rel_volume_error": 3.67e-14,
    "max_bound_error_mm": 0.0,
    "bounds_mm": [
     -183.334,
     -142.561,
     -125.9,
     -104.1,
-    415.212,
-    429.987
+    410.002,
+    424.777
    ],
    "ok": true
   },
@@ -699,15 +868,15 @@
    "solids": 1,
    "valid": true,
    "volume_cm3": 6.39,
-   "rel_volume_error": 3.62e-14,
+   "rel_volume_error": 3.64e-14,
    "max_bound_error_mm": 0.0,
    "bounds_mm": [
     152.982,
     193.755,
     104.1,
     125.9,
-    422.157,
-    436.933
+    416.948,
+    431.723
    ],
    "ok": true
   },
@@ -717,15 +886,15 @@
    "solids": 1,
    "valid": true,
    "volume_cm3": 6.39,
-   "rel_volume_error": 3.66e-14,
+   "rel_volume_error": 3.7e-14,
    "max_bound_error_mm": 0.0,
    "bounds_mm": [
     152.982,
     193.755,
     -10.9,
     10.9,
-    422.157,
-    436.933
+    416.948,
+    431.723
    ],
    "ok": true
   },
@@ -735,15 +904,519 @@
    "solids": 1,
    "valid": true,
    "volume_cm3": 6.39,
-   "rel_volume_error": 3.62e-14,
+   "rel_volume_error": 3.64e-14,
    "max_bound_error_mm": 0.0,
    "bounds_mm": [
     152.982,
     193.755,
     -125.9,
     -104.1,
-    422.157,
-    436.933
+    416.948,
+    431.723
+   ],
+   "ok": true
+  },
+  {
+   "file": "cad/chair_assembly.step",
+   "name": "H05_J01a",
+   "solids": 1,
+   "valid": true,
+   "volume_cm3": 4.205,
+   "rel_volume_error": 4.97e-15,
+   "max_bound_error_mm": 0.0,
+   "bounds_mm": [
+    -192.415,
+    -142.053,
+    -193.9,
+    -189.1,
+    402.533,
+    429.696
+   ],
+   "ok": true
+  },
+  {
+   "file": "cad/chair_assembly.step",
+   "name": "H05_J01b",
+   "solids": 1,
+   "valid": true,
+   "volume_cm3": 4.205,
+   "rel_volume_error": 5.19e-15,
+   "max_bound_error_mm": 0.0,
+   "bounds_mm": [
+    -192.415,
+    -142.053,
+    -184.9,
+    -180.1,
+    402.533,
+    429.696
+   ],
+   "ok": true
+  },
+  {
+   "file": "cad/chair_assembly.step",
+   "name": "H02_J02a",
+   "solids": 1,
+   "valid": true,
+   "volume_cm3": 6.689,
+   "rel_volume_error": 6.8e-15,
+   "max_bound_error_mm": 0.0,
+   "bounds_mm": [
+    140.277,
+    191.68,
+    -193.9,
+    -188.1,
+    342.855,
+    375.927
+   ],
+   "ok": true
+  },
+  {
+   "file": "cad/chair_assembly.step",
+   "name": "H02_J02b",
+   "solids": 1,
+   "valid": true,
+   "volume_cm3": 6.689,
+   "rel_volume_error": 7.34e-15,
+   "max_bound_error_mm": 0.0,
+   "bounds_mm": [
+    140.277,
+    191.68,
+    -181.9,
+    -176.1,
+    342.855,
+    375.927
+   ],
+   "ok": true
+  },
+  {
+   "file": "cad/chair_assembly.step",
+   "name": "H06_J03a",
+   "solids": 1,
+   "valid": true,
+   "volume_cm3": 4.728,
+   "rel_volume_error": 7.69e-15,
+   "max_bound_error_mm": 0.0,
+   "bounds_mm": [
+    -178.801,
+    -141.185,
+    188.1,
+    193.9,
+    401.549,
+    432.189
+   ],
+   "ok": true
+  },
+  {
+   "file": "cad/chair_assembly.step",
+   "name": "H06_J03b",
+   "solids": 1,
+   "valid": true,
+   "volume_cm3": 4.728,
+   "rel_volume_error": 7.89e-15,
+   "max_bound_error_mm": 0.0,
+   "bounds_mm": [
+    -178.801,
+    -141.185,
+    176.1,
+    181.9,
+    401.549,
+    432.189
+   ],
+   "ok": true
+  },
+  {
+   "file": "cad/chair_assembly.step",
+   "name": "H02_J04a",
+   "solids": 1,
+   "valid": true,
+   "volume_cm3": 6.689,
+   "rel_volume_error": 6.8e-15,
+   "max_bound_error_mm": 0.0,
+   "bounds_mm": [
+    140.277,
+    191.68,
+    188.1,
+    193.9,
+    342.855,
+    375.927
+   ],
+   "ok": true
+  },
+  {
+   "file": "cad/chair_assembly.step",
+   "name": "H02_J04b",
+   "solids": 1,
+   "valid": true,
+   "volume_cm3": 6.689,
+   "rel_volume_error": 7.21e-15,
+   "max_bound_error_mm": 0.0,
+   "bounds_mm": [
+    140.277,
+    191.68,
+    176.1,
+    181.9,
+    342.855,
+    375.927
+   ],
+   "ok": true
+  },
+  {
+   "file": "cad/chair_assembly.step",
+   "name": "H03_J05a",
+   "solids": 1,
+   "valid": true,
+   "volume_cm3": 5.027,
+   "rel_volume_error": 1.09e-15,
+   "max_bound_error_mm": 0.0,
+   "bounds_mm": [
+    -130.769,
+    -80.408,
+    188.1,
+    193.9,
+    752.14,
+    779.303
+   ],
+   "ok": true
+  },
+  {
+   "file": "cad/chair_assembly.step",
+   "name": "H03_J05b",
+   "solids": 1,
+   "valid": true,
+   "volume_cm3": 5.027,
+   "rel_volume_error": 7.24e-16,
+   "max_bound_error_mm": 0.0,
+   "bounds_mm": [
+    -130.769,
+    -80.408,
+    176.1,
+    181.9,
+    752.14,
+    779.303
+   ],
+   "ok": true
+  },
+  {
+   "file": "cad/chair_assembly.step",
+   "name": "H02_J06a",
+   "solids": 1,
+   "valid": true,
+   "volume_cm3": 6.689,
+   "rel_volume_error": 2.72e-15,
+   "max_bound_error_mm": 0.0,
+   "bounds_mm": [
+    201.922,
+    253.326,
+    188.1,
+    193.9,
+    692.462,
+    725.534
+   ],
+   "ok": true
+  },
+  {
+   "file": "cad/chair_assembly.step",
+   "name": "H02_J06b",
+   "solids": 1,
+   "valid": true,
+   "volume_cm3": 6.689,
+   "rel_volume_error": 2.99e-15,
+   "max_bound_error_mm": 0.0,
+   "bounds_mm": [
+    201.922,
+    253.326,
+    176.1,
+    181.9,
+    692.462,
+    725.534
+   ],
+   "ok": true
+  },
+  {
+   "file": "cad/chair_assembly.step",
+   "name": "H04_J07a",
+   "solids": 1,
+   "valid": true,
+   "volume_cm3": 5.58,
+   "rel_volume_error": 3.77e-14,
+   "max_bound_error_mm": 0.0,
+   "bounds_mm": [
+    -193.233,
+    -184.856,
+    145.0,
+    193.0,
+    409.448,
+    434.535
+   ],
+   "ok": true
+  },
+  {
+   "file": "cad/chair_assembly.step",
+   "name": "H04_J07b",
+   "solids": 1,
+   "valid": true,
+   "volume_cm3": 5.58,
+   "rel_volume_error": 3.62e-14,
+   "max_bound_error_mm": 0.0,
+   "bounds_mm": [
+    -184.37,
+    -175.993,
+    145.0,
+    193.0,
+    407.885,
+    432.972
+   ],
+   "ok": true
+  },
+  {
+   "file": "cad/chair_assembly.step",
+   "name": "H07_J08a",
+   "solids": 1,
+   "valid": true,
+   "volume_cm3": 3.552,
+   "rel_volume_error": 3.51e-14,
+   "max_bound_error_mm": 0.0,
+   "bounds_mm": [
+    -192.98,
+    -184.818,
+    -179.0,
+    -145.0,
+    410.338,
+    429.532
+   ],
+   "ok": true
+  },
+  {
+   "file": "cad/chair_assembly.step",
+   "name": "H07_J08b",
+   "solids": 1,
+   "valid": true,
+   "volume_cm3": 3.552,
+   "rel_volume_error": 3.48e-14,
+   "max_bound_error_mm": 0.0,
+   "bounds_mm": [
+    -181.163,
+    -173.001,
+    -179.0,
+    -145.0,
+    408.254,
+    427.448
+   ],
+   "ok": true
+  },
+  {
+   "file": "cad/chair_assembly.step",
+   "name": "H02_J09a",
+   "solids": 1,
+   "valid": true,
+   "volume_cm3": 6.689,
+   "rel_volume_error": 2.09e-14,
+   "max_bound_error_mm": 0.0,
+   "bounds_mm": [
+    194.371,
+    203.575,
+    145.0,
+    193.0,
+    407.269,
+    432.372
+   ],
+   "ok": true
+  },
+  {
+   "file": "cad/chair_assembly.step",
+   "name": "H02_J09b",
+   "solids": 1,
+   "valid": true,
+   "volume_cm3": 6.689,
+   "rel_volume_error": 2.27e-14,
+   "max_bound_error_mm": 0.0,
+   "bounds_mm": [
+    182.554,
+    191.758,
+    145.0,
+    193.0,
+    409.353,
+    434.456
+   ],
+   "ok": true
+  },
+  {
+   "file": "cad/chair_assembly.step",
+   "name": "H03_J10a",
+   "solids": 1,
+   "valid": true,
+   "volume_cm3": 5.027,
+   "rel_volume_error": 2.12e-14,
+   "max_bound_error_mm": 0.0,
+   "bounds_mm": [
+    194.545,
+    202.707,
+    -193.0,
+    -145.0,
+    408.254,
+    427.448
+   ],
+   "ok": true
+  },
+  {
+   "file": "cad/chair_assembly.step",
+   "name": "H03_J10b",
+   "solids": 1,
+   "valid": true,
+   "volume_cm3": 5.027,
+   "rel_volume_error": 2.26e-14,
+   "max_bound_error_mm": 0.0,
+   "bounds_mm": [
+    182.727,
+    190.889,
+    -193.0,
+    -145.0,
+    410.338,
+    429.532
+   ],
+   "ok": true
+  },
+  {
+   "file": "cad/chair_assembly.step",
+   "name": "H02_J11a",
+   "solids": 1,
+   "valid": true,
+   "volume_cm3": 6.689,
+   "rel_volume_error": 9.79e-15,
+   "max_bound_error_mm": 0.0,
+   "bounds_mm": [
+    -219.201,
+    -209.997,
+    145.0,
+    193.0,
+    261.632,
+    286.735
+   ],
+   "ok": true
+  },
+  {
+   "file": "cad/chair_assembly.step",
+   "name": "H02_J11b",
+   "solids": 1,
+   "valid": true,
+   "volume_cm3": 6.689,
+   "rel_volume_error": 9.52e-15,
+   "max_bound_error_mm": 0.0,
+   "bounds_mm": [
+    -207.384,
+    -198.18,
+    145.0,
+    193.0,
+    259.548,
+    284.651
+   ],
+   "ok": true
+  },
+  {
+   "file": "cad/chair_assembly.step",
+   "name": "H02_J12a",
+   "solids": 1,
+   "valid": true,
+   "volume_cm3": 6.689,
+   "rel_volume_error": 9.65e-15,
+   "max_bound_error_mm": 0.0,
+   "bounds_mm": [
+    -219.201,
+    -209.997,
+    -193.0,
+    -145.0,
+    261.632,
+    286.735
+   ],
+   "ok": true
+  },
+  {
+   "file": "cad/chair_assembly.step",
+   "name": "H02_J12b",
+   "solids": 1,
+   "valid": true,
+   "volume_cm3": 6.689,
+   "rel_volume_error": 9.11e-15,
+   "max_bound_error_mm": 0.0,
+   "bounds_mm": [
+    -207.384,
+    -198.18,
+    -193.0,
+    -145.0,
+    259.548,
+    284.651
+   ],
+   "ok": true
+  },
+  {
+   "file": "cad/chair_assembly.step",
+   "name": "H02_J13a",
+   "solids": 1,
+   "valid": true,
+   "volume_cm3": 6.689,
+   "rel_volume_error": 2.15e-14,
+   "max_bound_error_mm": 0.0,
+   "bounds_mm": [
+    168.324,
+    177.528,
+    145.0,
+    193.0,
+    259.548,
+    284.651
+   ],
+   "ok": true
+  },
+  {
+   "file": "cad/chair_assembly.step",
+   "name": "H02_J13b",
+   "solids": 1,
+   "valid": true,
+   "volume_cm3": 6.689,
+   "rel_volume_error": 2.3e-14,
+   "max_bound_error_mm": 0.0,
+   "bounds_mm": [
+    156.507,
+    165.71,
+    145.0,
+    193.0,
+    261.632,
+    286.735
+   ],
+   "ok": true
+  },
+  {
+   "file": "cad/chair_assembly.step",
+   "name": "H02_J14a",
+   "solids": 1,
+   "valid": true,
+   "volume_cm3": 6.689,
+   "rel_volume_error": 2.16e-14,
+   "max_bound_error_mm": 0.0,
+   "bounds_mm": [
+    168.324,
+    177.528,
+    -193.0,
+    -145.0,
+    259.548,
+    284.651
+   ],
+   "ok": true
+  },
+  {
+   "file": "cad/chair_assembly.step",
+   "name": "H02_J14b",
+   "solids": 1,
+   "valid": true,
+   "volume_cm3": 6.689,
+   "rel_volume_error": 2.3e-14,
+   "max_bound_error_mm": 0.0,
+   "bounds_mm": [
+    156.507,
+    165.71,
+    -193.0,
+    -145.0,
+    261.632,
+    286.735
    ],
    "ok": true
   },
@@ -752,11 +1425,11 @@
    "name": "P01",
    "solids": 1,
    "valid": true,
-   "volume_cm3": 697.86,
-   "rel_volume_error": 1.81e-12,
+   "volume_cm3": 694.71,
+   "rel_volume_error": 1.83e-11,
    "max_bound_error_mm": 0.0,
    "bounds_mm": [
-    0.0,
+    0.192,
     800.0,
     0.0,
     30.0,
@@ -770,11 +1443,11 @@
    "name": "P02",
    "solids": 1,
    "valid": true,
-   "volume_cm3": 690.845,
-   "rel_volume_error": 1.95e-12,
+   "volume_cm3": 687.28,
+   "rel_volume_error": 9.76e-11,
    "max_bound_error_mm": 0.0,
    "bounds_mm": [
-    0.0,
+    0.192,
     800.0,
     0.0,
     30.0,
@@ -788,11 +1461,11 @@
    "name": "P03",
    "solids": 1,
    "valid": true,
-   "volume_cm3": 386.207,
-   "rel_volume_error": 6.33e-12,
+   "volume_cm3": 383.342,
+   "rel_volume_error": 7.28e-12,
    "max_bound_error_mm": 0.0,
    "bounds_mm": [
-    0.0,
+    0.192,
     445.0,
     0.0,
     30.0,
@@ -806,11 +1479,11 @@
    "name": "P04",
    "solids": 1,
    "valid": true,
-   "volume_cm3": 380.489,
-   "rel_volume_error": 1.1e-11,
+   "volume_cm3": 377.292,
+   "rel_volume_error": 5.38e-11,
    "max_bound_error_mm": 0.0,
    "bounds_mm": [
-    0.0,
+    0.192,
     445.0,
     0.0,
     30.0,
@@ -824,12 +1497,12 @@
    "name": "P05",
    "solids": 1,
    "valid": true,
-   "volume_cm3": 316.529,
-   "rel_volume_error": 1.29e-15,
+   "volume_cm3": 292.591,
+   "rel_volume_error": 1.79e-15,
    "max_bound_error_mm": 0.0,
    "bounds_mm": [
-    -23.0,
-    363.0,
+    0.0,
+    340.0,
     0.0,
     30.0,
     0.0,
@@ -842,12 +1515,12 @@
    "name": "P06",
    "solids": 1,
    "valid": true,
-   "volume_cm3": 314.9,
-   "rel_volume_error": 1.85e-16,
+   "volume_cm3": 289.694,
+   "rel_volume_error": 2.21e-15,
    "max_bound_error_mm": 0.0,
    "bounds_mm": [
-    -9.0,
-    363.0,
+    0.0,
+    340.0,
     0.0,
     30.0,
     0.0,
@@ -860,12 +1533,12 @@
    "name": "P07",
    "solids": 1,
    "valid": true,
-   "volume_cm3": 317.332,
-   "rel_volume_error": 0.0,
+   "volume_cm3": 291.638,
+   "rel_volume_error": 2.2e-15,
    "max_bound_error_mm": 0.0,
    "bounds_mm": [
-    -23.0,
-    363.0,
+    0.0,
+    340.0,
     0.0,
     30.0,
     0.0,
@@ -878,12 +1551,12 @@
    "name": "P08",
    "solids": 1,
    "valid": true,
-   "volume_cm3": 303.938,
-   "rel_volume_error": 7.66e-16,
+   "volume_cm3": 282.894,
+   "rel_volume_error": 4.53e-15,
    "max_bound_error_mm": 0.0,
    "bounds_mm": [
-    -9.0,
-    363.0,
+    0.0,
+    340.0,
     0.0,
     30.0,
     0.0,
@@ -896,12 +1569,12 @@
    "name": "P09",
    "solids": 1,
    "valid": true,
-   "volume_cm3": 308.08,
-   "rel_volume_error": 1.51e-15,
+   "volume_cm3": 281.618,
+   "rel_volume_error": 1.24e-15,
    "max_bound_error_mm": 0.0,
    "bounds_mm": [
-    -23.0,
-    363.0,
+    0.0,
+    340.0,
     0.0,
     30.0,
     0.0,
@@ -914,12 +1587,12 @@
    "name": "P10",
    "solids": 1,
    "valid": true,
-   "volume_cm3": 318.953,
-   "rel_volume_error": 1.09e-15,
+   "volume_cm3": 289.694,
+   "rel_volume_error": 6.03e-16,
    "max_bound_error_mm": 0.0,
    "bounds_mm": [
-    -23.0,
-    363.0,
+    0.0,
+    340.0,
     0.0,
     30.0,
     0.0,
@@ -932,12 +1605,12 @@
    "name": "P11",
    "solids": 1,
    "valid": true,
-   "volume_cm3": 318.953,
-   "rel_volume_error": 1.82e-15,
+   "volume_cm3": 289.694,
+   "rel_volume_error": 6.03e-16,
    "max_bound_error_mm": 0.0,
    "bounds_mm": [
-    -23.0,
-    363.0,
+    0.0,
+    340.0,
     0.0,
     30.0,
     0.0,
@@ -950,14 +1623,14 @@
    "name": "P12",
    "solids": 1,
    "valid": true,
-   "volume_cm3": 3715.121,
-   "rel_volume_error": 5.89e-15,
+   "volume_cm3": 3670.724,
+   "rel_volume_error": 7.74e-15,
    "max_bound_error_mm": 0.0,
    "bounds_mm": [
     0.0,
     351.373,
-    -168.5,
-    168.5,
+    -166.5,
+    166.5,
     0.0,
     34.754
    ],
@@ -982,12 +1655,120 @@
    "ok": true
   },
   {
+   "file": "cad/parts/H02.step",
+   "name": "H02",
+   "solids": 1,
+   "valid": true,
+   "volume_cm3": 6.689,
+   "rel_volume_error": 6.66e-15,
+   "max_bound_error_mm": 0.0,
+   "bounds_mm": [
+    -24.0,
+    24.0,
+    -2.9,
+    2.9,
+    -12.7,
+    12.7
+   ],
+   "ok": true
+  },
+  {
+   "file": "cad/parts/H03.step",
+   "name": "H03",
+   "solids": 1,
+   "valid": true,
+   "volume_cm3": 5.027,
+   "rel_volume_error": 1.45e-15,
+   "max_bound_error_mm": 0.0,
+   "bounds_mm": [
+    -24.0,
+    24.0,
+    -2.9,
+    2.9,
+    -9.7,
+    9.7
+   ],
+   "ok": true
+  },
+  {
+   "file": "cad/parts/H04.step",
+   "name": "H04",
+   "solids": 1,
+   "valid": true,
+   "volume_cm3": 5.58,
+   "rel_volume_error": 3.67e-14,
+   "max_bound_error_mm": 0.0,
+   "bounds_mm": [
+    -24.0,
+    24.0,
+    -2.4,
+    2.4,
+    -12.7,
+    12.7
+   ],
+   "ok": true
+  },
+  {
+   "file": "cad/parts/H05.step",
+   "name": "H05",
+   "solids": 1,
+   "valid": true,
+   "volume_cm3": 4.205,
+   "rel_volume_error": 4.76e-15,
+   "max_bound_error_mm": 0.0,
+   "bounds_mm": [
+    -24.0,
+    24.0,
+    -2.4,
+    2.4,
+    -9.7,
+    9.7
+   ],
+   "ok": true
+  },
+  {
+   "file": "cad/parts/H06.step",
+   "name": "H06",
+   "solids": 1,
+   "valid": true,
+   "volume_cm3": 4.728,
+   "rel_volume_error": 7.89e-15,
+   "max_bound_error_mm": 0.0,
+   "bounds_mm": [
+    -17.0,
+    17.0,
+    -2.9,
+    2.9,
+    -12.7,
+    12.7
+   ],
+   "ok": true
+  },
+  {
+   "file": "cad/parts/H07.step",
+   "name": "H07",
+   "solids": 1,
+   "valid": true,
+   "volume_cm3": 3.552,
+   "rel_volume_error": 3.57e-14,
+   "max_bound_error_mm": 0.0,
+   "bounds_mm": [
+    -17.0,
+    17.0,
+    -2.9,
+    2.9,
+    -9.7,
+    9.7
+   ],
+   "ok": true
+  },
+  {
    "file": "cad/test_pieces/TP1.step",
    "name": "TP1",
    "solids": 1,
    "valid": true,
-   "volume_cm3": 173.212,
-   "rel_volume_error": 5.04e-16,
+   "volume_cm3": 173.022,
+   "rel_volume_error": 1.18e-15,
    "max_bound_error_mm": 0.0,
    "bounds_mm": [
     0.0,
@@ -1004,12 +1785,12 @@
    "name": "TP2",
    "solids": 1,
    "valid": true,
-   "volume_cm3": 307.498,
-   "rel_volume_error": 5.68e-16,
+   "volume_cm3": 300.889,
+   "rel_volume_error": 3.87e-16,
    "max_bound_error_mm": 0.0,
    "bounds_mm": [
     0.0,
-    360.0,
+    340.0,
     0.0,
     30.0,
     0.0,
@@ -1022,12 +1803,12 @@
    "name": "TP3",
    "solids": 1,
    "valid": true,
-   "volume_cm3": 37.94,
-   "rel_volume_error": 2.3e-15,
+   "volume_cm3": 38.937,
+   "rel_volume_error": 6.17e-15,
    "max_bound_error_mm": 0.0,
    "bounds_mm": [
-    -9.0,
-    40.0,
+    0.0,
+    50.0,
     0.0,
     30.0,
     0.0,
@@ -1040,8 +1821,8 @@
    "name": "TP4",
    "solids": 1,
    "valid": true,
-   "volume_cm3": 172.883,
-   "rel_volume_error": 1.35e-15,
+   "volume_cm3": 172.586,
+   "rel_volume_error": 2.19e-15,
    "max_bound_error_mm": 0.0,
    "bounds_mm": [
     0.0,
@@ -1058,12 +1839,12 @@
    "name": "TP5",
    "solids": 1,
    "valid": true,
-   "volume_cm3": 309.922,
-   "rel_volume_error": 0.0,
+   "volume_cm3": 297.993,
+   "rel_volume_error": 7.81e-16,
    "max_bound_error_mm": 0.0,
    "bounds_mm": [
-    -23.0,
-    337.0,
+    0.0,
+    340.0,
     0.0,
     30.0,
     0.0,
@@ -1076,8 +1857,8 @@
    "name": "TP6",
    "solids": 1,
    "valid": true,
-   "volume_cm3": 171.052,
-   "rel_volume_error": 1.87e-15,
+   "volume_cm3": 170.802,
+   "rel_volume_error": 2.39e-15,
    "max_bound_error_mm": 0.0,
    "bounds_mm": [
     0.0,
@@ -1094,12 +1875,12 @@
    "name": "TP7",
    "solids": 1,
    "valid": true,
-   "volume_cm3": 318.469,
-   "rel_volume_error": 1.83e-16,
+   "volume_cm3": 297.993,
+   "rel_volume_error": 1.95e-16,
    "max_bound_error_mm": 0.0,
    "bounds_mm": [
-    -9.0,
-    351.0,
+    0.0,
+    340.0,
     0.0,
     30.0,
     0.0,
@@ -1112,12 +1893,12 @@
    "name": "TP8",
    "solids": 1,
    "valid": true,
-   "volume_cm3": 41.543,
-   "rel_volume_error": 6.31e-15,
+   "volume_cm3": 38.269,
+   "rel_volume_error": 6.65e-15,
    "max_bound_error_mm": 0.0,
    "bounds_mm": [
     0.0,
-    63.0,
+    50.0,
     0.0,
     30.0,
     0.0,
@@ -1130,14 +1911,14 @@
    "name": "P12_even_board",
    "solids": 1,
    "valid": true,
-   "volume_cm3": 3412.069,
-   "rel_volume_error": 3.75e-14,
+   "volume_cm3": 3371.269,
+   "rel_volume_error": 5.53e-15,
    "max_bound_error_mm": 0.0,
    "bounds_mm": [
     0.0,
     351.856,
-    -168.5,
-    168.5,
+    -166.5,
+    166.5,
     0.0,
     29.462
    ],

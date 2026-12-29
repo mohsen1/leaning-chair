@@ -1,287 +1,296 @@
 {
  "back_load_N": {
   "S2": {
-   "used": 367,
-   "centre_line": 324
+   "used": 328,
+   "centre_line": 328,
+   "high_end_bound": 356
   },
   "D1": {
-   "used": 245,
-   "centre_line": 216
+   "used": 219,
+   "centre_line": 219,
+   "high_end_bound": 237
   }
  },
  "top_of_the_back_above_floor_mm": {
-  "high_end_of_rail": 787.8,
-  "centre_line": 758.3,
-  "rail_axis_in_the_middle": 743.6
+  "high_end_of_rail": 782.6,
+  "centre_line": 763.0,
+  "rail_axis_at_centre_line": 747.8
  },
  "solid_superposed": {
   "S2": {
    "J01": {
-    "moment_now_Nm": 7.8,
-    "moment_centre_line_Nm": 8.4,
-    "change_percent": 7.4
+    "moment_now_Nm": 6.0,
+    "moment_high_end_Nm": 5.5,
+    "change_percent": -9.7
    },
    "J02": {
-    "moment_now_Nm": 7.0,
-    "moment_centre_line_Nm": 8.2,
-    "change_percent": 16.5
+    "moment_now_Nm": 7.5,
+    "moment_high_end_Nm": 6.5,
+    "change_percent": -12.4
    },
    "J03": {
-    "moment_now_Nm": 21.0,
-    "moment_centre_line_Nm": 19.9,
-    "change_percent": -5.0
+    "moment_now_Nm": 21.5,
+    "moment_high_end_Nm": 22.3,
+    "change_percent": 3.6
    },
    "J04": {
-    "moment_now_Nm": 29.1,
-    "moment_centre_line_Nm": 27.5,
-    "change_percent": -5.4
+    "moment_now_Nm": 30.3,
+    "moment_high_end_Nm": 31.5,
+    "change_percent": 3.9
    },
    "J05": {
-    "moment_now_Nm": 6.7,
-    "moment_centre_line_Nm": 6.3,
-    "change_percent": -6.3
+    "moment_now_Nm": 8.1,
+    "moment_high_end_Nm": 8.5,
+    "change_percent": 5.5
    },
    "J06": {
-    "moment_now_Nm": 5.1,
-    "moment_centre_line_Nm": 4.8,
-    "change_percent": -4.8
+    "moment_now_Nm": 5.9,
+    "moment_high_end_Nm": 6.1,
+    "change_percent": 4.2
    },
    "J07": {
-    "moment_now_Nm": 41.2,
-    "moment_centre_line_Nm": 37.5,
-    "change_percent": -9.1
+    "moment_now_Nm": 44.2,
+    "moment_high_end_Nm": 47.1,
+    "change_percent": 6.7
    },
    "J08": {
-    "moment_now_Nm": 7.9,
-    "moment_centre_line_Nm": 6.0,
-    "change_percent": -23.9
+    "moment_now_Nm": 10.2,
+    "moment_high_end_Nm": 11.7,
+    "change_percent": 15.3
    },
    "J09": {
-    "moment_now_Nm": 51.2,
-    "moment_centre_line_Nm": 46.4,
-    "change_percent": -9.3
+    "moment_now_Nm": 40.6,
+    "moment_high_end_Nm": 43.1,
+    "change_percent": 6.3
    },
    "J10": {
-    "moment_now_Nm": 19.0,
-    "moment_centre_line_Nm": 15.6,
-    "change_percent": -18.0
+    "moment_now_Nm": 11.4,
+    "moment_high_end_Nm": 13.3,
+    "change_percent": 16.0
    },
    "J11": {
-    "moment_now_Nm": 18.0,
-    "moment_centre_line_Nm": 15.9,
-    "change_percent": -11.7
+    "moment_now_Nm": 24.3,
+    "moment_high_end_Nm": 26.4,
+    "change_percent": 8.5
    },
    "J12": {
-    "moment_now_Nm": 16.0,
-    "moment_centre_line_Nm": 13.9,
-    "change_percent": -13.1
+    "moment_now_Nm": 20.5,
+    "moment_high_end_Nm": 22.4,
+    "change_percent": 9.4
    },
    "J13": {
-    "moment_now_Nm": 49.1,
-    "moment_centre_line_Nm": 43.3,
-    "change_percent": -11.7
+    "moment_now_Nm": 35.6,
+    "moment_high_end_Nm": 38.6,
+    "change_percent": 8.4
    },
    "J14": {
-    "moment_now_Nm": 34.7,
-    "moment_centre_line_Nm": 30.4,
-    "change_percent": -12.5
+    "moment_now_Nm": 24.4,
+    "moment_high_end_Nm": 26.7,
+    "change_percent": 9.2
    }
   },
   "D1": {
-   "J01": {
-    "moment_now_Nm": 5.6,
-    "moment_centre_line_Nm": 6.0,
-    "change_percent": 7.2
+   "J02": {
+    "moment_now_Nm": 5.4,
+    "moment_high_end_Nm": 4.8,
+    "change_percent": -11.8
    },
    "J03": {
-    "moment_now_Nm": 14.2,
-    "moment_centre_line_Nm": 13.5,
-    "change_percent": -4.9
+    "moment_now_Nm": 14.6,
+    "moment_high_end_Nm": 15.2,
+    "change_percent": 3.6
    },
    "J04": {
-    "moment_now_Nm": 20.1,
-    "moment_centre_line_Nm": 19.0,
-    "change_percent": -5.4
+    "moment_now_Nm": 20.6,
+    "moment_high_end_Nm": 21.4,
+    "change_percent": 3.8
+   },
+   "J05": {
+    "moment_now_Nm": 5.5,
+    "moment_high_end_Nm": 5.8,
+    "change_percent": 5.4
    },
    "J07": {
-    "moment_now_Nm": 27.5,
-    "moment_centre_line_Nm": 25.0,
-    "change_percent": -9.0
+    "moment_now_Nm": 29.7,
+    "moment_high_end_Nm": 31.6,
+    "change_percent": 6.7
+   },
+   "J08": {
+    "moment_now_Nm": 6.6,
+    "moment_high_end_Nm": 7.6,
+    "change_percent": 15.7
    },
    "J09": {
-    "moment_now_Nm": 34.6,
-    "moment_centre_line_Nm": 31.4,
-    "change_percent": -9.3
+    "moment_now_Nm": 27.3,
+    "moment_high_end_Nm": 29.0,
+    "change_percent": 6.2
    },
    "J10": {
-    "moment_now_Nm": 12.5,
-    "moment_centre_line_Nm": 10.3,
-    "change_percent": -18.3
+    "moment_now_Nm": 7.4,
+    "moment_high_end_Nm": 8.6,
+    "change_percent": 16.5
    },
    "J11": {
-    "moment_now_Nm": 12.0,
-    "moment_centre_line_Nm": 10.6,
-    "change_percent": -11.7
+    "moment_now_Nm": 16.2,
+    "moment_high_end_Nm": 17.6,
+    "change_percent": 8.5
    },
    "J12": {
-    "moment_now_Nm": 10.5,
-    "moment_centre_line_Nm": 9.1,
-    "change_percent": -13.2
+    "moment_now_Nm": 13.6,
+    "moment_high_end_Nm": 14.8,
+    "change_percent": 9.4
    },
    "J13": {
-    "moment_now_Nm": 32.7,
-    "moment_centre_line_Nm": 28.9,
-    "change_percent": -11.7
+    "moment_now_Nm": 23.7,
+    "moment_high_end_Nm": 25.7,
+    "change_percent": 8.4
    },
    "J14": {
-    "moment_now_Nm": 23.1,
-    "moment_centre_line_Nm": 20.2,
-    "change_percent": -12.5
+    "moment_now_Nm": 16.2,
+    "moment_high_end_Nm": 17.7,
+    "change_percent": 9.2
    }
   }
  },
- "superposition_error_Nm": 0.91,
+ "superposition_error_Nm": 0.1,
  "beam_model": {
   "S2": {
-   "J01": {
-    "moment_now_Nm": 6.9,
-    "moment_centre_line_Nm": 8.0,
-    "change_percent": 16.1
-   },
-   "J02": {
-    "moment_now_Nm": 5.9,
-    "moment_centre_line_Nm": 4.8,
-    "change_percent": -19.6
-   },
    "J03": {
-    "moment_now_Nm": 20.1,
-    "moment_centre_line_Nm": 18.3,
-    "change_percent": -9.1
+    "moment_centre_line_Nm": 22.6,
+    "moment_high_end_Nm": 24.2,
+    "change_percent": 6.7
    },
    "J04": {
-    "moment_now_Nm": 23.3,
-    "moment_centre_line_Nm": 22.9,
-    "change_percent": -1.8
+    "moment_centre_line_Nm": 17.9,
+    "moment_high_end_Nm": 19.2,
+    "change_percent": 7.2
    },
    "J05": {
-    "moment_now_Nm": 5.2,
     "moment_centre_line_Nm": 5.3,
-    "change_percent": 0.8
+    "moment_high_end_Nm": 5.6,
+    "change_percent": 4.4
    },
    "J06": {
-    "moment_now_Nm": 6.6,
-    "moment_centre_line_Nm": 6.1,
-    "change_percent": -7.3
+    "moment_centre_line_Nm": 11.7,
+    "moment_high_end_Nm": 12.4,
+    "change_percent": 6.5
    },
    "J07": {
-    "moment_now_Nm": 42.0,
-    "moment_centre_line_Nm": 37.3,
-    "change_percent": -11.2
+    "moment_centre_line_Nm": 37.6,
+    "moment_high_end_Nm": 40.1,
+    "change_percent": 6.5
    },
    "J08": {
-    "moment_now_Nm": 8.3,
-    "moment_centre_line_Nm": 6.5,
-    "change_percent": -21.9
+    "moment_centre_line_Nm": 10.9,
+    "moment_high_end_Nm": 11.6,
+    "change_percent": 6.4
    },
    "J09": {
-    "moment_now_Nm": 51.3,
-    "moment_centre_line_Nm": 46.7,
-    "change_percent": -8.8
+    "moment_centre_line_Nm": 35.1,
+    "moment_high_end_Nm": 38.5,
+    "change_percent": 9.7
    },
    "J10": {
-    "moment_now_Nm": 20.6,
-    "moment_centre_line_Nm": 17.6,
-    "change_percent": -14.8
+    "moment_centre_line_Nm": 15.5,
+    "moment_high_end_Nm": 17.4,
+    "change_percent": 12.4
    },
    "J11": {
-    "moment_now_Nm": 21.6,
-    "moment_centre_line_Nm": 18.9,
-    "change_percent": -12.7
+    "moment_centre_line_Nm": 25.9,
+    "moment_high_end_Nm": 27.5,
+    "change_percent": 6.1
    },
    "J12": {
-    "moment_now_Nm": 18.0,
-    "moment_centre_line_Nm": 15.6,
-    "change_percent": -13.4
+    "moment_centre_line_Nm": 34.8,
+    "moment_high_end_Nm": 37.0,
+    "change_percent": 6.3
    },
    "J13": {
-    "moment_now_Nm": 53.6,
-    "moment_centre_line_Nm": 47.4,
-    "change_percent": -11.7
+    "moment_centre_line_Nm": 39.7,
+    "moment_high_end_Nm": 43.9,
+    "change_percent": 10.5
    },
    "J14": {
-    "moment_now_Nm": 37.3,
-    "moment_centre_line_Nm": 32.8,
-    "change_percent": -11.9
+    "moment_centre_line_Nm": 29.2,
+    "moment_high_end_Nm": 32.3,
+    "change_percent": 10.6
    }
   },
   "D1": {
    "J03": {
-    "moment_now_Nm": 13.4,
-    "moment_centre_line_Nm": 12.4,
-    "change_percent": -7.6
+    "moment_centre_line_Nm": 15.4,
+    "moment_high_end_Nm": 16.2,
+    "change_percent": 5.6
    },
    "J04": {
-    "moment_now_Nm": 15.7,
-    "moment_centre_line_Nm": 15.5,
-    "change_percent": -1.3
+    "moment_centre_line_Nm": 12.2,
+    "moment_high_end_Nm": 12.9,
+    "change_percent": 6.0
+   },
+   "J06": {
+    "moment_centre_line_Nm": 7.9,
+    "moment_high_end_Nm": 8.4,
+    "change_percent": 5.4
    },
    "J07": {
-    "moment_now_Nm": 28.0,
-    "moment_centre_line_Nm": 25.0,
-    "change_percent": -10.6
+    "moment_centre_line_Nm": 25.2,
+    "moment_high_end_Nm": 26.8,
+    "change_percent": 6.2
    },
    "J08": {
-    "moment_now_Nm": 5.5,
-    "moment_centre_line_Nm": 4.2,
-    "change_percent": -23.3
+    "moment_centre_line_Nm": 7.2,
+    "moment_high_end_Nm": 7.7,
+    "change_percent": 7.3
    },
    "J09": {
-    "moment_now_Nm": 34.3,
-    "moment_centre_line_Nm": 31.4,
-    "change_percent": -8.6
+    "moment_centre_line_Nm": 23.6,
+    "moment_high_end_Nm": 25.7,
+    "change_percent": 9.3
    },
    "J10": {
-    "moment_now_Nm": 13.7,
-    "moment_centre_line_Nm": 11.5,
-    "change_percent": -16.0
+    "moment_centre_line_Nm": 10.2,
+    "moment_high_end_Nm": 11.6,
+    "change_percent": 13.4
    },
    "J11": {
-    "moment_now_Nm": 14.4,
-    "moment_centre_line_Nm": 12.6,
-    "change_percent": -12.7
+    "moment_centre_line_Nm": 17.3,
+    "moment_high_end_Nm": 18.3,
+    "change_percent": 6.1
    },
    "J12": {
-    "moment_now_Nm": 12.0,
-    "moment_centre_line_Nm": 10.4,
-    "change_percent": -13.5
+    "moment_centre_line_Nm": 23.2,
+    "moment_high_end_Nm": 24.6,
+    "change_percent": 6.3
    },
    "J13": {
-    "moment_now_Nm": 35.8,
-    "moment_centre_line_Nm": 31.6,
-    "change_percent": -11.7
+    "moment_centre_line_Nm": 26.5,
+    "moment_high_end_Nm": 29.2,
+    "change_percent": 10.5
    },
    "J14": {
-    "moment_now_Nm": 24.8,
-    "moment_centre_line_Nm": 21.9,
-    "change_percent": -12.0
+    "moment_centre_line_Nm": 19.4,
+    "moment_high_end_Nm": 21.5,
+    "change_percent": 10.6
    }
   }
  },
  "all_forces_S2": {
   "J07": {
-   "use_now": 1.075,
-   "use_centre_line": 1.017,
+   "use_now": 1.059,
+   "use_centre_line": 1.059,
+   "use_high_end_bound": 1.116,
    "runs": [
-    1.229,
-    1.227
+    1.12,
+    1.111
    ]
   },
   "J09": {
-   "use_now": 0.963,
-   "use_centre_line": 0.888,
+   "use_now": 0.822,
+   "use_centre_line": 0.822,
+   "use_high_end_bound": 0.863,
    "runs": [
-    1.407,
-    1.407
+    1.449,
+    1.442
    ]
   }
  }

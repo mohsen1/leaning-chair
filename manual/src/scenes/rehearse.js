@@ -11,10 +11,10 @@ export default {
     { d: 3.3, li: 1, cap: 'Tap it down over a piece of scrap wood', cam: [-28, 25, 2100, [115, 395, 0]] },
     { d: 2.6, li: 2, cap: 'Lift the chair and turn it upright', cam: [-28, 13, 3000, [0, 610, 0]] },
     { d: 2.6, li: 2, cap: 'Lower it into the closing jig. The right feet stand on the higher step', cam: [-26, 12, 1900, [0, 335, 40]] },
-    { d: 3.9, li: 3, cap: 'Set all four clamps and write down where each one goes', cam: [-30, 17, 2280, [40, 495, 0]] },
-    { d: 2.5, li: 3, cap: 'Then take it all apart again', cam: [-30, 17, 2600, [60, 460, 0]] },
-    { d: 2.8, li: 3, cap: 'Do it again, this time with a timer', cam: [-30, 17, 2560, [110, 410, 0]] },
-    { d: 3.0, li: 3, cap: 'Under 8 minutes from the first joint to the last clamp: ready for glue', cam: [-30, 15, 2720, [190, 525, 0]] },
+    { d: 3.9, li: 3, cap: 'Set all four 600 mm clamps, placing the middle clamp OVER the seat', cam: [-30, 17, 2280, [40, 495, 0]] },
+    { d: 2.5, li: 3, cap: 'Then take it all apart cleanly', cam: [-30, 17, 2600, [60, 460, 0]] },
+    { d: 2.8, li: 3, cap: 'Verify smooth assembly (structural epoxy gives 45 to 60 minutes open time)', cam: [-30, 17, 2560, [110, 410, 0]] },
+    { d: 3.0, li: 3, cap: 'Every clamp and spacer placed without rushing: ready for epoxy', cam: [-30, 15, 2720, [190, 525, 0]] },
   ],
   draw(k, b) {
     k.wax(); const H = k.H, again = b(9) > 0, r = (a, z, e) => b(8, a, z, e), s = (a, z, e) => b(9, a, z, e), u = (a, z, e) => b(10, a, z, e);
@@ -38,8 +38,7 @@ export default {
     /* closing jig, its step, and the clamps */
     k.framed('closing', seg(carry, .4, .56), [0, 0, 0], 'jig'); cauls(k, P.caul * (1 - (again ? 0 : r(.1, .26)))); clamps(k, P.clamp);
     if (!again) { const st = b(6, .5, .72) * (1 - b(7, 0, .12)), at = (e, f) => k.w([e, f, 201], 'jig'); k.line('t1', at(16, 0), at(lerp(16, 135, st), 0), { w: 1.3, color: RED, alpha: st }); k.line('t2', at(354, H), at(lerp(354, 75, st), H), { w: 1.3, color: RED, alpha: st }); k.dim('step', at(105, 0), at(105, H), '', st, [1, 0, 0]); k.label('stepL', `${H.toFixed(2)} mm`, at(240, H / 2), st, 'dim'); }
-    [['1 front', 185, 398, 245], ['2 rear', 565, 478, -236], ['3 middle, light', -70, 325, 0], ['4 top rail', 520, 850, -245]].forEach(([t, ...q], i) => k.label('n' + i, t, k.w(q, 'jig'), b(7, .28 + i * .17 + (i > 1) * .06, .38 + i * .17 + (i > 1) * .06) * (1 - r(0, .1))));
-    /* the clock runs from the first joint to the last clamp */
-    if (again) { const v = (s(.12, 1, L) * 2.46 + u(0, .97, L) * 2.91) / 5.37, sec = Math.round(v * 450); k.readout(`${Math.floor(sec / 60)}:${String(sec % 60).padStart(2, '0')} of 8:00`); }
+    [['1 front', 185, 398, 245], ['2 rear', 565, 478, -236], ['3 middle, over seat', 185, 575, 0], ['4 top rail', 520, 850, -245]].forEach(([t, ...q], i) => k.label('n' + i, t, k.w(q, 'jig'), b(7, .28 + i * .17 + (i > 1) * .06, .38 + i * .17 + (i > 1) * .06) * (1 - r(0, .1))));
+    if (again) { k.readout('45 to 60 min epoxy'); }
   },
 };

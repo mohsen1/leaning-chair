@@ -6,12 +6,21 @@ from global_fe import Chair
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); OUT = os.path.join(ROOT, 'fea', 'global'); WK = os.path.join(OUT, 'work'); os.makedirs(WK, exist_ok=True)
 XS, ZB, ZF = 7.8, ('P01', 'P02'), ('P03', 'P04')          # seat centre X; loading point A is z = +5 (175 mm in front of the back rail face)
 def geo(theta=None):
-    rail_y = cp.to_world((185, 785, -185), theta)[1]; top = cp.to_world((15, 800, -185), theta)[1]; return rail_y, top
+    """Height of P07 axis and top edge at the true seat centreline X_world = XS (EN 1728 6.4), plus seat centre Y."""
+    d = cp.derived(theta); t = np.radians(d['theta_deg'])
+    xs = (cp.to_world((15, d['seat_left'][1], 0), theta)[0] + cp.to_world((355, d['seat_right'][1], 0), theta)[0]) / 2
+    ec_mid = (xs - d['A'][0] - 785.*np.sin(t)) / np.cos(t)
+    ec_top = (xs - d['A'][0] - 800.*np.sin(t)) / np.cos(t)
+    rail_y = cp.to_world((ec_mid, 785., -185.), theta)[1]
+    top = cp.to_world((ec_top, 800., -185.), theta)[1]
+    sy = (cp.to_world((15, d['seat_left'][1], 0), theta)[1] + cp.to_world((355, d['seat_right'][1], 0), theta)[1]) / 2
+    return rail_y, top, sy, xs
 def loads(c, key):
     """-> force vector, stops [(foot, axis 0=X 2=Z, direction that is blocked)]"""
-    th = c.theta; rail_y, top = geo(th); sy = 440.; P = cp.S/2; pitch = c.m.d['pitch']; E = c.m.d['E']; eps = 1e-6
-    L = lambda V, x=XS, z=5.: c.seat_load(V, x, z)
-    back = lambda F: c.rail_push('P07', lambda X: abs(X[:, 2]+170) < eps, (125, 100, 100), [0, 0, -F])
+    th = c.theta; rail_y, top, sy, xs = geo(th); eps = 1e-6
+    L = lambda V, x=xs, z=5.: c.seat_load(V, x, z)
+    # Apply backrest push centred on the true seat centreline X = xs (not P07 geometric midpoint e=185)
+    back = lambda F: c.rail_push('P07', lambda X: abs(X[:, 2]+170) < eps, (125, 100, 100), [0, 0, -F], center_x=xs)
     rear = lambda F: c.rail_push('P06', lambda X: abs(X[:, 2]+200) < eps, (50, 50, 50), [0, 0, F])
     sidel = lambda F: c.rail_push('P08', lambda X: abs(X[:, 0]+15) < eps, (50, 50, 50), [F, 0, 0]); sider = lambda F: c.rail_push('P09', lambda X: abs(X[:, 0]-385) < eps, (50, 50, 50), [F, 0, 0])
     sideZ = lambda F: c.rail_push('P08', lambda X: abs(X[:, 0]+15) < eps, (60, 60, 60), [0, 0, F])+c.rail_push('P09', lambda X: abs(X[:, 0]-385) < eps, (60, 60, 60), [0, 0, -F])
@@ -30,7 +39,9 @@ def loads(c, key):
      'G': lambda: (g(), []),
      'R0': lambda: (L(800), allst), 'RX+': lambda: (L(800)+sidel(100), allst), 'RX-': lambda: (L(800)+sider(-100), allst), 'RZ-': lambda: (L(800)+c.rail_push('P05', lambda X: abs(X[:, 2]-200) < eps, (50, 50, 50), [0, 0, -100]), allst), 'RZ+': lambda: (L(800)+rear(100), allst), 'RT': lambda: (L(800)+sideZ(100), allst),
     }[key]()
-NAMES = dict(S1='Seat static 1300 N', S2='Seat 1450 N + back rail 367 N', S3='Front edge 1300 N', S4='Leg forward 400 N + 1000 N', S5a='Sideways 300 N to lean side + 1000 N', S5b='Sideways 300 N away from lean + 1000 N', D1='Durability 1000 N + back rail 245 N', D2='Durability front corner 800 N, lean side', U1='Daily use: 110 kg seated, centred', U2='Daily use: 110 kg, 60 mm to lean side, leaning back')
+_ry, _tp, _sy, _ = geo()
+_FB_S2, _FB_D1 = round(450*(_tp-100-_sy)/(_ry-_sy)), round(300*(_tp-100-_sy)/(_ry-_sy))
+NAMES = dict(S1='Seat static 1300 N', S2=f'Seat 1450 N + back rail {_FB_S2} N', S3='Front edge 1300 N', S4='Leg forward 400 N + 1000 N', S5a='Sideways 300 N to lean side + 1000 N', S5b='Sideways 300 N away from lean + 1000 N', D1=f'Durability 1000 N + back rail {_FB_D1} N', D2='Durability front corner 800 N, lean side', U1='Daily use: 110 kg seated, centred', U2='Daily use: 110 kg, 60 mm to lean side, leaning back')
 DEMAND = dict(S1='S1 seat static 1300', S2='S2 seat+back static', S3='S3 front edge 1300', S4='S4 leg forward 400+1000', S5a='S5a sideways 300 to lean +1000', S5b='S5b sideways 300 away +1000', D1='D1 durability 1000+300', D2='D2 durability front corner 800 (lean side)', U1='U1 seated 110 kg centred', U2='U2 seated 110 kg, 60 mm to lean side, leaning back')
 def keypoints(c):
     m = c.m; P7 = m.nb['P07']; n = lambda b, f: np.unique(m.conn[m.elb == m.nb[b]])[f(m.X[np.unique(m.conn[m.elb == m.nb[b]])])]; mid = lambda ln, v: ln[np.argmin(abs(ln-v))]; em, zm = mid(m.e, 185.), mid(m.z, 0.)

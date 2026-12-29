@@ -41,15 +41,24 @@ export class Kit {
     this.H = data.chair.params.h; const t = data.chair.params.theta * D2R; this.theta = t;
     this.u = { uPaint: { value: new THREE.Color('#ab1519') }, uDir: { value: new THREE.Vector3(1, 0, 0) }, uEdge: { value: -1e6 }, uSoft: { value: 30 }, uRaw: { value: 0 } };
     const T = textures(), ST = seatTextures(data.chair.seatTex, () => { film.redraw(); }); this.parts = {}; this.seatForm = 'wedge';
-    data.chair.parts.forEach((p, i) => { p.seed = i; const dom = p.id.startsWith('H01'), seat = p.id === 'P12' && ST; const o = new THREE.Mesh(geometryOf(p), dom ? new THREE.MeshStandardMaterial({ map: T.natural[i % 3], color: 0xc98a56, roughness: .7 }) : woodMaterial(this.u, seat ? ST.natural : T.natural[i % 3], seat ? ST.paint : T.paint[i % 3], seat ? .9 : [1, .955, 1.03, .98][i % 4], seat)); o.receiveShadow = true; edged(o, edgesOf(p)); o.matrixAutoUpdate = false; o.id_ = p.id; w.add(o); this.parts[p.id] = o; o.skins = []; });
+    data.chair.parts.forEach((p, i) => {
+      p.seed = i; const dom = p.id.startsWith('H01'), lt = !!p.loose, seat = p.id === 'P12' && ST;
+      const o = new THREE.Mesh(geometryOf(p), (dom || lt) ? new THREE.MeshStandardMaterial({ map: T.natural[i % 3], color: dom ? 0xc98a56 : 0xe3c396, roughness: .7 }) : woodMaterial(this.u, seat ? ST.natural : T.natural[i % 3], seat ? ST.paint : T.paint[i % 3], seat ? .9 : [1, .955, 1.03, .98][i % 4], seat));
+      o.receiveShadow = true; edged(o, edgesOf(p)); o.id_ = p.id; o.skins = [];
+      if (lt) { o.noShadow = true; (this.looseByRail ||= {})[p.rail] = [...((this.looseByRail || {})[p.rail] || []), o]; }
+      else { o.matrixAutoUpdate = false; w.add(o); this.parts[p.id] = o; }
+    });
+    // attach bench-glued loose twin tenons (H02..H07) directly to their rails so they move seamlessly in every step film
+    for (const [rail, list_] of Object.entries(this.looseByRail || {})) for (const o of list_) if (this.parts[rail]) this.parts[rail].add(o);
     /* poses of the chair frame in the world */
     const q0 = new THREE.Quaternion(), X = [1, 0, 0], Y = [0, 1, 0], Z = [0, 0, 1], n = a => a.map(v => -v);
-    this.poses = { lean: { p: v3([-251.6, 15 * Math.sin(t), 0]), q: new THREE.Quaternion().setFromAxisAngle(v3(Z), -t) }, jig: { p: v3([-185, data.film.info.base, 0]), q: q0.clone() }, stand: { p: v3([-185, 0, 0]), q: q0.clone() },
+    const ay = data.chair.params.A ? data.chair.params.A[1] : 15 * Math.sin(t);
+    this.poses = { lean: { p: v3([-251.6, ay, 0]), q: new THREE.Quaternion().setFromAxisAngle(v3(Z), -t) }, jig: { p: v3([-185, data.film.info.base, 0]), q: q0.clone() }, stand: { p: v3([-185, 0, 0]), q: q0.clone() },
       boardL: { p: v3([-400, 33, 0]), q: basis(Y, X, n(Z)) }, boardR: { p: v3([-400 - this.H, 403, 0]), q: basis(n(Y), X, Z) }, blocks: { p: v3([-400, 115, 0]), q: basis(Y, X, n(Z)) } };
     this.mat = { ply: new THREE.MeshStandardMaterial({ color: 0x64798a, roughness: .78 }), steel: new THREE.MeshStandardMaterial({ color: 0x3f4347, roughness: .42, metalness: .55 }), wax: new THREE.MeshStandardMaterial({ color: 0xc2452a, roughness: .35 }) };
     this.solid = {}; for (const [k, m] of Object.entries(data.film.meshes)) { const s = k[0] === 'S' && k[1] === '_'; const o = new THREE.Mesh(jigGeometry(k, m), s ? new THREE.MeshStandardMaterial({ color: 0xcfa878, roughness: .72 }) : (k.startsWith('G11') ? this.mat.wax : this.mat.ply).clone()); o.receiveShadow = true; if (!s || true) edged(o, new THREE.EdgesGeometry(o.geometry, 32)); this.solid[k] = o; }
-    this.groups = {}; const grp = (k, ids) => { const g = new THREE.Group(); ids.forEach(i => g.add(this.solid[i])); w.add(g); this.groups[k] = g; return g; };
-    const bd = grp('board', ['G01', 'G02', 'G03', 'G04']); bd.matrixAutoUpdate = false; bd.fixed = new THREE.Matrix4().makeBasis(v3(X), v3(n(Z)), v3(Y)).setPosition(-440, 0, 240);
+    this.groups = {}; const grp = (k, ids) => { const g = new THREE.Group(); ids.forEach(i => { if (this.solid[i]) g.add(this.solid[i]); }); w.add(g); this.groups[k] = g; return g; };
+    const bd = grp('board', ['G01', 'G02', 'G03', 'G04', 'G12']); bd.matrixAutoUpdate = false; bd.fixed = new THREE.Matrix4().makeBasis(v3(X), v3(n(Z)), v3(Y)).setPosition(-440, 0, 240);
     grp('closing', ['G05_A', 'G05_B', 'G06_A', 'G06_B']); grp('caulL', ['G07_L']); grp('caulR', ['G07_R']); grp('dummy_J01', ['G11_J01']); grp('dummy_J03', ['G11_J03']);
     const gg = grp('gauge', ['G09', 'G10']); gg.children.forEach(o => { o.rotation.x = -Math.PI / 2; });
     this.solid.S_leg && ['leg', 'rail', 'stub'].forEach(k => grp('s_' + k, ['S_' + k]));
@@ -59,16 +68,17 @@ export class Kit {
   /* ---- fixed skins on the parts ---- */
   addSkin(part, name, geo, color, ax, from, to, rough) { const m = new THREE.Mesh(geo, skinMaterial(color, rough)); if (name === 'hidden') m.material.polygonOffset = false; m.noShadow = true; m.receiveShadow = true; m.material.u.uAx.value.set(...ax); m.from = from; m.to = to; m.visible = false; m.kind = name; this.parts[part].add(m); this.parts[part].skins.push(m); return m; }
   skins() {
-    const T = this.data.chair.params, sl = T.seat_left, sr = T.seat_right, red = '#ab1519', zs = 168.5; this.hiddenSkins = [];
+    const T = this.data.chair.params, sl = T.seat_left, sr = T.seat_right, red = '#ab1519', zs = 170 - (T.gap || 3.5); this.hiddenSkins = [];
     const add = (...a) => this.hiddenSkins.push(this.addSkin(...a));
     add('P05', 'hidden', box([15.6, 415.6, 169.6], [354.4, 444.4, 170.05]), red, [1, 0, 0], 15, 356); add('P06', 'hidden', box([15.6, 415.6, -170.05], [354.4, 444.4, -169.6]), red, [1, 0, 0], 15, 356);
     this.seatSkin = z => { const s = new THREE.Shape(), lo = this.seatForm === 'even' ? sr[1] - (sl[1] - sl[0]) : sr[0]; s.moveTo(15.6, sl[0] + .8); s.lineTo(354.4, lo + .8); s.lineTo(354.4, sr[1] - .8); s.lineTo(15.6, sl[1] - .8); const g = new THREE.ExtrudeGeometry(s, { depth: .5, bevelEnabled: false }); g.translate(0, 0, z > 0 ? z - .4 : z - .1); return g; };
-    this.endSkin = (e, a, z) => { const right = e > 300, f0 = !right ? sl[0] : this.seatForm === 'even' ? sr[1] - (sl[1] - sl[0]) : sr[0], f1 = right ? sr[1] : sl[1]; return box([e, f0 + .8, a], [e + .3, f1 - .8, z]); };
+    this.endTapeGeo = (e, a, z) => { const right = e > 300, f0 = !right ? sl[0] : this.seatForm === 'even' ? sr[1] - (sl[1] - sl[0]) : sr[0], f1 = right ? sr[1] : sl[1]; return box([e, f0 + .4, a], [e + 1, f1 - .4, z]); };
+    // Version 3: pre-paint ONLY front/rear gap edges of P12 and inner faces of P05/P06 (leave BOTH seat ends 100% BARE before assembly)
     this.seatSkins = [zs, -zs].map(z => { const m = this.addSkin('P12', 'hidden', this.seatSkin(z), red, [1, 0, 0], 15, 356); m.zs = z; this.hiddenSkins.push(m); return m; });
-    for (const e of [14.9, 354.8]) for (const [a, z] of [[-167.5, -128], [-102, -35], [35, 102], [128, 167.5]]) { add('P12', 'hidden', this.endSkin(e, a, z), red, [0, 0, 1], -168, 168); this.hiddenSkins[this.hiddenSkins.length - 1].end = [e, a, z]; }
     const tape = '#3d79a8'; this.tapeSkins = []; const tp = (...a) => this.tapeSkins.push(this.addSkin(...a));
-    for (const [e, r] of [[14.2, sl], [354.8, sr]]) for (const [a, z] of [[-128, -102], [-35, 35], [102, 128]]) tp('P12', 'tape', box([e, r[0] + .4, a], [e + 1, r[1] - .4, z]), tape, [0, 0, 1], -169, 169, .85);
-    const slope = (sr[1] - sl[1]) / 340; for (const s of [1, -1]) { const g = box([15, 0, 0], [355, .7, 34]); const P = g.attributes.position; for (let i = 0; i < P.count; i++) { P.setY(i, P.getY(i) + sl[1] + (P.getX(i) - 15) * slope - .1); P.setZ(i, s > 0 ? 163 - P.getZ(i) : -163 + P.getZ(i)); } if (s > 0) { const ix = g.index.array; for (let i = 0; i < ix.length; i += 3) [ix[i], ix[i + 1]] = [ix[i + 1], ix[i]]; } g.computeVertexNormals(); tp('P12', 'tape', g, tape, [1, 0, 0], 15, 356, .85); }
+    // mask both ENTIRE seat ends during gap pre-painting, updating height dynamically when seatForm switches to 'even'
+    for (const e of [14.2, 354.8]) { const m = this.addSkin('P12', 'tape', this.endTapeGeo(e, -zs + 1, zs - 1), tape, [0, 0, 1], -zs, zs, .85); m.endTape = [e, -zs + 1, zs - 1]; this.tapeSkins.push(m); }
+    const slope = (sr[1] - sl[1]) / 340; for (const s of [1, -1]) { const g = box([15, 0, 0], [355, .7, 34]); const P = g.attributes.position; for (let i = 0; i < P.count; i++) { P.setY(i, P.getY(i) + sl[1] + (P.getX(i) - 15) * slope - .1); P.setZ(i, s > 0 ? (zs - 5) - P.getZ(i) : -(zs - 5) + P.getZ(i)); } if (s > 0) { const ix = g.index.array; for (let i = 0; i < ix.length; i += 3) [ix[i], ix[i + 1]] = [ix[i + 1], ix[i]]; } g.computeVertexNormals(); tp('P12', 'tape', g, tape, [1, 0, 0], 15, 356, .85); }
     for (const p of ['P05', 'P06']) { const z0 = p === 'P05' ? 171 : -199; tp(p, 'tape', box([-9, 416, z0 + 2], [15.3, 444, z0 + 26]), tape, [1, 0, 0], -10, 400, .85); tp(p, 'tape', box([354.7, 416, z0 + 2], [379, 444, z0 + 26]), tape, [1, 0, 0], -10, 400, .85); }
     this.waxSkins = []; for (const d of this.data.chair.dominos) { if (d.glued) continue; const s = d.into_seat, a = d.e_face, m = this.addSkin('H01_' + d.id, 'wax', box(s > 0 ? [a - 15.3, d.f - 4.3, d.z - 11.3] : [a - .2, d.f - 4.3, d.z - 11.3], s > 0 ? [a + .2, d.f + 4.3, d.z + 11.3] : [a + 15.3, d.f + 4.3, d.z + 11.3]), '#f4efe0', [0, 0, 1], -200, 200, .18); m.material.baseOpacity = .72; this.waxSkins.push(m); }
   }
@@ -147,7 +157,7 @@ export class Kit {
     c.r.forEach(([a, b, e, f], i) => { const q = (a + t * (kind === 'spray' ? 2.6 : .9) * f) % 1, l = q * reach; const x = o.clone().addScaledVector(d, l).addScaledVector(u, b * l * spread).addScaledVector(v, e * l * spread); if (kind !== 'spray') x.y -= q * q * 60; P.setXYZ(i, x.x, x.y, x.z); }); P.needsUpdate = true; }
   /* ---- options chosen on the page ---- */
   colour(fin) { this.fin = fin; const c = fin[0] === '#' ? fin : fin === 'black' ? '#222326' : '#d9bf98'; this.u.uPaint.value.set(fin === 'natural' ? '#ffffff' : c); this.u.uRaw.value = fin === 'natural' ? 1 : 0; this.hiddenSkins.forEach(s => s.material.color.set(c)); this.film.redraw(); }
-  seat(form) { if (form === this.seatForm) return; this.seatForm = form; const C = this.data.chair, base = C.parts.find(p => p.id === 'P12'); const src = form === 'even' ? { ...C.altSeat, seed: base.seed, key: 'P12E' } : base; this.parts.P12.geometry = geometryOf(src); this.parts.P12.edge.geometry = edgesOf(src); this.seatSkins.forEach(s => { s.geometry.dispose(); s.geometry = this.seatSkin(s.zs); }); this.hiddenSkins.forEach(s => { if (s.end) { s.geometry.dispose(); s.geometry = this.endSkin(...s.end); } }); this.film.redraw(); }
+  seat(form) { if (form === this.seatForm) return; this.seatForm = form; const C = this.data.chair, base = C.parts.find(p => p.id === 'P12'); const src = form === 'even' ? { ...C.altSeat, seed: base.seed, key: 'P12E' } : base; this.parts.P12.geometry = geometryOf(src); this.parts.P12.edge.geometry = edgesOf(src); this.seatSkins.forEach(s => { s.geometry.dispose(); s.geometry = this.seatSkin(s.zs); }); this.tapeSkins.forEach(s => { if (s.endTape) { s.geometry.dispose(); s.geometry = this.endTapeGeo(...s.endTape); } }); this.film.redraw(); }
 }
 
 /* player: one stage, one scene at a time */

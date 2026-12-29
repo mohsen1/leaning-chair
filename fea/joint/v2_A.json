@@ -1,17 +1,20 @@
 {
- "model": "twin_2",
+ "model": "v3_twin_2",
  "tenons": {
   "*": {
    "T": 6.0,
    "H": 26.0,
    "LEN": 23.0,
-   "MD": 24.0,
+   "MD": 25.0,
+   "LR": 25.0,
+   "MDR": 27.0,
    "LO": 2.0,
    "TW": 12.0
   }
  },
+ "force_source": "calibrated beam frame (frame_calibration.json)",
  "stiffness_fe_Nmm_rad": {
-  "P06R": 10240000.0
+  "P06R": 9487000.0
  },
  "cases": [
   {
@@ -20,11 +23,12 @@
    "joints": [
     "J09"
    ],
-   "load_factor": 1.288,
-   "use_raw": 0.776,
-   "mode": "glue line",
+   "load_factor": 1.81,
+   "use_raw": 0.552,
+   "mode": "glue line / wood next to it",
    "runs": [
-    1.2883
+    1.8098,
+    1.8084
    ],
    "use_v1": 1.401
   },
@@ -34,11 +38,12 @@
    "joints": [
     "J13"
    ],
-   "load_factor": 1.751,
-   "use_raw": 0.571,
-   "mode": "glue line",
+   "load_factor": 1.735,
+   "use_raw": 0.576,
+   "mode": "glue line / wood next to it",
    "runs": [
-    1.7513
+    1.7349,
+    1.7335
    ],
    "use_v1": 0.955
   },
@@ -48,11 +53,12 @@
    "joints": [
     "J02"
    ],
-   "load_factor": 3.019,
-   "use_raw": 0.331,
-   "mode": "glue line",
+   "load_factor": 1.544,
+   "use_raw": 0.648,
+   "mode": "glue line / wood next to it",
    "runs": [
-    3.0194
+    1.5437,
+    1.5418
    ],
    "use_v1": 0.572
   },
@@ -62,11 +68,12 @@
    "joints": [
     "J09"
    ],
-   "load_factor": 1.909,
-   "use_raw": 0.524,
-   "mode": "glue line",
+   "load_factor": 2.675,
+   "use_raw": 0.374,
+   "mode": "glue line / wood next to it",
    "runs": [
-    1.909
+    2.6754,
+    2.6753
    ],
    "use_v1": 0.95
   },
@@ -76,11 +83,12 @@
    "joints": [
     "J09"
    ],
-   "load_factor": 2.434,
-   "use_raw": 0.411,
-   "mode": "glue line",
+   "load_factor": 2.943,
+   "use_raw": 0.34,
+   "mode": "glue line / wood next to it",
    "runs": [
-    2.4345
+    2.9429,
+    2.9393
    ],
    "use_v1": 0.759
   },
@@ -90,11 +98,12 @@
    "joints": [
     "J13"
    ],
-   "load_factor": 2.626,
-   "use_raw": 0.381,
-   "mode": "glue line",
+   "load_factor": 2.604,
+   "use_raw": 0.384,
+   "mode": "glue line / wood next to it",
    "runs": [
-    2.6257
+    2.6038,
+    2.6018
    ],
    "use_v1": 0.641
   },
@@ -104,11 +113,12 @@
    "joints": [
     "J04"
    ],
-   "load_factor": 3.821,
-   "use_raw": 0.262,
-   "mode": "glue line",
+   "load_factor": 1.901,
+   "use_raw": 0.526,
+   "mode": "glue line / wood next to it",
    "runs": [
-    3.821
+    1.9008,
+    1.8878
    ],
    "use_v1": 0.446
   },
@@ -118,11 +128,12 @@
    "joints": [
     "J09"
    ],
-   "load_factor": 5.251,
-   "use_raw": 0.19,
-   "mode": "glue line",
+   "load_factor": 5.106,
+   "use_raw": 0.196,
+   "mode": "glue line / wood next to it",
    "runs": [
-    5.2508
+    5.106,
+    5.0667
    ],
    "use_v1": 0.399
   }

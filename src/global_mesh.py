@@ -77,6 +77,15 @@ class Mesh:
         bod = uk >> 36; I = np.stack([(uk >> 24) & 4095, (uk >> 12) & 4095, uk & 4095], 1).astype(int)
         X = np.stack([s.E2[I[:, 0]], s.F2[I[:, 1]], s.Z2[I[:, 2]]], 1)
         nb = {p: i for i, p in enumerate(s.bodies)}; s.nb = nb; look = lambda b, i, j, k: s._find(uk, K(b, np.array([i, j, k])))
+        # map flat-cut floor-parallel foot bevel on the lowest brick layer of P01..P04 (f0 -> f0 + (e - e_left)*tan(theta))
+        if cp.FLAT_FEET:
+            tan_t = np.tan(np.radians(d['theta_deg']))
+            for pid in ('P01', 'P02', 'P03', 'P04'):
+                e0 = M[pid]['box'][0][0]; f0 = M[pid]['box'][1][0]
+                f_top = float(next(v for v in s.f if v >= f0 + 20.0))
+                qm = (bod == nb[pid]) & (X[:, 1] <= f_top + 1e-6)
+                alpha = np.clip((f_top - X[qm, 1]) / (f_top - f0), 0.0, 1.0)
+                X[qm, 1] += alpha * (X[qm, 0] - e0) * tan_t
         # map seat
         q = bod == nb['P12']; fl = X[q, 1]; t = (X[q, 0]-S/2)/cp.SPAN; f0, f1 = d['seat_left'][0], d['seat_right'][0]
         r2 = np.interp(fl, s.F2[2*jl[0]:2*jl[-1]+1], s.F2[2*jr[0]:2*jr[-1]+1]); below = fl < s.f[jl[1]]-1e-9; a = (s.f[jl[1]]-fl)/(s.f[jl[1]]-s.f[jl[0]]); r2 = np.where(below, s.f[jr[1]]-a*(s.f[jr[1]]-f1), r2)

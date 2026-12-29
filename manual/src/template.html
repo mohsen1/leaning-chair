@@ -18,7 +18,7 @@
   <div><h1>Build the leaning chair</h1><p class="lead">This guide takes you from loose parts to a finished chair in twelve steps. Every step has a film that you can stop, rewind and turn.</p>
    <p class="go js"><a class="btn fill" href="#step-check" id="start">Start with step 1</a> <a class="plainlink" href="#first">First read the three warnings</a></p></div>
   <div class="js pick"><p id="pick-label">Paint it <span data-colour-name>{{COL0["label"]}}</span></p><div class="dots" role="group" aria-labelledby="pick-label">{{dots()}}</div></div>
-  <dl class="facts"><div><dt>wooden parts, six loose tenons</dt><dd>12</dd></div><div><dt>hidden joints, all square</dt><dd>14</dd></div><div><dt>of handwork, plus painting</dt><dd>2 days</dd></div><div><dt>with all the waiting</dt><dd>5 weeks</dd></div></dl>
+  <dl class="facts"><div><dt>ash parts + 28 loose frame tenons</dt><dd>12</dd></div><div><dt>hidden epoxy joints, all square</dt><dd>14</dd></div><div><dt>of handwork, plus finishing</dt><dd>2 days</dd></div><div><dt>with acclimation and cure</dt><dd>5 weeks</dd></div></dl>
  </div>
  <div class="film gl" id="hero-film" role="img" aria-label="Film: loose parts become two side frames, then a chair, which tips to its lean and gets its colour"></div>
  <div class="still">{{img('renders/web/film_opening.jpg','All parts of the chair, moved apart',1350,lazy=False)}}</div>
@@ -31,7 +31,7 @@
   <div><h3>Calculated, never tested</h3><p>{{F('first_strength')}}</p><p>So step 2 is a cheap safeguard: break {{F('n_samples')}} spare joints, and only then glue the chair. <a href="#limits">What nobody knows yet</a>.</p></div>
   <div><h3>One decision is still yours: the seat</h3><p>FRAMA’s 3D file and FRAMA’s photos show two different seat boards. Choose before anyone cuts it. The films and the message to the shop follow your choice.</p>
    <div class="seg js" role="group" aria-label="Seat form"><button type="button" data-seat="wedge" aria-pressed="true">Wedge, as in the 3D file</button><button type="button" data-seat="even" aria-pressed="false">Even board, as in the photos</button></div>
-   <p><a href="#seat">Compare the two</a>. The seat also needs room to move: a gap of about 1.5 mm in front and behind. It nearly closes in damp air and opens to 2 or 3 mm in dry air.</p></div>
+   <p><a href="#seat">Compare the two</a>. The seat also needs room to move: a gap of about 3.5 mm in front and behind at 9 % moisture (European ash), sized for up to 14 % moisture (~75 % summer humidity) so it never jams.</p></div>
  </div>
 </div></section>
 
@@ -50,10 +50,10 @@
  {{SH.picker()}}
  {{SH.paint()}}
  <h3 class="sub" id="need-jigs">If you make the jigs yourself <span class="cap" data-count="#list-jig"></span></h3>
- <p>You need a table saw or a shop that cuts to size, and one accurate step of 65.24 mm in the closing jig. All cuts are in <a href="https://github.com/mohsen1/leaning-chair/blob/main/jigs/jig_drawings.pdf">the jig drawings</a>.</p>
+ <p>You need a table saw or CNC shop, 6 mm alignment dowels, and an accurate 65.24 mm step (±0.20 mm) with 10° flat-foot seats in closing jig G05. Download <a href="{{SH.hosted('jig_drawings.pdf')}}" target="_blank" rel="noopener">jig_drawings.pdf</a>.</p>
  {{SH.items('jig','jig')}}
  {{SH.seen()}}
- <p class="js" style="margin-top:20px"><button type="button" id="reset-checks">Clear all ticks</button> <span class="cap">Ticks and your country are saved in this browser only.</span></p>
+ <p class="js" style="margin-top:20px"><button type="button" id="reset-checks">Clear shopping ticks</button> <span class="cap">Clears ticks in What you need only (keeps your build-step and arrival ticks). Saved locally in this browser.</span></p>
 </div></section>
 
 <section class="band ground" id="prepare"><div class="in">
@@ -94,7 +94,7 @@
  <h2>Look things up</h2>
  <p class="lead">Parts, ordering, colours, and the engineering behind the chair.</p>
 </div>
-<details class="fold" id="parts" open><summary><h3>All parts</h3><span>Twelve wooden parts and six loose tenons, in 3D with every size</span></summary><div class="in">
+<details class="fold" id="parts" open><summary><h3>All parts</h3><span>Twelve ash parts, 28 loose frame tenons and six seat Dominos, in 3D</span></summary><div class="in">
  <p class="lead"><span class="js gl">Turn the chair, pull it apart, or pick a part from the list. </span>Left and right always mean as seen from the front.</p>
  <div class="split">
   <div><div class="stage" id="ex-stage">{{img(R['exploded'],'Exploded view of all parts')}}</div>
@@ -105,7 +105,7 @@
  </div>
 </div></details>
 <details class="fold" id="joints" open><summary><h3>Inside the corners</h3><span>All fourteen hidden joints, drawn to size</span></summary><div class="in">
- <p class="lead">FRAMA does not say how its corners are joined, and no photograph shows it. From outside you see only clean butt lines. We use hidden twin tenons, two thin tongues side by side, which leave the same lines.</p>
+ <p class="lead">FRAMA does not publish how its corners are joined, and no photograph shows it. From outside you see only clean butt lines. Version 3 uses milled ash loose twin tenons (H02 to H07) in blind post and rail mortises bonded with slow-set structural toughened epoxy, leaving the same clean lines with no fragile end-grain slots.</p>
  <div class="static">{{F('static_joints')}}</div>
  <div class="ctl js" style="margin-bottom:18px"><label for="joint-sel">Joint</label><select id="joint-sel">{{joint_options()}}</select></div>
  <div class="split"><div class="js"><p class="cap" style="margin-bottom:12px">First drawing: cut through the tenons, seen from above. Second: the post face before assembly. Both drawn from the same numbers as the CAD file, in millimetres.</p><div id="joint-svg" class="plate"></div></div><div><dl class="spec" id="joint-text" style="margin-top:0"></dl><p style="margin-top:22px">Where a front rail and a side rail meet at the same height, both want the same space inside the leg. This happens at the two left-hand corners. There, one pair of tenons is long and the other stops just in front of it. The long pair goes to the rail that carries more.</p><p>On the right-hand side the lean solves this by itself: the front rail meets the leg {{f"{H:.0f}"}} mm lower than the side rail, so all tenons can be full length.</p></div></div>
@@ -194,7 +194,7 @@
 </div></details>
 </section>
 </main>
-<footer class="band dark"><div class="in"><p>The 9.5° Chair is a design by Rasmus Bækkel Fex, produced by FRAMA. The design belongs to its owners. This is an independent project, not made, approved or sponsored by them. It is meant for building one chair for your own private use. Please do not sell chairs made from it. This is not legal advice. If you like the chair and do not need to make it yourself, <a href="https://framacph.com/products/9-5deg-chair-black-ash">buy the original</a>.</p><p>Works offline. Nothing you type here leaves your device.</p></div></footer>
+<footer class="band dark"><div class="in"><p>The 9.5° Chair is a design by Rasmus Bækkel Fex, produced by FRAMA. The design belongs to its owners. This is an independent project, not made, approved or sponsored by them. It is meant for building one chair for your own private use. Please do not sell chairs made from it. This is not legal advice. If you like the chair and do not need to make it yourself, <a href="https://framacph.com/products/9-5deg-chair-black-ash">buy the original</a>.</p><p>Source CAD, FEA and drawings: <a href="https://github.com/mohsen1/leaning-chair" target="_blank" rel="noopener">github.com/mohsen1/leaning-chair</a>. Works offline. Nothing you type here leaves your device.</p></div></footer>
 <script type="application/json" id="data">/*DATA*/</script>
 <script>/*JS*/</script>
 </body></html>

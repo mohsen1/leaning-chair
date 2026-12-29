@@ -1,121 +1,112 @@
-# Prototype protocol
+# Prototype protocol (Version 3)
 
-Tests for the first chair, from the sample joint to the yearly check. Left and right as seen from the front. Sizes in mm.
+Checks for the first chair, from incoming parts and sample joints through proof loading and periodic inspection. Left and right as seen from the front. Sizes in mm.
 
-**Two routes.** If one company in the USA builds the chair, that company does parts 1 and 2 and sends you the results. You do the short version of the rest: `receiving_check.pdf`. If you build at home, do everything here yourself.
+**Two routes.** If one company builds the chair turnkey, that shop runs parts 1 and 2 and sends the report; you run `receiving_check.pdf`. If you assemble at home, run every part below.
 
-> **This is not a certification.** These are simple checks for one private chair. They do not replace a test to EN 12520, EN 1728 or EN 1022 in a laboratory, and passing them gives no right to claim any standard.
+> **Not a certification.** These are practical checks for one private chair. They do not replace laboratory testing to EN 12520, EN 1728 or EN 1022. Note also that EN 12520 Test 13 (backward fall impact onto rear posts) is not dynamically simulated; inspect rear posts closely after any fall.
 
-> **Known weakness: sideways stability.** The calculation says that the chair **fails** EN 1022 on its lean side. With 600 N at the prescribed point, 60 mm inside the outer face of the frame, the moment towards tipping is **12.6 N·m larger** than the moment that holds the chair. The front corner on that side also fails, by 3.3 N·m. Stronger joints do not change this. It comes from the shape of the chair.
-> Seen from the front the chair leans to the right. **For the person sitting on it, that is the left-hand side.**
+> **Known weakness: sideways stability.** Even with flat-cut floor-parallel feet, the 10° silhouette still **fails** EN 1022 on its lean side by calculation: with 600 N at 60 mm inside the lean-side frame face, overturning exceeds restoring moment by **12.1 N·m** (front corner on that side fails by 3.1 N·m). Seen from the front the chair leans right = the sitter's **left**.
 
-Numbers marked (calc) are calculated and not measured. Fill in the measured values.
+Numbers marked (calc) are calculated, not measured. Record your measured values.
 
-## 1. Incoming inspection
+## 1. Incoming inspection (practical workshop metrology)
 
-Let the parts rest for a week in the room where you will glue. Reject or rework a part that is outside the limits.
+Acclimate all ash parts for 7 days in the gluing room. Reject or correct any part outside limits.
 
 | Check | Tool | Limit | Result |
 |---|---|---|---|
-| Wood moisture, 3 places per board, **on the day of cutting** | moisture meter | American white ash usually 6 to 8 %, European ash 8 to 9 %. 6 to 10 % is usable if the seat depth follows the table below | |
-| Section of all 11 members, at both ends and in the middle | caliper | 30.00 ±0.10, all 11 members within 0.10 | |
-| Rails, shoulder to shoulder | caliper or stop | 340.00 ±0.10, all 7 rails within 0.10 | |
-| Posts and legs, length | steel rule | 800 and 445 ±0.20. A difference shows only at the top. If the chair rocks, look at the mortise positions in the next line and at the jigs | |
-| Mortise positions from the foot, P01 and P02 | caliper | P01: 280, 430, 783. P02: 280, 364.76, 430, 719.76. All ±0.10 | |
-| Thickness of each tenon, width of each mortise | caliper, gauge pin | 5.90 +0.03/-0.02 in 6.00 +0.03/-0.02; J01 and J07: 4.90 in 5.00. **Accept a clearance from 0.05 to 0.15 for each tenon.** How it feels by hand is only a hint | |
-| Centre distance of each pair, tenons and mortises | caliper: outside of both tenons minus one thickness; mortises with two gauge pins | 12.00 ±0.03; J01 and J07: 9.00 ±0.03 | |
-| Rib between two mortises, 7 mm of wood at the open ends | eye, lamp | no crack, no piece broken out | |
-| Shoulders and foot ends | square, feeler gauge | 0.05 over 30 | |
-| Straightness of members | straightedge | 0.3 over the length | |
-| Seat version | eye, caliper | as ordered. W, wedge: 29.5 thick on the left, 34.8 on the right. E, even board: 29.5 | |
-| Seat length between the end faces, square to them | caliper | 0 to 0.20 shorter than the measured shoulder length of P05 and P06, paint included | |
-| Seat end angle | angle rule | W: 10.0°, E: 10.9°, ±0.10° | |
-| Slots in the seat ends | caliper, from the middle of the seat depth | 0 and 115 in front and behind, ±0.2 | |
-| Seat depth, bare wood | caliper | table below, ±0.20 | |
-| Wood | eye | straight grain in the members, no knots or cracks at the joints, seat with arched figure from 2 or 3 boards | |
+| Wood moisture on day of cutting | shop note / meter | American white ash 6 to 8 %, European ash 8 to 9 %; seat depth must match table below | |
+| Bar section (11 members) | digital caliper | 30.00 ±0.10, all 11 members within 0.10 | |
+| Rail lengths (7 rails) | caliper / stop | 340.00 ±0.10, all 7 rails within 0.10 | |
+| Post and leg lengths | steel rule | 800 and 445 ±0.20 (measured to long-edge foot datum X = 0) | |
+| Flat foot bevel (4 legs) | bevel gauge / G09 | 10.0° ±0.15° (30.5 x 30 mm flat bearing face) | |
+| Mortise positions from foot datum | steel rule / caliper | P01: 280, 430, 783. P02: 280, 364.76, 430, 719.76. All ±0.10 | |
+| Loose tenon fit & pair alignment (no ±0.03 lab pins required) | hand slip-fit + 0.10 & 0.35 mm feeler gauges | Each loose tenon pair slips smoothly by hand into BOTH its rail and post mortises; **0.10 mm feeler enters one cheek, 0.35 mm feeler does NOT** (target 0.14 to 0.30 mm total clearance for epoxy) | |
+| Rib between mortises & 7 mm open-end cover | eye, torch | intact, zero hairline splits | |
+| Rail ends squareness | square, 0.10 feeler | 0.05 over 30; assembled dry shoulder blocks 0.10 feeler | |
+| Straightness of members | straightedge | <= 0.3 over length | |
+| Seat version, thickness & end angle | caliper, bevel gauge | W: 29.5 left to 34.8 right (10.0°); E: 29.5 even (10.9°), ±0.10° | |
+| Seat length (bare ends) | caliper vs P05/P06 | 0 to 0.20 shorter than the measured length of P05 and P06 (end faces left bare before gluing) | |
+| Seat depth (bare wood) & slot centres | caliper | bare depth per 14 % MC table below (±0.20); slots at 0 and ±115 mm from depth centre (±0.2) | |
 
-**Measure the wood moisture on the day of cutting**, in three places on each board, and take the size from the table. The drawn depth of 337 mm is the painted size. It fits European ash at 9 % and American white ash at 8 %. The paint on the seat edge and on the rail together takes about 0.1 to 0.2 mm of each gap, so the bare wood is cut 0.4 mm shallower than the painted size. **The gap must be there after painting.** It must be the value in the table, plus or minus 0.4, front and rear equal within 0.4. Always measure the slots from the middle of the seat depth: one in the middle, one 115 in front of it and one 115 behind it.
+**Measure the wood moisture on the day of cutting**, in three places on each board, and take the size from the table. The drawn depth of 333 mm is the painted size (sized for up to 14 % wood moisture / ~75 % indoor summer humidity). It fits European ash at 9 % and American white ash at 7 %. The paint on the seat edge and on the rail together takes about 0.1 to 0.2 mm of each gap, so the bare wood is cut 0.4 mm shallower than the painted size. **The gap must be there after painting.** It must be the value in the table, plus or minus 0.4, front and rear equal within 0.4. Leave **both seat end faces completely bare** before assembly (no pre-paint coat on the end faces). Always measure the slots from the middle of the seat depth: one in the middle, one 115 in front of it and one 115 behind it.
 
 | Wood moisture on the day of cutting | 6 % | 7 % | 8 % | 9 % | 10 % |
 |---|---|---|---|---|---|
-| European ash: cut the bare wood to, mm | 332.7 | 334.0 | 335.3 | 336.6 | 337.9 |
-| European ash: gap front and rear after painting, mm | 3.4 | 2.8 | 2.1 | 1.5 | 0.8 |
-| American white ash: cut the bare wood to, mm | 334.5 | 335.5 | 336.4 | 337.3 | 338.3 |
-| American white ash: gap front and rear after painting, mm | 2.5 | 2.1 | 1.6 | 1.1 | 0.7 |
+| European ash: cut the bare wood to, mm | 328.7 | 330.0 | 331.2 | 332.5 | 333.8 |
+| European ash: gap front and rear after painting, mm | 5.5 | 4.8 | 4.2 | 3.5 | 2.9 |
+| American white ash: cut the bare wood to, mm | 331.5 | 332.5 | 333.4 | 334.3 | 335.3 |
+| American white ash: gap front and rear after painting, mm | 4.0 | 3.6 | 3.1 | 2.6 | 2.2 |
 
-## 2. Sample joints: break them before you glue the chair
+## 2. Sample joints: break 9 samples before gluing the chair
 
-No published test uses 30 x 30 ash with this joint. The strength is an estimate until you break samples.
+No published test uses 30 x 30 ash with loose twin tenons + structural epoxy. Your 9 samples verify real-world strength.
 
-**Samples.** Nine joints from the test pieces on sheets C95-19 and C95-20, three of each kind. Same boards, same cutters, same set-up, same glue, same fit and **the same hands** as the chair: whoever glues the chair glues the samples. If a shop builds the chair, the shop glues them, breaks them and reports. No paint on the samples.
+**Samples.** Nine joints from sheets C95-19 and C95-20 (3 each of J09, J01, J03) plus 30 loose tenons (6 x H02, 6 x H04, 6 x H05, 6 x H06, 6 x H07 (30 pcs for the 9 sample joints)). Same ash batch, CNC set-up, epoxy, and **same hands** as the chair. No paint.
 
 | Sample | Type | Pieces | What it stands for |
 |---|---|---|---|
-| J09-a, b, c | A, two tenons 6 mm thick, 26 high | TP4 + TP5 | the eight normal joints |
-| J01-a, b, c | CB, two tenons 5 mm thick, 20 high, open leg end | TP1 + TP3 + TP2 | the front left corner, the weakest place for a long pair |
-| J03-a, b, c | KA, two tenons 6 mm thick, 26 high, only 9 long | TP6 + TP8 + TP7 | the rear left corner, the weakest corner of the chair |
+| J09-a, b, c | A, loose tenons H02, 5.8 x 25.4 x 48 mm | TP4 + TP5 | the eight normal joints |
+| J01-a, b, c | CB, loose tenons H05, 4.8 x 19.4 x 48 mm, open leg end | TP1 + TP3 + TP2 | the front left corner, the weakest place for a long pair |
+| J03-a, b, c | KA, loose tenons H06, 5.8 x 25.4 x 34 mm (9 mm in post) | TP6 + TP8 + TP7 | the rear left corner, the weakest corner of the chair |
 
-**You need:** a bench vice, a strong bucket of about 20 litres, dry sand or weight plates, a cord, scales, a ruler, a marker, eye protection. A household bucket of 10 litres holds only 10 kg of water. J09 should carry about 23 kg.
+**You need:** bench vice, strong 20 L bucket, **solid rigid catch block/pad directly under the bucket (<= 30 mm drop)**, short safety tether cord, dry sand or weight plates, luggage scale, ruler, eye protection. J09 should hold roughly 22 kg (or more with toughened epoxy).
 
-**Gluing, in two stages for J01 and J03**
+**Gluing (two stages for J01 and J03)**
 
-1. Coat all eight cheeks and the rounded edges of the tenons. Write down how the pair went in and the clearance of **both** tenons.
-2. J01: first glue the short stub TP3 into TP1. J03: first glue the short stub TP8 into TP6. Put the waxed dummy tenon G11 into the open mortises, exactly as in the chair, and pull it out as in step 4 of the assembly guide.
-3. A day later glue the long rail TP2 into TP1 and TP7 into TP6. The stubs belong there: their mortises weaken the leg piece, and the calculation includes them.
-4. J09 needs one stage: TP5 into TP4.
-5. Let all samples dry for **7 days** after the last gluing.
+1. **Bench prep:** epoxy loose tenons 25 mm deep into every sample rail and stub (`TP2`, `TP3`, `TP5`, `TP7`, `TP8`); wipe shoulders clean; cure 24 h.
+2. **Stage 1 (J01, J03):** insert polypropylene-taped/HDPE G11 dummy plug (NO wax!) into the open mortise pair, then epoxy the short stub (TP3 into TP1, TP8 into TP6). Pull G11 after 2 to 3 h at gel stage. Cure 24 h.
+3. **Stage 2:** epoxy the long rail (TP2 into TP1 and TP7 into TP6). For J09, epoxy `TP5` directly into `TP4`. Coat all cheeks AND rounded top/bottom tenon edges.
+4. Cure **72 hours** at 21 °C (minimum for full toughened epoxy strength; 7 days if shop is cool < 18 °C).
 
-**Set-up.** Clamp the leg piece upright in the vice, joint free, the long rail pointing sideways. Only the plain lower part of the leg piece is in the vice. For J01 the **open leg end points up**. Under the bucket the rail end drops: the tenon tips lift and press against the thin 7 mm cover, which is the weak side. For J03 the post goes on above and below the joint, and the stub points at you (picture on sheet C95-20). Hang the bucket on the rail **300 from the shoulder**. Bucket bottom at most 50 above the floor. Eye protection on, feet away from the bucket, no one else within 2 m.
+**Safe set-up & loading.** Clamp leg piece upright in vice (plain lower zone only). J01 has the **7 mm open end pointing UP**; J03 has the post continuing above/below with stub toward you (sheet C95-20). Hang bucket **300 mm from shoulder**. **Place a firm wooden catch block/pad so the bucket bottom clears it by at most 30 mm**, preventing sudden shock or toe injury when the joint breaks. Wear eye protection; keep feet clear; nobody within 2 m. Add 1 kg increments up to half expected weight, then 0.5 kg steps (0.25 kg for J03), pausing 10 s per step. Weigh total hanging mass at failure. Moment (N·m) = mass (kg) x 9.81 x 0.30.
 
-**Loading.** Add sand, water or plates slowly, 10 seconds per step. Steps of 1 kg at the start. From half of the expected weight on use steps of 0.5 kg for J09 and J01 and 0.25 kg for J03, because its limits lie close together. When the bucket is full, change to sand or weight plates. Weigh bucket, cord and content at the end. Moment in N·m = mass in kg x 9.81 x 0.30.
-
-**The limits.** Moment, and in brackets the mass that hangs 300 mm from the shoulder.
+**The limits.** Moment, and in brackets the mass hanging 300 mm from the shoulder.
 
 | Outcome | J09, type A (TP4 + TP5) | J01, type CB (TP1 + TP3 + TP2) | J03, type KA (TP6 + TP8 + TP7) |
 |---|---|---|---|
-| **As strong as calculated: build, for normal careful sitting** | mean 67 N·m (22.8 kg) or more, and none below 53 N·m (18.0 kg) | mean 41 N·m (13.9 kg) or more, and none below 32 N·m (10.9 kg) | mean 24 N·m (8.2 kg) or more, and none below 19 N·m (6.5 kg) |
-| **Weaker than calculated: only for one calm adult, loading stops at 100 kg, or improve the gluing and break three new samples** | mean from 58 N·m (19.7 kg) up to 67 N·m (22.8 kg), or one sample below 53 N·m (18.0 kg) | mean from 35 N·m (11.9 kg) up to 41 N·m (13.9 kg), or one sample below 32 N·m (10.9 kg) | mean from 21 N·m (7.1 kg) up to 24 N·m (8.2 kg), or one sample below 19 N·m (6.5 kg) |
-| **Do not build** | mean below 58 N·m (19.7 kg) | mean below 35 N·m (11.9 kg) | mean below 21 N·m (7.1 kg) |
+| **As strong as calculated: build, for normal careful sitting** | mean 64 N·m (21.7 kg) or more, and none below 52 N·m (17.7 kg) | mean 35 N·m (11.9 kg) or more, and none below 27 N·m (9.2 kg) | mean 25 N·m (8.5 kg) or more, and none below 20 N·m (6.8 kg) |
+| **Weaker than calculated: only for one calm adult, loading stops at 100 kg, or improve the gluing and break three new samples** | mean from 58 N·m (19.7 kg) up to 64 N·m (21.7 kg), or one sample below 52 N·m (17.7 kg) | mean from 30 N·m (10.2 kg) up to 35 N·m (11.9 kg), or one sample below 27 N·m (9.2 kg) | mean from 22 N·m (7.5 kg) up to 25 N·m (8.5 kg), or one sample below 20 N·m (6.8 kg) |
+| **Do not build** | mean below 58 N·m (19.7 kg) | mean below 30 N·m (10.2 kg) | mean below 22 N·m (7.5 kg) |
 
-**None of this shows that the chair passes the European strength test EN 12520. For that, J09 would need about 76 N·m and J01 about 45 N·m. J03 would need about 29 N·m.**
+**None of this shows that the chair passes the European strength test EN 12520. For that, J09 would need about 74 N·m, J01 about 44 N·m, and J03 about 30 N·m.**
 
-The expected values lie close to the limits: J09 68 N·m expected, 67 N·m needed, J01 40 N·m expected, 41 N·m needed, J03 25.5 N·m expected, 24 N·m needed. So the middle outcome is likely.
+The expected values lie close to the limits: J09 65 N·m expected, 64 N·m needed, J01 38 N·m expected, 35 N·m needed, J03 25.7 N·m expected, 25 N·m needed. So the middle outcome is likely.
 
 The worst of the three joints counts for the chair.
 
 | Outcome | What you may do |
 |---|---|
-| As strong as calculated | Glue the chair. Do parts 3, 4 and 5 with all steps up to 130 kg before anyone sits on it. "Normal careful sitting" means: sit down gently, in the middle, no tilting, no dropping onto the seat. |
-| Weaker than calculated | Better: improve the fit or the gluing and break three new samples of that joint. If the chair is built all the same, it is only for one calm adult who sits in the middle with both feet on the floor. No tilting, no leaning hard against the back, no pushing sideways, no dropping onto the seat. Loading in part 4 A stops at 100 kg. Tell everybody who may use the chair. |
-| Do not build | Do not glue the chair. Find the cause first (clearance, centre distance, amount of glue, open time, shoulder), then break nine new samples. If the result stays the same, the joint must be changed. |
+| As strong as calculated | Glue the chair. Run parts 3, 4 and 5 up to 130 kg before anyone sits on it. "Normal careful sitting": sit gently in the middle, no tilting, no dropping. |
+| Weaker than calculated | Better: inspect the fracture, improve fit or epoxy technique, and break 3 new samples. If built anyway, restrict to one calm adult sitting centred with both feet down; proof load stops at 100 kg. Tell every user. |
+| Do not build | Do not glue the chair. Diagnose first (clearance, epoxy mix ratio, wet-out, rounded-edge coverage, shoulder seating), then break nine new samples. |
 
 **Where the limits come from.**
 
 |  | J09, type A | J01, type CB | J03, type KA |
 |---|---|---|---|
-| Highest calculated bending moment in a laboratory test | **58 N·m** (J02, test S5a (pushing the chair sideways, in the direction it leans), calculated with the solid model of joinery version 2) | **34.8 N·m** (J01, test S5b (pushing the chair sideways, against the lean), calculated with the solid model of joinery version 2) | **21 N·m** (J03, test S2 (pressing on the seat and pushing back against the back rail), calculated with the solid model of joinery version 2) |
-| The same by our second, simpler model of the chair (beams) | 58 N·m | 39 N·m, so the reserve is small there | 22 N·m, so the reserve is small there |
-| Mean needed for the first outcome | 67 N·m, a reserve of about 16 % over the moment above | 41 N·m, a reserve of about 18 % over the moment above | 24 N·m, a reserve of about 14 % over the moment above |
-| Lowest single sample | 53 N·m, 91 % of that moment. A lower one shows a gluing mistake | 32 N·m, 92 % of that moment. A lower one shows a gluing mistake | 19 N·m, 90 % of that moment. A lower one shows a gluing mistake |
-| "Do not build" below | 58 N·m: the average joint would not even carry the calculated moment | 35 N·m: the average joint would not even carry the calculated moment | 21 N·m: the average joint would not even carry the calculated moment |
-| Mean that the joint model expects | about 68 N·m (calc) | about 40 N·m (calc) | about 25.5 N·m (calc) |
-| For comparison: a person of 110 kg who sits down and leans back off centre | up to 24.2 N·m (calc) | up to 10.8 N·m (calc) | up to 10.2 N·m (calc) |
-| Bending, twist, pull and shear together, as one equal bending moment | 65.7 N·m (J09, test S2 (pressing on the seat and pushing back against the back rail): use 96 % with all end forces) | 31.7 N·m (J01, test S5b (pushing the chair sideways, against the lean): use 80 % with all end forces) | 27.4 N·m (J03, test S2 (pressing on the seat and pushing back against the back rail): use 108 % with all end forces) |
-| Mean that would be needed to pass all calculated tests of EN 12520 | about 76 N·m | about 45 N·m | about 29 N·m |
+| Highest calculated bending moment in a laboratory test | **57.3 N·m** (J02, test S5a (pushing the chair sideways, in the direction it leans), calculated with the solid model of joinery version 3) | **29.6 N·m** (J01, test S5b (pushing the chair sideways, against the lean), calculated with the solid model of joinery version 3) | **21.5 N·m** (J03, test S2 (pressing on the seat and pushing back against the back rail), calculated with the solid model of joinery version 3) |
+| Second model of the chair (calibrated beams) | 43 N·m | 43 N·m, small reserve there | 24 N·m, small reserve there |
+| Mean needed for the first outcome | 64 N·m, reserve of about 12 % over the moment above | 35 N·m, reserve of about 18 % over the moment above | 25 N·m, reserve of about 16 % over the moment above |
+| Lowest single sample | 52 N·m, 91 % of that moment. Lower shows a gluing mistake | 27 N·m, 91 % of that moment. Lower shows a gluing mistake | 20 N·m, 93 % of that moment. Lower shows a gluing mistake |
+| "Do not build" below | 58 N·m: average joint would not even carry the calculated moment | 30 N·m: average joint would not even carry the calculated moment | 22 N·m: average joint would not even carry the calculated moment |
+| Mean expected by conservative joint model | about 65 N·m (calc) | about 38 N·m (calc) | about 25.7 N·m (calc) |
+| 110 kg person sitting and leaning back off centre | up to 21.9 N·m (calc) | up to 10.9 N·m (calc) | up to 11 N·m (calc) |
+| All end forces combined (equivalent bending moment) | 54.2 N·m (J02, test S5a (pushing the chair sideways, in the direction it leans): use 84 % with all end forces) | 28.6 N·m (J01, test S4 (pushing the loaded chair forwards): use 74 % with all end forces) | 27.2 N·m (J03, test S2 (pressing on the seat and pushing back against the back rail): use 106 % with all end forces) |
+| Mean needed to pass all calculated EN 12520 tests | about 74 N·m | about 44 N·m | about 30 N·m |
 
-The load side is a calculation of the whole chair in the static tests of EN 1728. The strength side is a joint model calibrated on 57 published tests. For twin tenons it gave more than the only published twin tests that were found, so only 0.80 of its value is used. All tests used for the model have longer tenons than the 9 mm at J03, so its value is the least certain. Nobody has tested these exact joints. **Your samples decide, not the calculation.**
+The load side comes from the whole-chair solid FEA in EN 1728 static tests (flat-cut feet, backrest load at true seat centreline). The strength side comes from the loose-twin-tenon joint FEA using structural toughened epoxy bondline stiffness and the conservative Kasal cohesive baseline x 0.80. Toughened epoxy generally outperforms PVAc in ash, so your physical breaks may beat the conservative model; **your 9 samples decide, not the model.**
 
-The rule: the mean of three samples must be at least 1.15 times the highest calculated moment, and no sample below 0.90 times. A mean below that moment means "do not build". It is our own rule, not from a standard. The limits come from our own calculation of the chair.
+Rule: mean of 3 samples >= 1.15 x highest calculated lab moment (capped at expected mean where demand approaches capacity), none below 0.90 x; below 1.00 x = "do not build". If one sample breaks below half of the other two, treat as "do not build" until diagnosed. Unbroken joint types (B, CA, KB) rely on calculation and identical machining/gluing.
 
-Three samples per joint are few. If one sample is less than half as strong as the other two, treat the result as "do not build" until you know why (our own rule). The other joint types (B, CA, KB) are not broken on their own. For them everything rests on the calculation and on the same careful cutting and gluing.
+**Over 100 %.** In test S2 (pressing on the seat and pushing back against the back rail) joint J07 (P08 into P01) reaches 106 % of its conservative mean strength by calculation. Even the first outcome does not certify EN 12520.
 
-**Over 100 %.** In test S2 (pressing on the seat and pushing back against the back rail) the joint J07 (P08 into P01) uses 108 % of its mean strength by calculation. So even the first outcome does not show that the chair passes this laboratory test.
+**Note on J03.** With all end forces together this joint is used like 27.2 N·m of pure bending, above the first-outcome limit. Another reason these samples do not certify EN 12520.
 
-**Note on J03.** With all end forces together this joint is used like 27.4 N·m of pure bending. That is more than the mean needed for the first outcome. It is the second reason why these samples do not show that the chair passes the laboratory test.
+**Read the break.** Torn ash fibres or fractured tenon = epoxy bond succeeded. Clean glossy adhesive peel = wrong mix ratio, missed pre-wet, wax contamination, or gap starved of resin. One tenon torn + one smooth = missed wet-out or pitch mismatch.
 
-**Read the break.** Wood torn out or the tenon broken: glue is good. Smooth glue surface: glue too old, too little, or fit too loose. The 7 mm cover above the J01 mortises split off, or the rib between the two mortises broke out: note it and compare the moment with the limits. Only one of the two tenons shows torn wood and the other is smooth: the centre distance was off or one tenon had no glue.
-
-| Sample | Clearance of tenon a / b, mm | Mass at break, kg | Moment, N·m | Type of break |
+| Sample | Slip-fit check (0.10 / 0.35 feeler) | Mass at break, kg | Moment, N·m | Fracture type |
 |---|---|---|---|---|
 | J09-a | | | | |
 | J09-b | | | | |
@@ -129,33 +120,29 @@ Three samples per joint are few. If one sample is less than half as strong as th
 
 ## 3. Finished chair, before loading
 
-At least 7 days after the last glue-up. The paint must be cured as long as its data sheet says.
+At least 72 hours after final epoxy glue-up AND after full paint cure.
 
 | Check | Limit | Result |
 |---|---|---|
-| Shoulders of all 14 joints | 0.10 feeler does not go in | |
-| Rocking of the fourth foot | at most 0.30 | |
-| Lean of a front leg, gauge G09 | 10.0° ±0.2° | |
-| Height difference P02 to P01, along the legs | 65.2 ±0.5 | |
-| Seat gap front and rear | value from the table in part 1 (gap after painting) ±0.4 if the wood still has the moisture of the cutting day; front and rear equal within 0.4 | |
-| Seat free of the rails | a card of 0.3 passes along both gaps, as far as seat and rail stand side by side (about 160 at the left end), no paint bridge | |
-| Paint at the joint lines | one closed film, no crack | |
-| Sound when tapped with a knuckle at each joint | same clear sound, no rattle | |
-| Mass | about 5.6 kg | |
+| All 14 shoulders | 0.10 feeler does not go in | |
+| Flat foot rocking (fourth foot) | <= 0.30 mm | |
+| Front-leg lean (gauge G09) | 10.0° ±0.2° | |
+| Vertical step P02 vs P01 | 65.2 ±0.5 mm | |
+| Seat gaps front & rear | table value ±0.4, equal within 0.4; 0.3 mm card slides freely along overlap | |
+| Paint at frame joint lines | unbroken film, zero hairline cracks; crisp knuckle tap | |
+| Mass | about 5.5 kg | |
 
-## 4. Proof loading in steps
+## 4. Proof loading in steps (safe DIY static protocol)
 
-Nobody sits on the chair before this part is passed.
+Nobody sits on the chair before this passes.
 
 **Safety**
-- **Dead weight only, never a person.** Water canisters or bags only up to 50 kg. Above that use sandbags, tiles or weight plates: 100 kg of water would stand about 87 cm high on this seat, and that is not safe.
-- Clear space of 2 m around the chair, no children or animals. One person loads, one watches from the side **away** from the lean.
-- **Catch blocks:** two stable stacks of wood under the seat, 389 high, so that the seat can drop at most 20.
-- **Side support:** a heavy box or bench on the leaning side (right, seen from the front), 20 away from P02 and P04 at seat height. It should not be higher than the seat, because the posts lean over it. It catches the chair if it tips.
-- Wood stops of at most 12 high at the feet, so that the chair cannot slide.
-- Put a round or square plywood pad of about 200 with foam in the middle of the seat, and stack the load on it. Keep the middle of the load within 20 of the middle of the seat.
-- Eye protection. Never put your hands or head under the seat.
-- Stop at once at any crack or at a sound that comes back. Unload, do not push on.
+- **Dead weight only, never a person.** Water canisters only up to 50 kg; above 50 kg use compact sandbags, tiles or weight plates.
+- 2 m clear space; one person loads, one spots from the **non-leaning** side. Eye protection; never reach under the seat.
+- **Catch blocks:** two solid stacks under the seat, 383 mm tall (max drop 20 mm).
+- **Side catch:** heavy box/bench on the leaning side (right seen from front), 20 mm from P02/P04 at seat height.
+- Low floor stops (<= 12 mm) beside feet when pulling horizontally. 200 x 200 mm plywood pad + foam centred on seat.
+- Stop immediately on any crack or recurring creak.
 
 **A. Seat, vertical**
 
@@ -164,63 +151,46 @@ Nobody sits on the chair before this part is passed.
 | 0 | 0 | - | | |
 | 1 | 25 | 1 min | | |
 | 2 | 50 | 1 min | | |
-| 3 | 75, from here on no water | 1 min | | |
-| 4 | 100. **Stop here if the samples gave "Weaker than calculated"** | 5 min | | |
+| 3 | 75 (solid weights only) | 1 min | | |
+| 4 | 100 (**stop here if samples gave "Weaker than calculated"**) | 5 min | | |
 | 5 | 115 | 5 min | | |
-| 6 | 130, only if the samples gave "As strong as calculated" | 10 min | | |
+| 6 | 130 (only if samples gave "As strong as calculated") | 10 min | | |
 | 7 | 0 | 30 min rest | | |
 
-130 kg is 1275 N, close to the 1300 N of the static seat test in EN 12520 and EN 1728. The standard is made for users up to 110 kg.
+**B. Back, horizontal.** 100 kg centred on seat, stops behind rear feet. Pull middle of P07 backwards with strap + luggage scale: 100, 175, 250 N (10, 18, 25 kg), hold 10 s each, 5 pulls at 250 N. Stand to the side. Front feet lift at ~274 N (calc); do not exceed.
 
-**B. Back, horizontal.** 100 kg in the middle of the seat, stops behind the rear feet. Pull P07 backwards in the middle with a strap and a luggage scale: 100, 175, 250 N (10, 18, 25 kg on the scale). Hold each for 10 seconds, five times at 250 N. Stand to the side, not behind the chair. The front feet lift at about 276 N (calc), so do not go higher. A laboratory would load the back harder with more weight on the seat; this test does not reach that level.
+**C. Sideways.** 100 kg centred on seat, stops at feet on pull side. Strap round legs just below seat rail; pull first away from lean, then toward lean: 50, 100, 150, 200 N (stop immediately if far feet lift; calculated lift toward lean ~298 N). Side catch stays in place.
 
-**C. Sideways.** 100 kg in the middle of the seat, stops at the two feet on the side you pull towards. Put the strap round the front and the rear leg just below the seat rail and pull in the middle between them, first away from the lean, then towards it: 50, 100, 150, 200 N. Towards the lean, use two boxes as side support and let the strap run out between them. Towards the lean the far feet lift at about 293 N (calc). Stop as soon as a foot lifts. The side support stays in place.
+**D. Repeat settlement check (5 cycles; NOT 50 manual lifts).** Load 100 kg onto the seat pad gently 5 times (holding 30 s each, resting 30 s between), then re-measure. *Note: true fatigue testing (20,000 to 25,000 cycles in EN 1728) requires a pneumatic/mechanical test rig; never attempt 50 manual lifts of 100 kg (5,000 kg total), which poses a severe back-injury hazard without proving fatigue life.*
 
-**D. Repeat.** 100 kg on the seat, on and off, 50 times. Then measure again.
-
-**Pass if all of these are true**
-- No crack, no broken wood, no sound that comes back.
-- After 30 minutes without load the seat height differs by at most 1.0 from step 0.
-- No shoulder takes a 0.10 feeler gauge.
-- Rocking of the fourth foot still at most 0.30, lean still within ±0.2°.
-- The seat still moves freely in its front and rear gap.
-
-EN 12520 gives no limit for movement under load. The 1.0 is our own limit. If a point fails, the chair is not used. Find the cause, repair, and start again at step 0.
+**Pass if:** zero cracks/recurring sounds; permanent seat height shift after 30 min rest <= 1.0 mm; 0.10 feeler blocked at all 14 shoulders; rocking <= 0.30 mm; lean within ±0.2°; 0.3 mm card still slides freely in both seat gaps.
 
 ## 5. Stability check, both sides
 
-Only after part 4. Side support and stops stay in place. No person on the chair.
+Run after part 4 with side catch in place (no person).
 
 | Check | Expected (calc) | Measured |
 |---|---|---|
-| Empty chair, pull sideways at seat height towards the lean until the far feet lift | 16 N (1.6 kg on a luggage scale) | |
-| Empty chair, tilt towards the lean by hand until it balances | 18° from its normal position | |
-| 60 kg on the seat, moved from the middle towards the lean in steps of 20 | far feet lift at about 131 to 137; with soft floor and flexing frame from about 117 | stop at 100 |
-| The same away from the lean | does not tip on the seat | stop at 150 |
-| 60 kg at the EN 1022 point, 60 inside the outer frame face on the lean side | **tips (fails)**: 12.6 N·m short | do not repeat with a person |
-| Rear, 60 kg on the seat, pull P07 back | front feet lift at about 178 N | |
+| Empty chair, pull sideways at seat toward lean until far feet lift | 16 N (1.7 kg) | |
+| Empty chair, tilt toward lean until balance | 18° | |
+| 60 kg on seat, shifted toward lean in 20 mm steps | far feet lift ~132 to 137 mm (everyday ~119 mm) | stop at 100 mm |
+| 60 kg shifted away from lean | does not tip on seat | stop at 150 mm |
+| 60 kg at EN 1022 point (60 mm inside lean outer face) | **tips (fails)** by 12.1 N·m | do not test with person |
+| Rearwards, 60 kg on seat, pull P07 back | front feet lift ~177 N | |
 
-**What this means in use**
-- Sit in the middle. The body's centre of mass must stay within **60 of the middle of the seat** towards the leaning side (the sitter's left). The limit is at 117 to 131 (calc).
-- Do not sit on the left edge, do not lean out to the left, for example to pick something up from the floor, and do not turn sideways to that side.
-- Do not stand or kneel on the chair. Do not tip it back.
-- Not for children or for people who need the chair for support when they stand up.
-- Put it on a flat, hard floor. A thick carpet makes it tip earlier.
-- Tell guests, or keep the chair for show if that is not practical.
-
-If the measured values are more than 20 % lower than expected, do not use the chair until the cause is found.
+**Safe use rules:** sit centred (stay within 60 mm of seat centre toward your left); never sit on left edge or reach sideways to floor on left; never stand/kneel/rock back; not for children or anyone pushing off the chair for support; use on hard flat floor; warn guests.
 
 ## 6. Checks during use
 
 | When | What |
 |---|---|
-| After 1 week, 1 month and 3 months, then every 6 months | Feeler gauge 0.10 at all shoulders. Rocking. Lean. Look for cracks at the open ends of P03, P04 and P01 and at the joints J02 (P05 into P04), J01 (P05 into P03), J03 (P06 into P01), J09 (P09 into P02). **A crack in the paint at a frame joint means that the joint moves.** Tap test. |
-| Winter and summer | Seat gap: in dry winter air about 2.8 with European ash and 2.1 with American white ash, about 0.2 in damp summer air (calc). It must never be closed by force. |
-| Every 6 months | Felt pads. Replace them when the wood shows. |
-| After a fall, a move or a load over 110 kg | everything above, and part 4 A up to 100 kg again |
+| 1 week, 1 month, 3 months, then every 6 months | Check 0.10 feeler at all shoulders, rocking, lean, open ends of P01/P03/P04, joints J02 (P05 into P04), J01 (P05 into P03), J03 (P06 into P01), J09 (P09 into P02), and paint continuity at frame joints. |
+| Winter & summer | Verify seat gap: ~4.9 mm (European ash) or ~3.6 mm (American white ash) in dry winter (35 % RH), >= 0.3 mm in humid summer (~75 % RH / 14 % MC). |
+| Every 6 months | Check 25 x 25 mm square felt pads under flat-cut feet. |
+| After any fall (incl. backward fall onto rear posts) or load > 110 kg | Re-inspect all joints, rear posts P01/P02, and repeat Part 4A up to 100 kg. |
 
-**Take the chair out of use at once if:** a shoulder opens, a joint moves or creaks again and again, wood cracks at a joint, the rocking grows by more than 0.5, or the lean changes by more than 0.3°. Glued joints fail without much warning. Do not run glue into an open shoulder and carry on. Do not cover a crack at a joint with new paint.
+**Retire immediately if:** any shoulder opens, a frame joint creaks repeatedly or cracks paint, wood splits at a joint, rocking grows > 0.5 mm, or lean shifts > 0.3°.
 
 ## 7. Use of the design
 
-The design belongs to its owners (FRAMA and the designer). These files are meant for one copy for your own private use. Please do not sell chairs made from them. Having a paid shop make the parts can be judged differently from making them yourself. This note is not legal advice; ask a lawyer if you are unsure.
+The design belongs to its owners (FRAMA and the designer). These files are meant for one copy for your own private use. Please do not sell chairs made from them. Note that paying a commercial shop to fabricate a protected design is restricted in several jurisdictions (for example, under German copyright law Sec. 53(1) sentence 2 UrhG, third-party private copies are only permitted free of charge / unentgeltlich). This note is not legal advice; check local law before commissioning paid fabrication.

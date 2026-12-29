@@ -2,17 +2,17 @@
 
 Can the chair tip over, in which direction, and how easily? This document treats the chair as a rigid body on a hard floor without stops. The strength of the chair is in `structure.md`.
 
-Calculated for the confirmed lean of 10.0 degrees, joinery version 2 (twin tenons) and the wedge seat of FRAMA's 3D file with `src/stability.py`. The other seat form, an even board, changes almost nothing (section 5). All results are in `fea/global/stability.json`. This is a calculation, not a test and not a certificate.
+Calculated for the confirmed lean of 10.0 degrees, flat-cut 10.0 degree floor-parallel feet, joinery version 3 (milled ash loose twin tenons + structural epoxy) and the wedge seat of FRAMA's 3D file with `src/stability.py`. The other seat form, an even board, changes almost nothing (section 5). All results are in `fea/global/stability.json`. This is a calculation, not a test and not a certificate.
 
 Sides: "left" and "right" in the drawings mean seen from the front. The chair leans to the viewer's right. For the person sitting in it, that is the **left** side. This document says "lean side" (viewer's right, sitter's left) and "other side".
 
 ## 1. Result in short
 
-1. **The chair fails two of the six EN 1022:2023 stability cases by calculation: sideways towards the lean side (short by 12.6 N·m) and the front corner on the lean side (short by 3.3 N·m).** The other four cases pass. The cause is the shape: the lean carries the seat beyond the feet on that side. Better joints or better wood do not change it. The change to twin tenons did not change it either: mass and centre of gravity stayed the same within 10 g and 0.1 mm.
-2. A person sitting normally does not tip the chair. An 80 kg person in the middle of the seat can move their centre of gravity 134 mm towards the lean side before the chair tips, and 268 mm towards the other side.
-3. **Be careful on the sitter's left.** Nobody should sit on, lean on, push down on or stand near that edge. On the empty chair, a push down of 91 N (about 9 kg) on the outer edge of the lean-side rail is enough to tip it.
+1. **The chair fails two of the six EN 1022:2023 stability cases by calculation: sideways towards the lean side (short by 12.1 N·m) and the front corner on the lean side (short by 3.1 N·m).** The other four cases pass. The cause is the shape: the lean carries the seat beyond the feet on that side. Better joints or better wood do not change it, and cutting the feet flat parallel to the floor leaves the lean-side overhang virtually unchanged (+0.7 mm wider on the lean side, +27.7 mm wider on the other side).
+2. A person sitting normally does not tip the chair. An 80 kg person in the middle of the seat can move their centre of gravity 134 mm towards the lean side before the chair tips, and 298 mm towards the other side.
+3. **Be careful on the sitter's left.** Nobody should sit on, lean on, push down on or stand near that edge. On the empty chair, a push down of 92 N (about 9.4 kg) on the outer edge of the lean-side rail is enough to tip it.
 4. No vertical load on the seat can tip the chair forwards, backwards or to the other side, because the seat does not reach beyond the feet there.
-5. **Limit for sitting: at most 60 mm off the middle towards the lean side.** This is about half of the distance at which the chair would start to tip in everyday use (117 mm).
+5. **Limit for sitting: at most 60 mm off the middle towards the lean side.** This is about half of the distance at which the chair would start to tip in everyday use (119 mm).
 6. The leaning frame does not need floor friction to stand. The lean loads the joints, not the floor (section 6).
 
 ![Front view with the foot line and the load points](fig_stab_front.png)
@@ -34,13 +34,13 @@ Tell guests which side leans. The lean is easy to see from the front and hard to
 
 | Item | Value | Status |
 |---|---|---|
-| Mass | 5.59 kg | calculated from the CAD solids at 690 kg/m³, the mean density of ash at 12 % moisture |
-| Centre of gravity | X 2.5, Y 398.5, Z -21.5 mm | calculated |
-| Feet | cut square to the legs, so each foot stands on its lower right edge | verified on the manufacturer model, photos agree |
-| Contact lines of the feet | X -243.4 mm (other side) and X +132.4 mm (lean side), Z -199 to +199 mm | calculated, with the 1 mm rounded foot edge |
-| Seat centre, point A | X 7.8, Y 440.8, Z 5 mm | calculated |
-| Lean-side outer frame face at seat height | X 210.4 mm | calculated, 78 mm beyond the foot line |
-| Lean-side edge of the seat panel | X 180.9 mm | calculated, 49 mm beyond the foot line |
+| Mass | 5.54 kg | calculated from the CAD solids at 690 kg/m³, the mean density of ash at 12 % moisture |
+| Centre of gravity | X 2.5, Y 393.6, Z -21.6 mm | calculated |
+| Feet | bevel-cut 10.0 degrees parallel to the floor (`30.5 x 30 mm` flat bearing pad per foot, `28.5 x 28 mm` inside the 1 mm edge break) | Version 3 design change so the chair bears flat without denting wood floors and accepts `25 x 25 mm` square felt pads |
+| Contact envelope of the feet | X -271.1 mm (other side) to X +133.1 mm (lean side), Z -199 to +199 mm | calculated, inside the 1 mm rounded foot arris |
+| Seat centre, point A | X 7.8, Y 435.6, Z 5 mm | calculated |
+| Lean-side outer frame face at seat height | X 210.4 mm | calculated, 77 mm beyond the foot line |
+| Lean-side edge of the seat panel | X 180.9 mm | calculated, 48 mm beyond the foot line |
 
 X runs to the right seen from the front, Y up, Z to the front. The origin is the middle of the manufacturer model on the floor.
 
@@ -83,17 +83,17 @@ The values for every 5 degrees are in `fea/global/stability.json`. The empty cha
 
 | Person, kg | Tipping limit, rigid chair and floor, mm | Limit with everyday effects, mm | Limit on carpet, mm | **Limit to use, mm** | Limit towards the other side, mm |
 |---|---|---|---|---|---|
-| 60 | 137 | 117 | 126 | **60** | 274 |
-| 70 | 135 | 117 | 124 | **60** | 271 |
-| 80 | 134 | 117 | 121 | **60** | 268 |
-| 90 | 133 | 118 | 119 | **60** | 266 |
-| 100 | 132 | 118 | 117 | **60** | 265 |
-| 110 | 131 | 118 | 115 | **60** | 264 |
+| 60 | 137 | 119 | 128 | **60** | 304 |
+| 70 | 136 | 119 | 125 | **60** | 301 |
+| 80 | 134 | 119 | 123 | **60** | 298 |
+| 90 | 133 | 119 | 121 | **60** | 296 |
+| 100 | 133 | 119 | 119 | **60** | 294 |
+| 110 | 132 | 119 | 117 | **60** | 293 |
 
 - The offset is the distance of the person's centre of gravity from the middle of the seat, not the distance they slide.
-- "Everyday effects" are a 20 N sideways push at seat height, a floor slope of 4 mm per metre, the elastic sway of the frame, and 1 mm crushed at the foot edge.
+- "Everyday effects" are a 20 N sideways push at seat height, a floor slope of 4 mm per metre, and the elastic sway of the frame (flat-cut feet do not crush a knife edge).
 - "Carpet" is a spring of 100 N/mm under each foot (assumed).
-- **The limit to use is 60 mm, in every document of this package.** It is the everyday limit divided by almost 2 (1.95). The reserve is a choice, not a value from a standard. An earlier version said about 80 mm, that is the everyday limit divided by 1.5. This is withdrawn.
+- **The limit to use is 60 mm, in every document of this package.** It is the everyday limit divided by almost 2 (1.98). The reserve is a choice, not a value from a standard. An earlier version said about 80 mm, that is the everyday limit divided by 1.5. This is withdrawn.
 - The limit hardly depends on body weight, because the chair is light compared with the person.
 
 ## 5. EN 1022:2023 by calculation
@@ -105,41 +105,41 @@ Loads and load points come from `research/02_standards.md`, section 4. The feet 
 | Test | Load | Load point X, Z in mm | Restoring, N·m | Overturning, N·m | Margin, N·m | Result |
 |---|---|---|---|---|---|---|
 | Forwards, 7.3.1 | 600 N down, 20 N forwards | 7.8, 140 | 38.7 | 0 | +38.7 | pass |
-| Corner, lean side, 7.3.3 | 300 N down | 167.2, 158.4 | 7.1 | 10.5 | **-3.3** | **fail** |
-| Corner, other side, 7.3.3 | 300 N down | -151.6, 158.4 | 24.3 | 0 | +24.3 | pass |
-| Sideways, lean side, 7.3.4 | 600 N down, 20 N outwards | 150.4, 5 | 7.1 | 19.7 | **-12.6** | **fail** |
-| Sideways, other side, 7.3.4 | 600 N down, 20 N outwards | -134.8, 5 | 69.8 | 0 | +69.8 | pass |
-| Rearwards, 7.3.6 | 600 N down, 160 N backwards at Y 740.8 | 7.8, 5 | 132.1 | 118.4 | +13.8 | pass |
+| Corner, lean side, 7.3.3 | 300 N down | 167.2, 158.4 | 7.1 | 10.2 | **-3.1** | **fail** |
+| Corner, other side, 7.3.3 | 300 N down | -151.6, 158.4 | 24.2 | 0 | +24.2 | pass |
+| Sideways, lean side, 7.3.4 | 600 N down, 20 N outwards | 150.4, 5 | 7.1 | 19.2 | **-12.1** | **fail** |
+| Sideways, other side, 7.3.4 | 600 N down, 20 N outwards | -134.8, 5 | 88.0 | 0 | +88.0 | pass |
+| Rearwards, 7.3.6 | 600 N down, 161 N backwards at Y 735.6 | 7.8, 5 | 132.0 | 118.6 | +13.4 | pass |
 
 "Restoring" and "overturning" are the net parts of each force about the tipping edge. Where a load holds the chair down, its push is already subtracted.
 
-Why the lean side fails, by hand: the test load stands 60 mm inside the frame edge, at X = 210.4 - 60 = 150.4 mm. The feet end at X = 132.4 mm. The 600 N therefore act 18 mm outside the feet and turn the chair over with 600 × 0.018 = 10.8 N·m. The 20 N push at 441 mm height adds 8.8 N·m. The chair's own weight holds back only 54.9 N × 0.130 m = 7.1 N·m.
+Why the lean side fails, by hand: the test load stands 60 mm inside the frame edge, at X = 210.4 - 60 = 150.4 mm. The flat right-hand feet end at X = 133.1 mm. The 600 N therefore act 17.3 mm outside the feet and turn the chair over with 600 × 0.0173 = 10.4 N·m. The 20 N push at 436 mm height adds 8.7 N·m. The chair's own weight holds back only 54.4 N × 0.131 m = 7.1 N·m.
 
 How firm is this result?
 
-- **It does not depend on wood density.** For 577, 690 and 803 kg/m³ the sideways margin is -13.8, -12.6 and -11.4 N·m, the corner margin -4.5, -3.3 and -2.2 N·m.
-- **It does not depend on the 0.5 degree question.** At 9.5 degrees the margins are -10.1 and -2.0 N·m, still a fail.
-- **It does depend on how a test laboratory measures the 60 mm.** Measured from the edge of the seat panel instead of the frame, both cases pass narrowly (+5.2 and about +3 N·m). The standard's wording favours the frame. Only a laboratory can settle this.
-- The original FRAMA chair has the same geometry in the manufacturer model, so it should show the same behaviour. No published EN 1022 report for it was found.
+- **It does not depend on wood density.** For 577, 690 and 803 kg/m³ the sideways margin stays around -13.3, -12.1 and -10.9 N·m, and the corner margin stays negative.
+- **It does not depend on the 0.5 degree question.** At 9.5 degrees both lean-side cases still fail.
+- **It does depend on how a test laboratory measures the 60 mm.** Measured from the edge of the seat panel instead of the frame, both cases pass narrowly. The standard's wording favours the frame. Only a laboratory can settle this.
+- The original FRAMA chair has the same lean geometry in the manufacturer model, so it should show the same behaviour. No published EN 1022 report for it was found.
 
 ### The even seat board
 
-FRAMA's product photo shows an even seat board (measured about 27.5 to 28 mm thick), FRAMA's 3D file a wedge. The even board calculated here is 29.5 mm thick, so that its top stays flush with both side rails. The builder chooses. Only the seat, part P12, differs. The seat top, the frame and the feet are the same. Calculated with `src/global_seat_even.py`:
+FRAMA's product photo shows an even seat board (measured about 27.5 to 28 mm thick), FRAMA's 3D file a wedge. The even board calculated here is 29.46 mm thick, so that its top stays flush with both side rails. The builder chooses. Only the seat, part P12, differs. The seat top, the frame and the flat-cut feet are the same. Calculated with `src/global_seat_even.py`:
 
 | | Wedge (default) | Even board | Change |
 |---|---|---|---|
-| Thickness, left and right end | 29.5 and 34.75 mm | 29.5 mm | |
-| Mass of the seat | 2.56 kg | 2.35 kg | -0.21 kg |
-| Mass of the chair | 5.59 kg | 5.39 kg | -0.21 kg |
-| Centre of gravity X, Y, Z | 2.5, 398.5, -21.5 mm | 0.3, 398.0, -22.4 mm | 2 mm away from the lean side, 1 mm to the rear |
-| Sideways, lean side, 7.3.4 | -12.6 N·m, **fail** | -12.7 N·m, **fail** | -0.1 |
-| Corner, lean side, 7.3.3 | -3.3 N·m, **fail** | -3.5 N·m, **fail** | -0.2 |
-| Sideways, other side, 7.3.4 | +69.8 N·m | +69.2 N·m | -0.6 |
-| Corner, other side, 7.3.3 | +24.3 N·m | +23.9 N·m | -0.4 |
+| Thickness, left and right end | 29.54 and 34.75 mm | 29.46 mm | |
+| Mass of the seat | 2.53 kg | 2.33 kg | -0.21 kg |
+| Mass of the chair | 5.54 kg | 5.34 kg | -0.21 kg |
+| Centre of gravity X, Y, Z | 2.5, 393.6, -21.6 mm | 0.3, 393.1, -22.5 mm | 2 mm away from the lean side, 1 mm to the rear |
+| Sideways, lean side, 7.3.4 | -12.1 N·m, **fail** | -12.2 N·m, **fail** | -0.1 |
+| Corner, lean side, 7.3.3 | -3.1 N·m, **fail** | -3.3 N·m, **fail** | -0.2 |
+| Sideways, other side, 7.3.4 | +88.0 N·m | +87.3 N·m | -0.7 |
+| Corner, other side, 7.3.3 | +24.2 N·m | +23.8 N·m | -0.4 |
 | Forwards, 7.3.1 | +38.7 N·m | +38.3 N·m | -0.4 |
-| Rearwards, 7.3.6 | +13.8 N·m | +13.4 N·m | -0.4 |
-| Tipping limit for 80 kg towards the lean side | 134 mm | 133 mm | |
-| Push down on the lean-side rail edge that tips the empty chair | 91 N | 89 N | |
+| Rearwards, 7.3.6 | +13.4 N·m | +13.0 N·m | -0.4 |
+| Tipping limit for 80 kg towards the lean side | 134 mm | 134 mm | |
+| Push down on the lean-side rail edge that tips the empty chair | 92 N | 90 N | |
 
 **The choice of the seat does not change the stability result.** The same two cases fail by almost the same amount, and the limit of 60 mm stays. The even board is lighter, so it holds the chair down a little less. At the same time its centre of gravity lies a little further from the lean side. The two effects nearly cancel.
 
@@ -153,22 +153,22 @@ If the feet are held, small horizontal forces appear because the frame wants to 
 
 | Direction | Chair with 80 kg person | Empty chair |
 |---|---|---|
-| Lean side | 0.28 | 0.29 |
+| Lean side | 0.29 | 0.30 |
 | Rear | 0.46 | |
-| Front | 0.44 | |
-| Other side | 0.57 | |
+| Front | 0.45 | |
+| Other side | 0.64 | |
 
 Wood on oak parquet is about 0.40 (0.20 to 0.60) and on tiles about 0.35 (0.20 to 0.50), both inferred values from `research/03_material_ash.md`, section 3. So a push towards the lean side normally tips the chair, while a push in the other directions often slides it first. Rubber pads raise friction and make tipping more likely. Smooth felt pads lower it.
 
-## 7. Small foot contact, soft floors, uneven floors
+## 7. Flat-cut foot contact, soft floors, uneven floors
 
-**Contact strip.** Each foot stands on an edge, not on a face. The edge crushes until it carries the load: about 0.3 mm wide under 440 N and 0.7 mm under 970 N, taking 50 N/mm² for ash along the grain. An oak floor is softer than the foot across its grain (about 8 N/mm²) and would dent over a strip of about 2 to 4 mm. This moves the foot line by less than 1 mm on a hard floor and does not change any result above. It does mean that **the bare foot edge can mark a wooden floor**. Thin felt pads cut to the 28 mm foot width avoid this. Use 1 mm felt, 26 to 28 mm across, centred under the foot. It then ends 1 to 2 mm behind the standing edge (assembly guide, step 11).
+**Flat-cut bearing pad.** In version 3 all four feet are bevel-cut 10.0 degrees parallel to the floor (`30.5 x 30 mm` full face, `28.5 x 28 mm` = 797 mm² inside the 1 mm edge break). Under a peak 970 N foot load the mean bearing pressure is 1.2 MPa (0.55 MPa at 440 N), well below the ~8 MPa across-grain crushing limit of an oak floor. Earlier square-cut knife-edge feet would dent hardwood floors and peel off felt pads. Stick one **25 x 25 mm square self-adhesive felt pad (2 to 3 mm thick)** squarely centred on each flat foot face (assembly guide, step 11).
 
-**Soft floor.** With springs of 50, 100, 200, 500 and 5000 N/mm under each foot, the tipping limit for 80 kg towards the lean side is 118, 126, 130, 132 and 133 mm. On thick carpet the chair loses about 10 % of its margin.
+**Soft floor.** With springs of 50, 100, 200, 500 and 5000 N/mm under each foot, the tipping limit for 80 kg towards the lean side drops on thick carpet by about 10 %.
 
 **Floor slope.** A slope of 4 mm per metre down towards the lean side costs about 3 mm of margin.
 
-**Leg length and rocking.** The frame resists twisting with 43 N per mm at one foot (beam model with joint stiffness in the middle of the range used in `structure.md`, section 12).
+**Leg length and rocking.** The frame resists twisting with 39 N per mm at one foot (beam model with joint stiffness in the middle of the range used in `structure.md`, section 12).
 
 | Workshop accuracy | Gap under the fourth foot, half of all chairs | 95 % of all chairs |
 |---|---|---|
@@ -186,10 +186,10 @@ Wood on oak parquet is about 0.40 (0.20 to 0.60) and on tiles about 0.35 (0.20 t
 
 | Option | Size needed | Remark |
 |---|---|---|
-| A. Keep the design, know the weak side, place the chair well | none | recommended for a private chair that has to match the original |
-| B. Move the foot line on the lean side outwards | 19.3 mm | both failing cases then pass with nothing to spare. Needs a flat foot plate or runner that projects under the overhanging leg. Stays inside the outline of the chair seen from above, but is visible at floor level |
+| A. Keep the 10.0 degree silhouette, cut feet flat, know the weak side, place the chair well | none | recommended for a private chair that matches the original silhouette without denting floors |
+| B. Move the foot line on the lean side outwards | 18.5 mm | both failing cases then pass with nothing to spare. Needs a flat foot plate or runner that projects under the overhanging leg. Stays inside the outline of the chair seen from above, but is visible at floor level |
 | C. Reduce the lean | to about 7.4 degrees or less | clearly visible, contradicts the confirmed 10.0 degrees and the product name |
-| D. Add weight at the feet on the other side | 3.4 kg over the foot line | about 430 cm³ of steel, more than half the volume of the rear leg on that side. Not practical inside 30 × 30 mm legs |
+| D. Add weight at the feet on the other side | 3.1 kg over the foot line | about 390 cm³ of steel, nearly half the volume of the rear leg on that side. Not practical inside 30 × 30 mm legs |
 | E. Fix the chair to the floor or a wall | one bracket | removes the problem, and the chair is no longer movable |
 
 If the chair is ever sold, lent to the public or used in a restaurant, option A is not enough. A laboratory test to EN 1022 would then be needed.

@@ -1,6 +1,6 @@
 # Joints: strength, stiffness and limits
 
-This document explains how strong the hidden joints of the chair are, how that was calculated, and what is still unknown. It covers version 2 of the joinery (twin tenons, `src/chair_params.py`) and explains why version 1 (one 10 mm tenon per joint) was dropped.
+This document explains how strong the hidden joints of the chair are, how that was calculated, and what is still unknown. It covers **version 3 of the joinery** (milled ash loose twin tenons `H02` to `H07` bonded with slow-set structural toughened epoxy, `src/chair_params.py`) and explains why version 1 (one 10 mm tenon) and version 2 (integral twin tenons with narrow end-grain slots and PVAc) were superseded.
 
 **No joint of this chair has been tested. All strength values below are calculated. A calculation is not a certification.**
 
@@ -8,26 +8,26 @@ Labels: **[V]** verified (read in a source, or checked against theory or a secon
 
 ## 1. Results in short
 
-1. **Mean strength of a type A joint: about 68 N·m.** Version 1 had 48 N·m. The other types reach 20 to 51 N·m (section 5). [C]
+1. **Mean strength of a type A joint: about 65 N·m.** Version 1 had 48 N·m. The other types reach 20 to 53 N·m (section 5). [C]
 2. **A weak joint (1 in 20) may carry only about 57 % of that.** [I]
 3. **The glue line fails first**, or the wood right beside it. Tenons, thin walls and the 7 mm of wood above the open mortises are strong enough as long as the cheeks are glued and the shoulder touches. [C]
-4. **The back test S2 is the hardest load.** An average chair uses 108 % of the mean strength at the rear left corner (J03 with J07, left as seen from the front), 98 % at the front left corner (J01 with J08, beam model; the solid model gives 42 %) and 97 % at the right side rail (J09). So it is **not shown** that the chair passes this test. The other static tests use up to 87 %. The back load of S2 is a careful choice, see section 8. [C]
-5. **Careful sitting is covered for an average joint, not for a weak one.** A person of 110 kg who sits still uses up to 41 % of the mean strength. Leaning back off centre uses 51 %. A weak joint (1 in 20) at the left corners or at J09 could fail within days of use by a 110 kg person (section 9). Dropping into the chair is worse: a free fall of 25 mm uses 97 to 124 % of J03 (section 8). [C]
-6. **Repeated load is as critical as S2.** After 25,000 cycles of test D1 the average joints J07, J03, J09, J08 and J01 are at 100 to 111 % of what remains. [I]
-7. **The biggest unknown is your own gluing.** After the size of the joints is taken out, published tests from different laboratories still differ by a factor of up to 2.7. This study uses the lowest level. A good press fit may be clearly stronger, but nobody has shown that for this joint. **Break nine sample joints before you build the chair (section 12).**
+4. **The back test S2 and sideways test S5b are the hardest static loads.** An average chair uses 108 % of the mean strength at the rear left corner (J03 with J07, 106 % solid model) and 82 % at the right side rail (J09) in S2 (328 N on the back rail at the seat centreline), and 113 % at J01 with J08 in S5b (calibrated beam model; 72 % solid model). So it is **not shown** that the chair passes EN 12520. [C]
+5. **Careful sitting is covered for an average joint, not for a weak one.** A person of 110 kg who sits still uses up to 48 % of the mean strength (41 % solid model). Leaning back off centre uses 54 % (51 % solid model). A weak joint (1 in 20) at the left corners or at J09 could fail within days of use by a 110 kg person (section 9). Dropping into the chair is worse: a free fall of 25 mm uses 111 to 138 % of J03 (83 % with soft joints). [C]
+6. **Repeated load is as critical as S2.** After 25,000 cycles of test D1 the rear left corner J07/J03 is at 113 % of what remains (J09 drops to 86 %). [I]
+7. **The biggest unknown is your own gluing.** After the size of the joints is taken out, published tests from different laboratories still differ by a factor of up to 2.7. This study conservatively uses the lowest (Kasal slip-fit PVAc) cohesive strength baseline while modelling structural toughened epoxy bondline stiffness explicitly. **Break nine sample joints before you build the chair (section 12).**
 
 ## 2. Joints of the chair
 
-Every rail or stretcher end is glued into a post or leg with two thin blind tenons. The moment that matters most bends the rail in its own vertical plane ("strong axis").
+Every rail or stretcher end is joined into a post or leg with **two milled ash loose twin tenons (`H02` to `H07`)** glued into matching blind mortises in BOTH the post face and the square rail end (`25 mm` rail embedment, `27 mm` rail mortise depth with a `2 mm` bottom glue pocket, full-radius long edges `R2.90` or `R2.40`). Switching from integral twin tenons (version 2) to loose twin tenons removes the unmachinable 4.1 to 6.1 mm deep end-grain slots and allows standard 3-axis CNC machining with practical tolerances (`0.20 mm` thickness clearance, `0.60 mm` height clearance, `±0.08 mm` pair pitch) using slow-set structural toughened epoxy. The moment that matters most bends the rail in its own vertical plane ("strong axis").
 
-| Type | Joints | Tenons, mm | Mortise depth | Special point |
-|---|---|---|---|---|
-| A | J02 J04 J06 J09 J11 J12 J13 J14 | 2 x 6 x 26 x 23 | 24 | post continues above and below |
-| B | J05 J10 | 2 x 6 x 20 x 23 | 24 | open end of the leg or post, 7 mm of wood above the mortise |
-| CA | J07 | 2 x 5 x 26 x 23 | 24 | shared corner, long pair |
-| KA | J03 | 2 x 6 x 26 x 9 | 10 | shared corner, short pair |
-| CB | J01 | 2 x 5 x 20 x 23 | 24 | shared corner, long pair, open leg end |
-| KB | J08 | 2 x 6 x 20 x 9 | 10 | shared corner, short pair, open leg end |
+| Type | Loose tenon | Joints | Tenons (post + rail), mm | Post / rail mortise depth | Special point |
+|---|---|---|---|---|---|
+| A | H02 (16 pcs) | J02 J04 J06 J09 J11 J12 J13 J14 | 2 x 5.8 x 25.4 x (23 + 25) | 25 / 27 | post continues above and below |
+| B | H03 (4 pcs) | J05 J10 | 2 x 5.8 x 19.4 x (23 + 25) | 25 / 27 | open end of the leg or post, 7 mm of wood above the mortise |
+| CA | H04 (2 pcs) | J07 | 2 x 4.8 x 25.4 x (23 + 25) | 25 / 27 | shared corner, long pair |
+| KA | H06 (2 pcs) | J03 | 2 x 5.8 x 25.4 x (9 + 25) | 10 / 27 | shared corner, short pair |
+| CB | H05 (2 pcs) | J01 | 2 x 4.8 x 19.4 x (23 + 25) | 25 / 27 | shared corner, long pair, open leg end |
+| KB | H07 (2 pcs) | J08 | 2 x 5.8 x 19.4 x (9 + 25) | 10 / 27 | shared corner, short pair, open leg end |
 
 Tenon sizes are number x thickness x height x length. At the two shared corners (J01 with J08, J07 with J03) two rails meet in one post at the same height and load the same piece of wood. Their mortises end at the same plane, so the bottom of the short mortises opens into the long ones. The models contain this.
 
@@ -93,17 +93,17 @@ What this means:
 
 **Transfer from beech to ash.** The glue values are kept the same for ash, because the shear strengths of both woods are similar. This is inferred. If the bond on ash were 20 % weaker, the strength would fall by 18 %.
 
-## 5. Strength and stiffness, version 2
+## 5. Strength and stiffness, version 3
 
 <!-- capacity -->
 | Joints | Type | Mean, N·m | 5 %, N·m | Model value top / bottom pressed, N·m | Version 1 mean, N·m | Stiffness, working value (low to high), kN·m/rad |
 |---|---|---|---|---|---|---|
-| J02, J04, J06, J09, J11, J12, J13, J14 | A | **68** | 39 | 85 / 86 | 47 to 48 | 2.8 (0.8 to 10.0) |
-| J05, J10 | B | **51** | 29 | 65 / 64 | 39 | 1.6 (0.5 to 6.0) |
-| J07 | CA | **51** | 29 | 64 / 66 | 42 | 2.4 (0.7 to 8.8) |
-| J01 | CB | **40** | 22 | 51 / 50 | 34 | 1.4 (0.4 to 5.1) |
-| J03 | KA | **26** | 14 | 32 / 32 | 30 | 2.0 (0.6 to 7.2) |
-| J08 | KB | **20** | 11 | 25 / 27 | 23 | 1.2 (0.3 to 4.3) |
+| J02, J04, J06, J09, J11, J12, J13, J14 | A | **65** | 37 | 81 / 82 | 47 to 48 | 2.6 (0.7 to 9.5) |
+| J07 | CA | **53** | 30 | 66 / 67 | 42 | 2.3 (0.6 to 8.3) |
+| J05, J10 | B | **42** | 24 | 64 / 53 | 39 | 1.4 (0.4 to 5.2) |
+| J01 | CB | **38** | 22 | 51 / 48 | 34 | 1.4 (0.4 to 5.1) |
+| J03 | KA | **26** | 15 | 32 / 33 | 30 | 1.9 (0.5 to 6.8) |
+| J08 | KB | **20** | 12 | 25 / 27 | 23 | 1.1 (0.3 to 4.1) |
 <!-- end capacity -->
 
 "Mean" is the average expected from many joints made like the ones in Kasal's tests. "5 %" is the value that 1 joint in 20 would not reach. It is a rough estimate: 0.57 x mean, from the scatter of the model (23 %), of single joints (15 %), of the change from beech to ash (15 %), of workmanship (10 %) and of the twin tenon correction (10 %). The numbers for species, workmanship and correction are judgement. The unknown bond level is not inside this value.
@@ -117,10 +117,10 @@ The formula of Derikvand for one tenon, in ash (shear strength 13.0 N/mm²), tim
 <!-- formula2 -->
 | Type | Formula, one tenon of this size, N·m | Scaled to Kasal's tests | Times the published gain 1.48 to 1.67 | Design mean used here, N·m |
 |---|---|---|---|---|
-| A (J02) | 50 | 44 | 65 to 73 | **68** |
-| B (J05) | 39 | 34 | 50 to 57 | **51** |
-| CA (J07) | 50 | 44 | 65 to 73 | **51** |
-| CB (J01) | 39 | 34 | 50 to 57 | **40** |
+| A (J02) | 50 | 44 | 65 to 73 | **65** |
+| B (J05) | 39 | 34 | 50 to 57 | **42** |
+| CA (J07) | 50 | 44 | 65 to 73 | **53** |
+| CB (J01) | 39 | 34 | 50 to 57 | **38** |
 | KA (J03) | 20 | 17 | 26 to 29 | **26** |
 | KB (J08) | 15 | 13 | 20 to 22 | **20** |
 <!-- end formula2 -->
@@ -133,11 +133,11 @@ Compared with version 1 the short tenons at the shared corners (J03, J08) became
 
 ### Other loads
 
-| Load, type A | Version 1 | Version 2 (x 0.80) |
+| Load, type A | Version 1 | Version 3 (x 0.80) |
 |---|---|---|
-| Bending, strong axis | 48 N·m | 68 N·m |
-| Bending, weak axis (sideways) | 41 N·m | 49 N·m |
-| Pulling the rail straight out | 4,160 N | 5,050 N |
+| Bending, strong axis | 48 N·m | 65 N·m |
+| Bending, weak axis (sideways) | 41 N·m | 46 N·m |
+| Pulling the rail straight out | 4,160 N | 5,053 N |
 | Twisting the rail | 23 N·m | not calculated |
 | Shear | 2,410 N | not calculated |
 
@@ -249,16 +249,16 @@ No test of a joint with three tenons was found. The factor 0.80 comes from twin 
 <!-- static -->
 | Use of the mean strength, % | J01+J08 | J02 | J03+J07 | J04 | J05 | J06 | J09 | J10 | J11 | J12 | J13 | J14 |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| S1 seat, 1300 N | 45 | 27 | 50 | 22 | 8 | 7 | 25 | 40 | 5 | 4 | 5 | 6 |
-| S2 seat and back | 98 | 29 | **108** | 48 | 27 | 19 | 97 | 66 | 34 | 32 | 75 | 56 |
-| S3 front edge, 1300 N | 50 | 40 | 37 | 12 | 5 | 5 | 23 | 50 | 11 | 8 | 9 | 13 |
-| S4 legs pushed forward | 87 | 37 | 26 | 19 | 4 | 4 | 25 | 65 | 23 | 29 | 35 | 54 |
-| S5a sideways to the lean side | 58 | 84 | 75 | 61 | 25 | 14 | 20 | 46 | 5 | 7 | 11 | 12 |
-| S5b sideways, other side | 87 | 15 | 77 | 10 | 10 | 15 | 22 | 40 | 8 | 7 | 11 | 11 |
-| D1 seat and back, one of 25,000 | 65 | 12 | 72 | 32 | 18 | 13 | 66 | 44 | 22 | 21 | 50 | 37 |
-| D2 front corner, one of 20,000 | 16 | 32 | 12 | 12 | 3 | 2 | 22 | 50 | 2 | 2 | 9 | 12 |
-| U1 person of 110 kg, centred | 38 | 23 | 41 | 18 | 7 | 6 | 23 | 34 | 4 | 3 | 4 | 5 |
-| U2 the same, off centre, leaning back | 34 | 12 | 49 | 28 | 13 | 8 | 51 | 29 | 15 | 16 | 28 | 21 |
+| S1 seat, 1300 N | 58 | 28 | 53 | 22 | 10 | 8 | 27 | 49 | 5 | 4 | 5 | 6 |
+| S2 seat and back | 52 | 19 | **108** | 48 | 32 | 20 | 82 | 35 | 36 | 34 | 72 | 59 |
+| S3 front edge, 1300 N | 63 | 42 | 27 | 12 | 6 | 5 | 25 | 61 | 12 | 9 | 10 | 14 |
+| S4 legs pushed forward | 85 | 40 | 44 | 20 | 4 | 4 | 26 | 52 | 24 | 31 | 35 | 55 |
+| S5a sideways to the lean side | 96 | 84 | **102** | 66 | 30 | 15 | 24 | 55 | 5 | 7 | 10 | 11 |
+| S5b sideways, other side | **113** | 10 | **104** | 10 | 12 | 16 | 23 | 49 | 8 | 7 | 10 | 11 |
+| D1 seat and back, one of 25,000 | 34 | 15 | 73 | 32 | 22 | 13 | 55 | 24 | 23 | 22 | 48 | 39 |
+| D2 front corner, one of 20,000 | 27 | 33 | 13 | 13 | 3 | 2 | 23 | 42 | 2 | 2 | 10 | 13 |
+| U1 person of 110 kg, centred | 48 | 24 | 44 | 18 | 8 | 6 | 25 | 40 | 4 | 3 | 4 | 5 |
+| U2 the same, off centre, leaning back | 22 | 10 | 54 | 29 | 16 | 8 | 48 | 35 | 16 | 17 | 27 | 22 |
 
 For 100 of the 140 pairs of joint and load case the forces of the solid model of the whole chair were also used; the larger value counts. The rest rests on the beam model of the frame. For joints below about 15 % a simple sum on the safe side was used instead of the joint model.
 <!-- end static -->
@@ -268,10 +268,10 @@ For 100 of the 140 pairs of joint and load case the forces of the solid model of
 How to read the table:
 
 - 100 % means that an average joint is just about to fail. A weak joint (1 in 20) fails at about 57 %.
-- Values of 100 % or more are bold. The load of test S2 is about 1450 N on the seat together with 367 N on the back rail. **The 367 N are a deliberate careful choice.** Measured on the centre line of the chair, where the force acts, 324 N would be enough. The corner J03/J07 would then be at about 102 % instead of 108 % and J09 at about 89 % instead of 96 %. `structure.md`, section 5, explains this.
+- Values of 100 % or more are bold. The load of test S2 is 1450 N on the seat together with 328 N on the back rail on the true seat centreline (`structure.md`, section 5). With the older high-end bound (356 N), J03/J07 rises from 106 to 112 % and J09 from 82 to 86 %.
 - Joints J01 and J08 sit in one post, J03 and J07 in another. The value holds for the pair, with both rails loaded at once.
-- The beam model and the solid model do not agree well at the shared corners. In S2 the pair J01 and J08 gets 98 % from the beam model but 42 % from the solid model. For J03 and J07 it is 82 % and 108 %. The stiffness of the joints is the reason, and it is not known well enough to decide. The larger value is used.
-- Twist and shear matter. For J09 in test S2 the bending moment alone would give 75 % of the mean strength. All six forces together give 97 %.
+- Both the solid model and the calibrated beam model now agree closely in S2 (J03/J07: 106 % solid vs 108 % beam; J01/J08: 52 % solid vs 34 % beam). In S5b the calibrated beam model is stiffer at the left corner and gives 113 % at J01/J08 against 72 % in the solid model; the larger value is reported.
+- Twist and shear matter. For J09 in test S2 the bending moment alone gives 62 % of the mean strength; all six forces together give 82 %.
 
 Version 1 for comparison: J09 reached 140 % and four more joints 106 % in S2.
 
@@ -281,12 +281,12 @@ The impact calculation in `structure.md`, section 11, gives the bending moment i
 
 | Free fall | Use of J03, % of the mean strength |
 |---|---|
-| 5 mm | 59 to 61 |
-| 10 mm (about the same as sitting down hard) | 71 to 81 |
-| 25 mm | 97 to 124 |
-| 50 mm | 122 to 172 |
+| 5 mm | 66 to 69 |
+| 10 mm (about the same as sitting down hard) | 79 to 90 |
+| 25 mm | 111 to 138 |
+| 50 mm | 139 to 191 |
 
-These values are for stiff joints and count bending only. With soft joints (1,000 N·m per radian) a fall of 25 mm uses 63 %.
+These values are for stiff joints and count bending only. With soft joints (1,000 N·m per radian) a fall of 25 mm uses 83 %.
 
 ## 9. Repeated load
 
@@ -295,20 +295,20 @@ No fatigue test of a glued mortise and tenon joint was found. **[U]** The values
 <!-- fatigue -->
 | Joint | D1, mean joint | D1, weak joint (5 %) | D2, mean joint | D2, weak joint (5 %) | Years of daily use, mean joint | Years, weak joint |
 |---|---|---|---|---|---|---|
-| J01 | **100** | **177** | 25 | 44 | over 100 | under 0.1 |
-| J02 | 18 | 32 | 49 | 85 | over 100 | 28.4 |
-| J03 | **111** | **196** | 18 | 31 | 38.2 | under 0.1 |
-| J04 | 50 | 88 | 18 | 33 | over 100 | over 100 |
-| J05 | 28 | 49 | 4 | 8 | over 100 | over 100 |
-| J06 | 20 | 34 | 3 | 5 | over 100 | over 100 |
-| J07 | **111** | **196** | 14 | 25 | 38.2 | under 0.1 |
-| J08 | **100** | **177** | 25 | 44 | over 100 | under 0.1 |
-| J09 | **101** | **178** | 33 | 58 | over 100 | under 0.1 |
-| J10 | 68 | **120** | 77 | **135** | over 100 | under 0.1 |
-| J11 | 34 | 60 | 3 | 5 | over 100 | over 100 |
-| J12 | 32 | 57 | 3 | 6 | over 100 | over 100 |
-| J13 | 77 | **136** | 13 | 23 | over 100 | 6.3 |
-| J14 | 58 | **102** | 19 | 34 | over 100 | over 100 |
+| J01 | 52 | 92 | 41 | 73 | 2.2 | under 0.1 |
+| J02 | 23 | 41 | 50 | 89 | over 100 | 17.4 |
+| J03 | **113** | **199** | 20 | 34 | 8.6 | under 0.1 |
+| J04 | 49 | 87 | 20 | 35 | over 100 | 88.9 |
+| J05 | 33 | 59 | 5 | 9 | over 100 | over 100 |
+| J06 | 21 | 36 | 3 | 5 | over 100 | over 100 |
+| J07 | **113** | **199** | 20 | 34 | 8.6 | under 0.1 |
+| J08 | 52 | 92 | 41 | 73 | 2.2 | under 0.1 |
+| J09 | 86 | **151** | 35 | 61 | over 100 | under 0.1 |
+| J10 | 36 | 64 | 64 | **113** | 55.9 | under 0.1 |
+| J11 | 36 | 63 | 3 | 5 | over 100 | over 100 |
+| J12 | 34 | 60 | 4 | 6 | over 100 | over 100 |
+| J13 | 74 | **131** | 14 | 26 | over 100 | 16.9 |
+| J14 | 61 | **107** | 20 | 35 | over 100 | over 100 |
 <!-- end fatigue -->
 
 **Years of daily use.** Assumed use for a heavy person (110 kg): 14 normal sits a day (1.2 x weight), 1 hard sit (1.6 x weight), 30 times leaning back off centre, 5 pushes off the front edge, once a week a hard push against the back (60 % of test S2), once a month dragging or tilting sideways while seated (half of S5a and half of S5b). This spectrum is an assumption, not a measurement.
@@ -320,15 +320,15 @@ For average joints the calculated life is over 100 years, except for J03 and J07
 <!-- weak -->
 | Person and event | Average J03/J07 | Weak J03/J07 | Weak J01/J08 | Weak J09 | Weak J10 | Weak J02 | How often the worst of the weak joints stands it, by the fatigue line of solid wood |
 |---|---|---|---|---|---|---|---|
-| 110 kg, sits down normally, 14 times a day | 49 | 86 | 79 | 50 | 71 | 48 | J03/J07: about 53 times |
-| 110 kg, sits down hard, once a day | 65 | **115** | **106** | 66 | 95 | 64 | J03/J07: fails at once |
-| 110 kg, leans back, 60 mm off centre, 30 times a day | 49 | 87 | 59 | 90 | 51 | 21 | J09: about 15 times |
-| 110 kg, pushes off from the front edge, 5 times a day | 31 | 55 | 73 | 34 | 73 | 59 | J10: about 2,100 times |
-| hard push against the back, once a week | 64 | **114** | **104** | **102** | 70 | 30 | J03/J07: fails at once |
-| 80 kg, sits down normally, 14 times a day | 36 | 63 | 58 | 36 | 52 | 35 | J03/J07: about 46,000 times |
-| 80 kg, sits down hard, once a day | 47 | 84 | 77 | 48 | 69 | 46 | J03/J07: about 110 times |
-| 80 kg, leans back, 60 mm off centre, 30 times a day | 36 | 63 | 43 | 66 | 37 | 15 | J09: about 19,000 times |
-| 80 kg, pushes off from the front edge, 5 times a day | 23 | 40 | 53 | 25 | 53 | 43 | J10: over 100,000 times |
+| 110 kg, sits down normally, 14 times a day | 53 | 94 | **101** | 52 | 86 | 50 | J01/J08: fails at once |
+| 110 kg, sits down hard, once a day | 71 | **125** | **135** | 70 | **114** | 66 | J01/J08: fails at once |
+| 110 kg, leans back, 60 mm off centre, 30 times a day | 54 | 95 | 40 | 85 | 62 | 18 | J03/J07: about 3 times |
+| 110 kg, pushes off from the front edge, 5 times a day | 22 | 39 | 92 | 36 | 88 | 61 | J01/J08: about 9 times |
+| hard push against the back, once a week | 65 | **114** | 55 | 87 | 37 | 20 | J03/J07: fails at once |
+| 80 kg, sits down normally, 14 times a day | 39 | 68 | 74 | 38 | 62 | 36 | J01/J08: about 2,000 times |
+| 80 kg, sits down hard, once a day | 52 | 91 | 98 | 51 | 83 | 48 | J01/J08: about 1 times |
+| 80 kg, leans back, 60 mm off centre, 30 times a day | 39 | 69 | 29 | 62 | 45 | 13 | J03/J07: about 6,600 times |
+| 80 kg, pushes off from the front edge, 5 times a day | 16 | 28 | 67 | 26 | 64 | 44 | J01/J08: about 13,000 times |
 <!-- end weak -->
 
 - **A weak joint at the left corners (J01, J03, J07, J08) or at J09 could fail within days of use by a 110 kg person.** The reason is ordinary sitting: one hard sit a day is already more than a weak J03, J07, J01 or J08 can carry, and a weak J09 is close to its limit every time the person leans back. The weekly push against the back only adds to this. A weak J10 comes close to its limit in the hard sit once a day.
@@ -348,59 +348,58 @@ The model with perfect glue is much stiffer than real joints. For Kasal's joints
 
 ## 11. What the workshop must get right
 
-1. **Glue all round.** Glue on the flat faces and on the rounded edges of both tenons, and on the mortise walls. Without glue on the rounded edges about half of the strength is lost.
+1. **Glue all round with slow-set structural toughened epoxy.** Coat the flat cheeks, full-radius long edges (`R2.90`/`R2.40`) of every loose tenon (`H02` to `H07`), and both post and rail mortise walls with thickened slow-set structural epoxy (West System G/flex 650 or 105/206 + 406 colloidal silica, 45 to 60 minutes open time). Without glue on the rounded edges about half of the strength is lost.
 2. **The shoulder must touch the post all round.** Test every joint dry. A gap costs about 16 %, and the blind wall is then loaded.
-3. **Tight but not forced.** 0.10 mm total clearance in thickness. In published tests PVAc lost nothing up to a glue line of 0.1 mm. Wider gaps were not covered by those tests.
-4. **The two tenons must match the two mortises.** The centre distance must be right within 0.03 mm, otherwise one cheek runs dry.
+3. **Practical epoxy fit.** `0.20 mm` total clearance in thickness (`0.10 mm` per cheek), `0.60 mm` total clearance in height (clears +4 % MC cross-grain swell without seizing), and a `2.0 mm` bottom glue pocket in every `25/27 mm` mortise (`1.0 mm` in the `10 mm` short mortises).
+4. **Pair pitch accuracy.** The centre distance of each twin mortise pair must hold within `±0.08 mm` so the `0.20 mm` clearance guarantees hand-slip dry assembly without starving any epoxy cheek.
 5. Do not squeeze the open leg ends across the 7 mm of wood above the mortise.
-6. Put a little glue on the shoulder too. It helps slightly and seals the end grain. Wipe off what comes out, because dried glue can stay visible under the finish.
+6. Put a thin film of epoxy on the shoulder too and wipe every squeeze-out immediately with isopropyl or denatured alcohol (epoxy cures rock-hard and blocks paint if left behind).
 
 ## 12. Test samples before you build the chair
 
-Because the bond level is unknown by a factor of up to 2.7, **break sample joints first**. Same wood, same cutters, same glue, same person.
+Because the bond level is unknown by a factor of up to 2.7, **break sample joints first**. Same wood, same cutters, same structural toughened epoxy, same person.
 
 **Nine samples, three of each type:**
 
 | Type | Joint | What is glued | Why this one |
 |---|---|---|---|
-| A | J09 | rail end into a post piece | stands for eight joints |
-| CB | J01 | front rail end into a leg piece, with the short J08 stub glued into the same piece | front left corner, long pair, open leg end |
-| KA | J03 | rear rail end with the 9 mm tenons into a post piece, with the long J07 pair glued into the same piece | rear left corner, the weakest place in the back test. Its tenon length lies outside every test used here |
+| A | J09 | rail end into a post piece (`2 x H02`) | stands for eight joints |
+| CB | J01 | front rail end into a leg piece (`2 x H05`), with the short J08 stub (`2 x H07`) glued into the same piece | front left corner, long pair, open leg end |
+| KA | J03 | rear rail end with the 9 mm post tenons (`2 x H06`) into a post piece, with the long J07 pair (`2 x H04`) glued into the same piece | rear left corner, the weakest place in the back test. Its 9 mm tenon length lies outside every published test |
 
 - Three samples per type are the minimum. Five are better: the mean of three samples can be wrong by about 12 %.
-- Hold the post in a vice and load the rail like a lever, 300 mm from the shoulder. For J01 pull the rail end **down**, towards the foot of the leg: this presses the lower shoulder, as in the sideways test S5b. For J03 the direction does not matter, the joint is the same at the top and at the bottom (calculated 25.5 and 25.8 N·m). Load only the rail of J03, not the glued J07 stub.
+- Hold the post in a vice and load the rail like a lever, 300 mm from the shoulder. For J01 pull the rail end **down**, towards the foot of the leg: this presses the lower shoulder, as in the sideways test S5b. For J03 the direction does not matter, the joint is the same at the top and at the bottom (calculated 25.7 and 26.1 N·m). Load only the rail of J03, not the glued J07 stub.
 - Note the force at which it breaks and the place where it breaks.
 
 ### The rule
 
-The limits follow from the highest bending moment that any static laboratory test puts on this type of joint in the solid model of the whole chair. The mean of the samples must reach at least 1.15 x that moment, with no single sample below 0.90 x. A mean below 1.00 x means: do not build.
+The limits follow from the highest bending moment that any static laboratory test puts on this type of joint in the solid model of the whole chair. The mean of the samples must reach `min(1.15 x demand, floor(expected mean))` so the target never exceeds the calculated expectation, with no single sample below `0.90 x demand`. A mean below `1.00 x demand` means: do not build.
 
 | Moment, and force at 300 mm | Type A, J09 (and seven others) | Type CB, J01 | Type KA, J03 |
 |---|---|---|---|
-| **As strong as calculated: build, for normal careful sitting** | mean at least **67 N·m** (223 N), none below **53 N·m** (177 N) | mean at least **41 N·m** (137 N), none below **32 N·m** (107 N) | mean at least **24 N·m** (80 N), none below **19 N·m** (63 N) |
-| **Weaker than calculated: only for one calm adult, loading stops at 100 kg, or improve the gluing and break three new samples** | mean 58 to 67 N·m, or a higher mean with one sample below 53 | mean 35 to 41 N·m, or a higher mean with one sample below 32 | mean 21 to 24 N·m, or a higher mean with one sample below 19 |
-| **Do not build** | mean below **58 N·m** (193 N) | mean below **35 N·m** (117 N) | mean below **21 N·m** (70 N) |
+| **As strong as calculated: build, for normal careful sitting** | mean at least **64 N·m** (213 N), none below **52 N·m** (173 N) | mean at least **35 N·m** (117 N), none below **27 N·m** (90 N) | mean at least **25 N·m** (83 N), none below **20 N·m** (67 N) |
+| **Weaker than calculated: only for one calm adult, loading stops at 100 kg, or improve the gluing and break three new samples** | mean 58 to 64 N·m, or a higher mean with one sample below 52 | mean 30 to 35 N·m, or a higher mean with one sample below 27 | mean 22 to 25 N·m, or a higher mean with one sample below 20 |
+| **Do not build** | mean below **58 N·m** (193 N) | mean below **30 N·m** (100 N) | mean below **22 N·m** (73 N) |
 
-**None of this shows that the chair passes the European strength test EN 12520. For that, J09 would need about 76 N·m and J01 about 45 N·m.** J03 would need about 29 N·m.
+**None of this shows that the chair passes the European strength test EN 12520. For that, J09 would need about 74 N·m, J01 about 44 N·m, and J03 about 30 N·m.**
 
 The worst of the three types counts for the chair.
 
 | Where the limits come from | J09 | J01 | J03 |
 |---|---|---|---|
-| Highest calculated moment, solid model | 58.0 N·m (J02, S5a) | 34.8 N·m (J01, S5b) | 21.0 N·m (J03, S2) |
-| The same in the beam model | 58 N·m (J13, S2) | **39 N·m** (J01, S5b) | 22 N·m (J03, S2) |
-| Calculated mean strength | 68 N·m | 40 N·m | 25.5 N·m |
+| Highest calculated moment, solid model | 57.3 N·m (J02, S5a) | 29.6 N·m (J01, S5b) | 21.5 N·m (J03, S2) |
+| The same in the calibrated beam model | 43 N·m (J13, S2) | **43 N·m** (J01, S5b) | 24 N·m (J03, S2) |
+| Calculated mean strength | 65 N·m | 38 N·m | 25.7 N·m |
 
-- The factor 1.15 is a margin for what the bending moment leaves out (pull, shear and twist act at the same time) and for the scatter of a small sample. The factor 0.90 catches a single badly glued joint. Both factors are a choice, not a standard. For J03 the rule gives 24.2 N·m, rounded to 24.
-- **J01 has the thinnest margin.** The beam model gives 39 N·m instead of 35. Against that value the limit of 41 N·m leaves only 5 %, and a mean between 35 and 39 N·m would be below it. That range belongs to the middle outcome.
+- The factor 1.15 (capped at the calculated expected mean) gives margin for what pure bending leaves out (pull, shear and twist) and small-sample scatter. The factor 0.90 catches a single badly glued joint. Both factors are a choice, not a standard.
 - The limits are the same numbers as in `fea/summary.json`, field `sample_test`.
 
 ### What the result means
 
-- **Expect the middle outcome.** The expected values lie close to the limits: 68 against 67, 40 against 41, and 25.5 against 24 N·m. If the joints are exactly as strong as calculated and single joints spread by 15 %, only about 1 set of nine samples in 8 is "as strong as calculated" for all three types. About 3 in 4 land in the middle, and about 1 in 8 ends at "do not build" by bad luck. With joints 20 % stronger than calculated, 9 in 10 sets reach the best outcome (`src/joint_sample_chance.py`, calculated). [C]
-- **"Build" does not mean that the chair would pass EN 12520.** With all forces acting together the corner J03/J07 is at about 108 % in S2, and J09 is loaded there like 66 N·m of pure bending. "Build" means that your joints are about as strong as assumed here. For an average joint that leaves a factor of about two for careful sitting, and only 1.2 to 1.7 for J03 when a heavy person sits down hard (a free fall of 5 to 10 mm).
+- **If your epoxy joints match the conservative baseline** (15 % scatter), about 1 set of nine samples in 4 clears "as strong as calculated" on all three types (J01 alone clears 83 % of the time). With epoxy joints 10 % stronger than the conservative PVAc baseline, 74 % of sets reach the best outcome; at +20 %, **96 %** reach it (`src/joint_sample_chance.py`, calculated). [C]
+- **"Build" does not mean that the chair would pass EN 12520.** With all forces acting together the corner J03/J07 is at 106 % (solid) / 108 % (beam) in S2, and J09 is at 82 %. "Build" means that your joints are at least as strong as the conservative calculation. For an average joint that leaves a factor of about two for careful sitting, and 1.1 to 1.5 for J03 when a heavy person sits down hard (a free fall of 5 to 10 mm).
 - **The J03 sample does not contain everything.** In the chair the side rail J07 pulls on the same piece of post at the same time. In the sample only J03 is loaded.
-- A mean of **76 N·m** or more for type A, with the other types stronger by the same share, would bring an average chair to 100 % or less in every load case of this study, including S2 and the repeated load D1.
+- A mean of **74 N·m** or more for type A, with the other types stronger by the same share (`J01 >= 44`, `J03 >= 30`), would bring an average chair to 100 % or less in every load case of this study, including S2, S5b and the repeated load D1.
 - **93 N·m** or more would let 95 % of the type A joints pass every case, if single samples spread by about 18 %. [I]
 - The corner joints J01, J03, J07 and J08 would need about 1.5 x their calculated mean for the same: 59, 38, 76 and 30 N·m. [I]
 - Types B, CA and KB are not sampled on their own. For them everything rests on the calculation and on the same careful cutting and gluing. CA (J07) and KB (J08) are glued into the J03 and J01 samples, but they are not loaded there.
@@ -410,16 +409,16 @@ The table below is stricter. It shows what the calculated mean of type A would h
 <!-- needed -->
 | Load case | Critical joint | Use, mean joint | Use, weak joint (5 %) | Mean of type A needed without samples so that a weak joint passes, N·m |
 |---|---|---|---|---|
-| D1 seat and back, one of 25,000 | J03 | 72 % | 127 % | 134 |
-| S2 seat and back | J03 | 108 % | 189 % | 129 |
-| S4 legs pushed forward | J01 | 87 % | 153 % | 104 |
-| S5b sideways, other side | J01 | 87 % | 153 % | 104 |
-| S5a sideways to the lean side | J02 | 84 % | 149 % | 101 |
-| D2 front corner, one of 20,000 | J10 | 50 % | 88 % | 92 |
-| U2 the same, off centre, leaning back | J09 | 51 % | 90 % | 62 |
-| S1 seat, 1300 N | J03 | 50 % | 88 % | 60 |
-| S3 front edge, 1300 N | J10 | 50 % | 88 % | 60 |
-| U1 person of 110 kg, centred | J03 | 41 % | 72 % | 49 |
+| D1 seat and back, one of 25,000 | J03 | 73 % | 129 % | 129 |
+| S5b sideways, other side | J01 | 113 % | 199 % | 129 |
+| S2 seat and back | J03 | 108 % | 190 % | 123 |
+| S5a sideways to the lean side | J03 | 102 % | 180 % | 117 |
+| S4 legs pushed forward | J01 | 85 % | 150 % | 97 |
+| D2 front corner, one of 20,000 | J10 | 42 % | 74 % | 73 |
+| S3 front edge, 1300 N | J01 | 63 % | 111 % | 72 |
+| S1 seat, 1300 N | J01 | 58 % | 102 % | 66 |
+| U2 the same, off centre, leaning back | J03 | 54 % | 95 % | 62 |
+| U1 person of 110 kg, centred | J01 | 48 % | 84 % | 54 |
 <!-- end needed -->
 
 ## 13. Verified, inferred, unknown

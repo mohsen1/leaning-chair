@@ -2,7 +2,7 @@
 
 [![A red chair that leans to the right, in a pink room](site/chair.jpg)](https://azimi.me/leaning-chair/)
 
-This repository holds what you need to build a chair in solid ash that leans ten degrees to one side and stands on four feet: drawings, CAD files, cutting tables, jigs, a guide with a 3D film for each of its twelve steps, and the calculations behind the joints.
+This repository holds what you need to build a chair in solid ash that leans ten degrees to one side and stands on four flat-cut feet: drawings, CAD files, cutting tables, jigs, a guide with a 3D film for each of its twelve steps, and the calculations behind the joints.
 
 The shape is the 9.5° Chair, designed by Rasmus Bækkel Fex and made by FRAMA. We reconstructed it from their published 3D file, data sheet and photographs. They have not made, approved or sponsored this project. If you want the chair and not the work, [buy the original](https://framacph.com/products/9-5deg-chair-black-ash).
 
@@ -14,16 +14,16 @@ The shape is the 9.5° Chair, designed by Rasmus Bækkel Fex and made by FRAMA. 
 
 **Nobody has built or tested it.** The strength is calculated, and the hardest single push in the European strength tests needs slightly more than the average joint is expected to hold. The guide therefore starts with nine sample joints that you glue and break. If they are too weak, do not glue the chair.
 
-**The joints are ours.** FRAMA does not publish how the corners are joined. We use hidden twin tenons, which leave the same closed lines on the outside.
+**The joints are ours.** FRAMA does not publish how the corners are joined. Version 3 uses milled ash loose twin tenons (`H02` to `H07`) glued into blind post and rail mortises with slow-set structural toughened epoxy, which leaves the same closed lines on the outside while keeping every cut machinable on a standard CNC router. All four feet are bevel-cut 10.0 degrees parallel to the floor so they bear flat (`30.5 x 30 mm`) and accept `25 x 25 mm` square felt pads.
 
 The chair is meant for one sitting person of up to 110 kg. It is not for children, for standing on, or for anyone who holds on to a chair to get up.
 
 ## Build one
 
 1. Choose the seat. FRAMA's 3D file shows a wedge and its photographs show an even board. Only part P12 differs, and [the guide](https://azimi.me/leaning-chair/guide/#seat) compares the two.
-2. Send [the order for the parts](https://azimi.me/leaning-chair/parts_order.zip) to a wood shop. The ZIP holds a three-page brief that shows every cut, the drawings and the CAD files for the parts, the sample joints and the jigs. The joints need an accuracy of about a tenth of a millimetre, so we assume CNC milling. If one shop should build and paint the whole chair, use [the shop brief](docs/manufacturing/shop_brief.pdf).
-3. Buy the tools, glue and paint. [The list](https://azimi.me/leaning-chair/guide/#need) names products for the US, Canada, the UK, the EU, Australia and New Zealand.
-4. Follow the guide. The work takes about two days plus painting, spread over five weeks because the wood, glue and paint need time.
+2. Send [the parts order pack](https://azimi.me/leaning-chair/parts_order.zip) to a CNC wood shop if you plan to glue and paint the chair yourself. The ZIP holds a brief showing every cut, the drawings, the CNC cutting tables, and the STEP files for all parts, loose tenons, sample joints, and plywood jigs. If one shop should mill, glue, test, and paint the whole chair, send [the turnkey order pack](https://azimi.me/leaning-chair/turnkey_order.zip) (or [the turnkey shop brief](https://azimi.me/leaning-chair/shop_brief.pdf)). Note that a custom one-off build in North America or Europe typically costs as much as or more than buying the FRAMA original once CNC setup, jigs, epoxy, and finishing supplies are counted; build it because you want the project, a custom finish, or a small batch.
+3. Buy the tools, slow-set structural toughened epoxy, and paint. [The list](https://azimi.me/leaning-chair/guide/#need) names products for the US, Canada, the UK, the EU, Australia and New Zealand.
+4. Follow the guide. The work takes about two days plus painting, spread over two to four weeks depending on the paint system you choose.
 
 To read the guide offline, download [`site/guide/index.html`](site/guide/index.html) and open it in a browser.
 

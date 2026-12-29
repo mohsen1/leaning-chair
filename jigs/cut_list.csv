@@ -1,14 +1,16 @@
 ﻿id,part,teil,qty,length_mm,width_mm,thickness_mm,material,shape,tolerance,purpose,dxf
-G01,Side frame board,Rahmenbrett,1,600.0,480.0,18.0,birch plywood,rectangle,edges straight within 0.2,flat base for both side frames; the back is the flat surface for the foot check,jigs/dxf/G01.dxf
-G02,Foot fence,Fußanschlag,1,480.0,40.0,18.0,birch plywood,rectangle,front edge straight within 0.1,all four foot ends push against it,jigs/dxf/G02.dxf
-G03,"Side fence, long",Seitenanschlag lang,1,200.0,40.0,18.0,birch plywood,rectangle,square to G02 within 0.1 over 355,sets the first leg square to the foot fence,jigs/dxf/G03.dxf
-G04,"Side fence, short",Seitenanschlag kurz,1,50.0,40.0,18.0,birch plywood,rectangle,in line with G03 within 0.1,as G03; the gaps leave room for the clamps,jigs/dxf/G04.dxf
-G05,Closing jig plate,"Schließlehre, Platte",2,400.0,280.0,18.0,birch plywood,see DXF,"step 65.24 ±0.10, span 339.8 0/-0.2, cut both plates as one stack",carries the feet at the right step and holds the clear span,jigs/dxf/G05.dxf
-G06,Closing jig spacer,"Schließlehre, Abstandhalter",2,352.0,120.0,18.0,birch plywood,rectangle,"both the same length within 0.1, ends square",joins the two plates to a stiff box,jigs/dxf/G06.dxf
-G07,Long caul,Zulage lang,2,440.0,110.0,18.0,birch plywood,rectangle,ISO 2768-c,spreads the clamps at seat level; one face with 3 mm cork,jigs/dxf/G07.dxf
-G08,Small caul,Zulage klein,6,80.0,30.0,18.0,birch plywood,rectangle,ISO 2768-c,one under each clamp jaw; one face with 3 mm cork,jigs/dxf/G08.dxf
-G09,Angle gauge,Winkellehre,1,105.0,300.0,18.0,birch plywood,see DXF,10.0° ±0.05° (0.25 over 300),checks the lean of the finished chair and the tilt of the saw blade,jigs/dxf/G09.dxf
-G10,Angle gauge foot,"Winkellehre, Fuß",1,105.0,60.0,18.0,birch plywood,rectangle,ISO 2768-c,"glued flush to the lower edge of G09, so that it stands by itself",jigs/dxf/G10.dxf
-G11,Twin dummy tenon for J01,Doppel-Dummyzapfen,1,48.0,30.0,30.0,"ash offcut 30 x 30, waxed","two tongues (4.7 x 19 x 23), centres 8.5 and 17.5 from the outer face, long edges chamfered",loose fit,"keeps glue out of the open mortises for P05 in P03 during stage 1; can be pulled under a clamp with at least 85 mm reach, not under a 60 mm clamp",
-G11,Twin dummy tenon for J03,Doppel-Dummyzapfen,1,34.0,30.0,30.0,"ash offcut 30 x 30, waxed","two tongues (5.7 x 25 x 9), centres 9 and 21 from the outer face, long edges chamfered",loose fit,"keeps glue out of the open mortises for P06 in P01 during stage 1; can be pulled under a clamp with at least 85 mm reach, not under a 60 mm clamp",
--,Cork sheet,Korkplatte,1,500,250,3.0,cork,cut to the cauls,,face of all cauls,
+G01,Side frame board,Rahmenbrett,1,600.0,490.0,18.0,birch plywood,rectangle,edges straight within 0.2; 6 mm dowel holes ±0.10,flat base for both side frames; back is flat surface for foot check,jigs/dxf/G01.dxf
+G02,Foot fence (double stack),"Fußanschlag (doppelt, 36 mm)",2,490.0,45.0,18.0,birch plywood,rectangle,front edge straight within 0.1; glue & pin 2 pcs to 36 mm height,stacked 36 mm tall so both left and right 10 deg bevelled feet register cleanly at X=0,jigs/dxf/G02.dxf
+G03,"Side fence, long",Seitenanschlag lang,1,200.0,45.0,18.0,birch plywood,rectangle,square to G02 within 0.1 over 355 (set by 6 mm dowels),sets first leg square to foot fence,jigs/dxf/G03.dxf
+G04,"Side fence, short",Seitenanschlag kurz,1,50.0,45.0,18.0,birch plywood,rectangle,in line with G03 within 0.1 (set by 6 mm dowels),as G03; gaps leave room for clamps and G08 cauls,jigs/dxf/G04.dxf
+G05,Closing jig plate,"Schließlehre, Platte",2,448.2,280.0,18.0,birch plywood,see DXF,"step 65.24 ±0.10, pockets 30.2 0/+0.2, 10.0° foot seats, cut as one stack",holds all four flat-cut feet in 10° pockets so they cannot move together or apart,jigs/dxf/G05.dxf
+G06,Closing jig spacer,"Schließlehre, Abstandhalter",2,352.0,120.0,18.0,birch plywood,rectangle,"both same length within 0.1, ends square",joins the two G05 plates into a rigid box,jigs/dxf/G06.dxf
+G07,Long caul,Zulage lang,2,440.0,110.0,18.0,birch plywood,rectangle,ISO 2768-c,"spreads front, rear and above-seat middle clamps at seat level; 3 mm cork face",jigs/dxf/G07.dxf
+G08,Small caul,Zulage klein,6,50.0,30.0,18.0,birch plywood,rectangle,ISO 2768-c,50 x 30 mm caul under clamp jaws (no overhang on P03/P04); 3 mm cork face,jigs/dxf/G08.dxf
+G09,Angle gauge (10.0°),"Winkellehre (10,0°)",1,105.0,300.0,18.0,birch plywood,see DXF,10.0° ±0.05° (0.25 over 300),"checks 10.0° chair lean, foot bevel and seat W tilt (seat E 10.9°: use digital gauge)",jigs/dxf/G09.dxf
+G10,Angle gauge foot,"Winkellehre, Fuß",1,105.0,60.0,18.0,birch plywood,rectangle,ISO 2768-c,glued flush to lower edge of G09 so it stands upright,jigs/dxf/G10.dxf
+G12,Post overhang support,Pfostenstütze,1,120.0,60.0,18.0,birch plywood,rectangle,same 18 mm thickness as G01,loose 18 mm support block under the 240 mm rear-post overhang during stage 1,jigs/dxf/G12.dxf
+G11,Non-waxed plug for J01,Blindstopfen (ohne Wachs),1,48.0,30.0,30.0,HDPE/Delrin or poly-taped ash (NO WAX),"two tongues (4.5 x 18.8 x 23), centres 8.5 and 17.5 from outer face, full-radius edges",loose fit (0.5 mm clearance),keeps epoxy out of open mortises for P05 in P03 during stage 1; zero wax contamination; pulls under ≥ 85 mm clamp,
+G11,Non-waxed plug for J03,Blindstopfen (ohne Wachs),1,34.0,30.0,30.0,HDPE/Delrin or poly-taped ash (NO WAX),"two tongues (5.5 x 24.8 x 9), centres 9 and 21 from outer face, full-radius edges",loose fit (0.5 mm clearance),keeps epoxy out of open mortises for P06 in P01 during stage 1; zero wax contamination; pulls under ≥ 85 mm clamp,
+-,Cork sheet,Korkplatte,1,500,250,3.0,cork,cut to cauls G07 and G08,,face of all cauls,
+-,Alignment dowels 6 x 35,Passdübel 6 x 35,6,35,6,6,beech dowel,round,snug in 6.0 mm holes,"aligns G02, G03 and G04 square to G01 without 3-4-5 measurement",

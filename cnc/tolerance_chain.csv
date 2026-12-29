@@ -1,9 +1,9 @@
 check,median_mm,p95_mm,worst_in_200000_mm,limit_mm,share_inside_limit_percent,how
-"Rocking of the fourth foot, frames glued in the jigs",0.089,0.251,0.513,0.3,98.2,"each foot sits on its jig stop: stop ±0.10, foot end cut ±0.05"
-"Same, joints pushed together without jigs",0.169,0.477,1.048,0.3,77.4,"position errors ±0.10 on mortise and tenon, plus 0.20 to 0.40 mm of play taken up at random"
-Left to right foot step,0.062,0.166,0.247,0.3,100.0,"nominal 65.24 mm along the legs; two jig shoulders ±0.10, seating ±0.05"
-Gap at one shoulder,0.032,0.07,0.098,0.1,100.0,"rail shoulder out of square by up to 0.05 over 30, post face out of flat by up to 0.03, the two rails of a side frame up to 0.10 different in length"
+"Rocking of the fourth foot, frames glued in the jigs",0.089,0.251,0.513,0.3,98.2,"each flat foot sits in its jig pocket: stop ±0.10, foot bevel seating ±0.05"
+"Same, joints pushed together without jigs",0.285,0.8,1.597,0.3,52.3,"position errors ±0.10 on post and rail mortises, plus 0.60 mm loose-tenon height play taken up at random"
+Left to right foot step,0.062,0.166,0.247,0.2,98.9,"nominal 65.24 mm along the legs; two jig shoulders ±0.10, seating ±0.05"
+Gap at one shoulder,0.032,0.07,0.098,0.1,100.0,"rail end out of square by up to 0.05 over 30, post face out of flat by up to 0.03, rail length spread 0.10"
 Rail length mismatch inside one glue-up,0.05,0.086,0.1,0.1,100.0,three rails cut against the same stop
-"Clearance of each tenon in thickness, total",0.1,0.134,0.15,0.15,100.0,target 0.05 to 0.15; smallest value 0.050
-Twin tenons: missing room when the centre distance is off,0.0,0.0,0.0,0.0,100.0,"centre distance ±0.03 on the mortises and ±0.03 on the tenons, against the mean clearance of the two tenons; 0 = both slide in. All limits at their worst together: 0.01 mm"
-Thickest glue line on one flat cheek,0.066,0.084,0.103,0.15,100.0,pair of tenons centred in the pair of mortises; wood glue wants less than 0.15
+"Clearance of each loose tenon in thickness, total",0.22,0.275,0.3,0.35,100.0,target 0.10 to 0.35 for structural toughened epoxy; smallest value 0.140
+Loose twin tenons: missing room when post vs rail centre distance is off,0.0,0.0,0.0,0.0,100.0,"centre distance ±0.08 on post mortises and ±0.08 on rail mortises, against mean clearance 0.20 mm; 0 = both tenons slide in smoothly"
+Thickest epoxy bondline on one flat cheek,0.144,0.187,0.225,0.35,100.0,pair centred in mortises; toughened structural epoxy stays at full strength up to 0.50 mm

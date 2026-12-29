@@ -5,7 +5,7 @@ import numpy as np, chair_params as cp, global_run as gr
 from global_fe import Chair, bmat
 from global_mesh import COR
 OUT = os.path.join(gr.ROOT, 'fea', 'viewer'); CASES = ['U1', 'S1', 'S2', 'S4', 'S5a', 'S5b']
-TXT = dict(U1='A 110 kg person sits in the middle of the seat. Vertical load only.', S1='EN 1728 seat static test: 1300 N on the seat.', S2='EN 1728 seat and back static test: 1450 N on the seat, 367 N backwards on the back rail, stops behind the rear feet.',
+TXT = dict(U1='A 110 kg person sits in the middle of the seat. Vertical load only.', S1='EN 1728 seat static test: 1300 N on the seat.', S2=f'EN 1728 seat and back static test: 1450 N on the seat, {gr._FB_S2} N backwards on the back rail at the seat centreline, stops behind the rear feet.',
            S4='EN 1728 leg forward test: 400 N forwards at the rear seat rail, 1000 N on the seat, stops in front of the front feet.', S5a='EN 1728 leg sideways test towards the lean side: 300 N sideways, 1000 N on the seat, stops beside the lean-side feet.', S5b='EN 1728 leg sideways test away from the lean side: 300 N sideways, 1000 N on the seat, stops beside the other feet.')
 b64 = lambda a: base64.b64encode(np.ascontiguousarray(a).tobytes()).decode()
 def skin(c):
@@ -13,7 +13,7 @@ def skin(c):
     m = c.m; Q, E = [], []
     for k in range(6): Q.append(m.conn[:, m.FACE[k][:4]]); E.append(np.arange(len(m.conn)))
     fid = np.repeat(np.arange(6), len(m.conn)); Q, E = np.vstack(Q), np.concatenate(E); key = np.sort(Q, 1); _, inv, cnt = np.unique(key, axis=0, return_inverse=True, return_counts=True); keep = cnt[inv.ravel()] == 1; Q, E, fid = Q[keep], E[keep], fid[keep]
-    X = m.X[Q].mean(1); ok = np.zeros(len(Q), bool); body = m.elb[E]
+    X = m.X[Q].mean(1); Xw = c.Xw[Q].mean(1); ok = np.zeros(len(Q), bool); body = m.elb[E]
     for b, k in m.nb.items():
         s = body == k
         if b[0] == 'D': continue
@@ -23,6 +23,8 @@ def skin(c):
         for i in range(3):
             if i == ax and ax != 1: continue
             on |= (abs(X[:, i]-bx[i][0]) < .01) | (abs(X[:, i]-bx[i][1]) < .01)
+        if ax == 1 and cp.FLAT_FEET:
+            on |= abs(Xw[:, 1]) < 0.05
         ok |= s & on & inside
     return Q[ok], body[ok], fid[ok], E[ok]
 def node_stress(c):

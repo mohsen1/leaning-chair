@@ -16,11 +16,17 @@ def compression_side(case, j):
 def capacity():
     """estimated mean bending strength per case and joint (N.m), table per joint, source. 'low' / 'up' = which shoulder of the rail end is pressed ('up' is the + direction in fea/joint_capacity.json)"""
     d = json.load(open(ROOT+'/fea/joint_capacity.json')); tab = {j: dict(low=float(d[gf.JID[j]]['M_mean_minus_Nm']), up=float(d[gf.JID[j]]['M_mean_plus_Nm'])) for j in JT}
-    return {c: np.array([tab[j][compression_side(c, j)] for j in JT]) for c in CASES}, tab, 'fea/joint_capacity.json (twin tenons, calibrated joint model x 0.80, not tested)'
+    return {c: np.array([tab[j][compression_side(c, j)] for j in JT]) for c in CASES}, tab, 'fea/joint_capacity.json (Version 3 loose twin tenons + structural epoxy, conservative Kasal baseline x 0.80, not tested)'
 V0 = calib(); KBF = np.array([V0['kb_'+j] for j in JT]); GM = np.exp(np.log(KBF[:6]).mean()); CAP, CAPTAB, CAPSRC = capacity()
+_CJ_MW = json.load(open(ROOT+'/fea/joint/calibration.json'))['sd']['model_within']
+# Harmonize joint strength uncertainty with SD2 in joint_report.py: sqrt(model_within^2 + 0.15^2 + 0.15^2 + 0.10^2 + 0.10^2)
+# so total per-joint log-SD = hypot(cap_sd, cj_sd=0.10) matches SD2 exactly.
+_SD2 = float(np.sqrt(_CJ_MW**2 + 0.15**2 + 0.15**2 + 0.10**2 + 0.10**2))
+_CAP_SD = float(np.sqrt(max(_SD2**2 - 0.10**2, 0.01)))
 VAR = {   # name: (median, type, spread, text)
  'E': (13000., 'logn', .16, 'E along the grain, N/mm2, CoV 16 %'), 'rho': (690., 'norm', .10, 'density, kg/m3, CoV 10 %'), 'sec': (30., 'abs', .10, 'member section, mm, s.d. 0.1'),
- 'kj': (3.4e6, 'logn', .74, 'joint rotational stiffness, N.mm/rad, 90 % range 1.0e6 to 11.5e6: range of published tests on single tenons times 1.4, the gain of the twin tenons in the joint model'), 'theta': (10., 'abs', .15, 'lean angle, deg, s.d. 0.15'), 'dx': (0., 'abs', 10., 'load position sideways, mm, s.d. 10 (test), 30 (daily use)'), 'dz': (0., 'abs', 10., 'load position front to back, mm, s.d. 10'), 'cap': (1., 'logn', .20, 'joint strength relative to its mean, CoV 20 %')}
+ 'kj': (3.4e6, 'logn', .74, 'joint rotational stiffness, N.mm/rad, 90 % range 1.0e6 to 11.5e6: range of published tests on single tenons times 1.4, the gain of the twin tenons in the joint model'), 'theta': (10., 'abs', .15, 'lean angle, deg, s.d. 0.15'), 'dx': (0., 'abs', 10., 'load position sideways, mm, s.d. 10 (test), 30 (daily use)'), 'dz': (0., 'abs', 10., 'load position front to back, mm, s.d. 10'),
+ 'cap': (1., 'logn', round(_CAP_SD, 4), f'chair-wide joint strength relative to its mean, log-SD {_CAP_SD:.3f} (combined with per-joint 0.10 -> total SD2 = {_SD2:.3f}, matching 5th-percentile factor in joint_report.py)')}
 def springs(kj, jf=None): f = kj/GM; jf = np.ones(14) if jf is None else jf; b = dict(f3.K); s = min(1., f**.5); b['kax'] = b['ksh'] = max(V0['kax_ksh'], 2e4*s); b['kt'] = V0['kt']*s; return gf.kset({j: KBF[i]*f*jf[i] for i, j in enumerate(JT)}, V0['kw_all']*f, b), V0['seat_rot']*s
 def one(p, cases=CASES, detail=False):
     k, sf = springs(p['kj'], p.get('jf')); out = {}
@@ -66,13 +72,15 @@ def tolerance():
         gl = np.sqrt(g**2)*0+g+rng.normal(0, sl, (N, 4))@np.array([1, -1, -1, 1]); res[nm] = dict(rock_gap_p50=float(np.percentile(abs(gl), 50)), rock_gap_p95=float(np.percentile(abs(gl), 95)), without_leg_error_p95=float(np.percentile(abs(g), 95)), lean_sd_deg=float(le.std()))
     out['rocking'] = res
     fr, r, sf_ = gf.case('U1', k=k, q=.7271, seat_fix=sf); out['foot_loads_80kg'] = gf.feet(fr, r)
-    # seat swelling against front and rear rail
-    fr = base(); fr.bc = det(fr.post); 
+    # seat swelling against front and rear rail: tilted seat P12 overlaps P05/P06 only on the left ~100 mm (e in [15, 114], t <= 0.35), clearing above the rails on the right
+    d0 = cp.derived(); w_ov = float((cp.H_LEG - d0['seat_left'][0]) / np.tan(np.radians(cp.THETA)))
+    t_lim = min(1.0, w_ov / cp.SPAN + 0.05)
+    fr = base(); fr.bc = det(fr.post)
     for q, s in (('P05', 1), ('P06', -1)):
-        nd = [v for t, v in fr.jn[q].items()]; 
+        nd = [v for t, v in fr.jn[q].items() if t <= t_lim] or list(fr.jn[q].values())
         for v in nd: fr.load(v, [0, 0, s*1000/len(nd), 0, 0, 0])
-    fr.solve(); open_ = np.mean([fr.u[v*6+2] for v in fr.jn['P05'].values()])-np.mean([fr.u[v*6+2] for v in fr.jn['P06'].values()]); M = gf.moments(fr.spring_forces()); kf = 1000/open_; o = dict(frame_stiffness_N_per_mm=float(kf), total_gap_mm=2*cp.SEAT_GAP)
-    dp = cp.SPAN-2*cp.SEAT_GAP; ks = 820.*340*30/dp; o['seat_stiffness_N_per_mm'] = float(ks)                 # flat sawn: tangential direction runs front to back
+    fr.solve(); open_ = np.mean([fr.u[v*6+2] for t, v in fr.jn['P05'].items() if t <= t_lim])-np.mean([fr.u[v*6+2] for t, v in fr.jn['P06'].items() if t <= t_lim]); M = gf.moments(fr.spring_forces()); kf = 1000/open_; o = dict(frame_stiffness_N_per_mm=float(kf), total_gap_mm=2*cp.SEAT_GAP, overlap_width_mm=round(w_ov, 1), design_mc_max_percent=cp.MC_MAX)
+    dp = cp.SPAN-2*cp.SEAT_GAP; ks = 820.*w_ov*30/dp; o['seat_stiffness_N_per_mm'] = float(ks)                 # flat sawn: tangential direction runs front to back, bearing on the left overlap width w_ov
     for nm, b in (('flat sawn (chosen), 0.38 % per 1 % moisture', cp.K_T),):
         f = dp*b/(1/kf+1/ks); o[nm] = dict(MC_at_which_gap_closes=cp.SEAT_MC+2*cp.SEAT_GAP/(dp*b), MC_rise_to_close_gap=2*cp.SEAT_GAP/(dp*b), force_per_extra_percent_N=float(f), worst_joint_moment_per_extra_percent_Nm=float(f/1000*max(M.values())), worst_joint=max(M, key=M.get))
     out['seat_gap'] = o; return out
@@ -106,7 +114,7 @@ if __name__ == '__main__':
     P = sample(n); W = ROOT+'/fea/global/work/mc.npz'
     if 'reuse' in sys.argv and os.path.exists(W) and len(np.load(W)['cap']) == n: Z = np.load(W); M, U, S = ({c: Z[f'{q}_{c}'] for c in CASES} for q in 'MUS'); print('moments taken from the last Monte Carlo run')
     else:
-        with Pool(2) as pool: R = pool.map(one, P, chunksize=20)
+        with Pool(4) as pool: R = pool.map(one, P, chunksize=20)
         M = {c: np.array([r[c][0] for r in R]) for c in CASES}; U = {c: np.array([r[c][1] for r in R]) for c in CASES}; S = {c: np.array([r[c][2] for r in R]) for c in CASES}
     rel = np.array([p['cap'] for p in P])[:, None]*np.array([p['cj'] for p in P]); cap = {c: CAP[c][None]*rel for c in CASES}; out = dict(n=n, capacity_source=CAPSRC, capacity_table=CAPTAB, capacity_by_case={c: dict(zip(JT, CAP[c].round(2).tolist())) for c in CASES}, variables={k: dict(median=v[0], spread=v[2], text=v[3]) for k, v in VAR.items()}, cases={}, nominal={c: dict(M=dict(zip(JT, v[0])), sway=v[1], stress=v[2]) for c, v in base.items()})
     for c in CASES:

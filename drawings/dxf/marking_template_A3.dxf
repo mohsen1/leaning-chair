@@ -489,7 +489,7 @@ $SKPOLY
   9
 $TDCREATE
  40
-2461404.5219675926
+2461405.025763889
   9
 $TDUCREATE
  40
@@ -497,7 +497,7 @@ $TDUCREATE
   9
 $TDUPDATE
  40
-2461404.5219675926
+2461405.025763889
   9
 $TDUUPDATE
  40
@@ -929,11 +929,11 @@ $PSTYLEMODE
   9
 $FINGERPRINTGUID
   2
-{AC52B86E-5B09-483C-82DE-F8E5F811C914}
+{5CA471B7-A2DF-4129-8AF8-21B68D5D24D9}
   9
 $VERSIONGUID
   2
-{C223DE82-55A1-45A3-BEC8-B85875D9DB2C}
+{561857FA-17A9-4094-A685-7BA5F57AD45A}
   9
 $EXTNAMES
 290
@@ -1323,9 +1323,9 @@ ISM
   0
 CLASS
   1
-ACDBPLACEHOLDER
+LAYOUT
   2
-AcDbPlaceHolder
+AcDbLayout
   3
 ObjectDBX Classes
  90
@@ -1339,9 +1339,9 @@ ObjectDBX Classes
   0
 CLASS
   1
-LAYOUT
+ACDBPLACEHOLDER
   2
-AcDbLayout
+AcDbPlaceHolder
   3
 ObjectDBX Classes
  90
@@ -5541,9 +5541,9 @@ AcDbText
  30
 0.0
  40
-5.0
+4.6
   1
-9.5° chair   1:1 marking template   print at 100 %, no scaling
+9.5° chair   1:1 marking template (Version 3: loose twin tenons + flat-cut feet)   print at 100 %, no scaling
   7
 OpenSans
  11
@@ -5573,9 +5573,9 @@ AcDbText
  30
 0.0
  40
-2.6
+2.5
   1
-Check both 100 mm bars with a steel rule before use. Paper moves with humidity: use the template to mark and to check, the numbers in the CNC table are the reference.
+Check both 100 mm bars with a steel rule before use. Paper moves with humidity: use the template to mark and check; CNC tables are the reference.
   7
 OpenSans
  11
@@ -6285,7 +6285,7 @@ AcDbText
  40
 3.0
   1
-P12 seat, version W, the wedge, front view, true profile (cut one from card or 3 mm MDF and lay it on both edges)
+P12 seat, version W, the wedge, front view, true profile (cut card template to check bevels)
   7
 OpenSans
  11
@@ -6511,7 +6511,7 @@ AcDbText
  40
 2.8
   1
-Seat end faces and side rails P08, P09: loose tenon slots. Upper edge = top arris. Strip length 340 = side rail between the shoulders. The seat is shorter.
+Seat end faces and side rails P08, P09: loose tenon slots. Upper edge = top arris. Strip length 340 = rail length.
   7
 OpenSans
  11
@@ -6599,7 +6599,7 @@ AcDbText
  40
 2.4
   1
-only reference for the seat
+only reference for seat
   7
 OpenSans
  11
@@ -6663,23 +6663,23 @@ AcDbPolyline
  70
 1
  10
-70.0
+69.15
  20
-183.0
+182.85
  10
-90.0
+90.85
  20
-183.0
+182.85
  42
 1.0
  10
-90.0
+90.85
  20
-191.0
+191.15
  10
-70.0
+69.15
  20
-191.0
+191.15
  42
 1.0
   0
@@ -6725,9 +6725,9 @@ AcDbText
  30
 0.0
  40
-2.4
+2.3
   1
-rail slot longer (dashed), dry
+rail slot 30 x 8.3 (dashed), dry
   7
 OpenSans
  72
@@ -6795,7 +6795,7 @@ AcDbText
  30
 0.0
  40
-2.4
+2.3
   1
 glued both sides
   7
@@ -6863,23 +6863,23 @@ AcDbPolyline
  70
 1
  10
-300.0
+299.15
  20
-183.0
+182.85
  10
-320.0
+320.85
  20
-183.0
+182.85
  42
 1.0
  10
-320.0
+320.85
  20
-191.0
+191.15
  10
-300.0
+299.15
  20
-191.0
+191.15
  42
 1.0
   0
@@ -6925,9 +6925,9 @@ AcDbText
  30
 0.0
  40
-2.4
+2.3
   1
-rail slot longer (dashed), dry
+rail slot 30 x 8.3 (dashed), dry
   7
 OpenSans
  72
@@ -6983,9 +6983,9 @@ AcDbText
  30
 0.0
  40
-2.8
+2.7
   1
-Seat: align on the middle of the seat depth, not on an edge. The seat is cut to the moisture table (sheet C95-14), so its edges do not reach the ends of this strip.
+Seat: align on MIDDLE of seat depth. Cut bare wood to the 14 % MC table (sheet C95-14). Leave seat ends completely bare before assembly.
   7
 OpenSans
  11
@@ -7275,7 +7275,7 @@ AcDbText
  40
 2.4
   1
-along the leg
+along leg
   7
 OpenSans
  72
@@ -7309,7 +7309,7 @@ AcDbText
  40
 2.2
   1
-centres 8.5 / 17.5 from the outer face
+centres 8.5 / 17.5 from outer
   7
 OpenSans
  72
@@ -7343,7 +7343,7 @@ AcDbText
  40
 2.3
   1
-P01 M3 J07, 24 deep
+P01 M3 J07, 25 deep
   7
 OpenSans
  72
@@ -7671,7 +7671,7 @@ AcDbText
  40
 2.4
   1
-along the leg
+along leg
   7
 OpenSans
  72
@@ -7705,7 +7705,7 @@ AcDbText
  40
 2.2
   1
-centres 9 / 21 from the outer face
+centres 9 / 21 from outer
   7
 OpenSans
  72
@@ -7739,7 +7739,7 @@ AcDbText
  40
 2.3
   1
-P01 M4 J11, 24 deep
+P01 M4 J11, 25 deep
   7
 OpenSans
  72
@@ -7807,7 +7807,7 @@ AcDbText
  40
 2.3
   1
-P02 M1 J04, 24 deep
+P02 M1 J04, 25 deep
   7
 OpenSans
  72
@@ -7841,7 +7841,7 @@ AcDbText
  40
 2.3
   1
-P02 M2 J06, 24 deep
+P02 M2 J06, 25 deep
   7
 OpenSans
  72
@@ -7875,7 +7875,7 @@ AcDbText
  40
 2.3
   1
-P02 M3 J09, 24 deep
+P02 M3 J09, 25 deep
   7
 OpenSans
  72
@@ -7909,7 +7909,7 @@ AcDbText
  40
 2.3
   1
-P02 M4 J13, 24 deep
+P02 M4 J13, 25 deep
   7
 OpenSans
  72
@@ -7943,7 +7943,7 @@ AcDbText
  40
 2.3
   1
-P03 M3 J12, 24 deep
+P03 M3 J12, 25 deep
   7
 OpenSans
  72
@@ -7977,7 +7977,7 @@ AcDbText
  40
 2.3
   1
-P04 M1 J02, 24 deep
+P04 M1 J02, 25 deep
   7
 OpenSans
  72
@@ -8011,7 +8011,7 @@ AcDbText
  40
 2.3
   1
-P04 M3 J14, 24 deep
+P04 M3 J14, 25 deep
   7
 OpenSans
  72
@@ -8313,7 +8313,7 @@ AcDbText
  40
 2.2
   1
-centres 8.5 / 17.5 from the outer face
+centres 8.5 / 17.5 from outer
   7
 OpenSans
  72
@@ -8347,7 +8347,7 @@ AcDbText
  40
 2.3
   1
-P03 M1 J01, 24 deep
+P03 M1 J01, 25 deep
   7
 OpenSans
  72
@@ -8685,7 +8685,7 @@ AcDbText
  40
 2.2
   1
-centres 9 / 21 from the outer face
+centres 9 / 21 from outer
   7
 OpenSans
  72
@@ -8719,7 +8719,7 @@ AcDbText
  40
 2.3
   1
-P01 M2 J05, 24 deep
+P01 M2 J05, 25 deep
   7
 OpenSans
  72
@@ -8787,7 +8787,7 @@ AcDbText
  40
 2.3
   1
-P04 M2 J10, 24 deep
+P04 M2 J10, 25 deep
   7
 OpenSans
  72
@@ -8821,7 +8821,7 @@ AcDbText
  40
 2.8
   1
-Mortise faces on legs and posts, seen from outside, top end of the leg up. Every joint has two mortises. Dashed: rail edges.
+Post mortise faces (seen from outside, top up). Every joint uses 2 milled ash loose tenons (H02..H07).
   7
 OpenSans
  11
@@ -8873,7 +8873,7 @@ LWPOLYLINE
 100
 AcDbEntity
   8
-TENON
+MORTISE
 100
 AcDbPolyline
  90
@@ -8881,23 +8881,23 @@ AcDbPolyline
  70
 1
  10
-297.95
+298.0
  20
-117.05
+117.0
  10
-297.95
+298.0
  20
-136.95
+137.0
  42
 1.0
  10
-292.05
+292.0
  20
-136.95
+137.0
  10
-292.05
+292.0
  20
-117.05
+117.0
  42
 1.0
   0
@@ -8909,7 +8909,7 @@ LWPOLYLINE
 100
 AcDbEntity
   8
-TENON
+MORTISE
 100
 AcDbPolyline
  90
@@ -8917,23 +8917,23 @@ AcDbPolyline
  70
 1
  10
-309.95
+310.0
  20
-117.05
+117.0
  10
-309.95
+310.0
  20
-136.95
+137.0
  42
 1.0
  10
-304.05
+304.0
  20
-136.95
+137.0
  10
-304.05
+304.0
  20
-117.05
+117.0
  42
 1.0
   0
@@ -8957,7 +8957,7 @@ AcDbText
  40
 2.8
   1
-2 x (25.8 x 5.9)
+2 x (26 x 6)
   7
 OpenSans
  72
@@ -8991,7 +8991,7 @@ AcDbText
  40
 2.3
   1
-P05 T1, P06 T1, P06 T2
+P05 R1, P06 R1, P06 R2
   7
 OpenSans
  72
@@ -9025,7 +9025,7 @@ AcDbText
  40
 2.3
   1
-P07 T2, P09 T1, P10 T1
+P07 R2, P09 R1, P10 R1
   7
 OpenSans
  72
@@ -9059,7 +9059,7 @@ AcDbText
  40
 2.3
   1
-P10 T2, P11 T1, P11 T2
+P10 R2, P11 R1, P11 R2
   7
 OpenSans
  72
@@ -9113,7 +9113,7 @@ LWPOLYLINE
 100
 AcDbEntity
   8
-TENON
+MORTISE
 100
 AcDbPolyline
  90
@@ -9121,23 +9121,23 @@ AcDbPolyline
  70
 1
  10
-357.95
+358.0
  20
-116.55
+116.5
  10
-357.95
+358.0
  20
-137.45
+137.5
  42
 1.0
  10
-353.05
+353.0
  20
-137.45
+137.5
  10
-353.05
+353.0
  20
-116.55
+116.5
  42
 1.0
   0
@@ -9149,7 +9149,7 @@ LWPOLYLINE
 100
 AcDbEntity
   8
-TENON
+MORTISE
 100
 AcDbPolyline
  90
@@ -9157,23 +9157,23 @@ AcDbPolyline
  70
 1
  10
-348.95
+349.0
  20
-116.55
+116.5
  10
-348.95
+349.0
  20
-137.45
+137.5
  42
 1.0
  10
-344.05
+344.0
  20
-137.45
+137.5
  10
-344.05
+344.0
  20
-116.55
+116.5
  42
 1.0
   0
@@ -9197,7 +9197,7 @@ AcDbText
  40
 2.8
   1
-2 x (25.8 x 4.9)
+2 x (26 x 5)
   7
 OpenSans
  72
@@ -9267,7 +9267,7 @@ AcDbText
  40
 2.3
   1
-P08 T2
+P08 R2
   7
 OpenSans
  72
@@ -9321,7 +9321,7 @@ LWPOLYLINE
 100
 AcDbEntity
   8
-TENON
+MORTISE
 100
 AcDbPolyline
  90
@@ -9329,23 +9329,23 @@ AcDbPolyline
  70
 1
  10
-297.95
+298.0
  20
-60.05
+60.0
  10
-297.95
+298.0
  20
-73.95
+74.0
  42
 1.0
  10
-292.05
+292.0
  20
-73.95
+74.0
  10
-292.05
+292.0
  20
-60.05
+60.0
  42
 1.0
   0
@@ -9357,7 +9357,7 @@ LWPOLYLINE
 100
 AcDbEntity
   8
-TENON
+MORTISE
 100
 AcDbPolyline
  90
@@ -9365,23 +9365,23 @@ AcDbPolyline
  70
 1
  10
-309.95
+310.0
  20
-60.05
+60.0
  10
-309.95
+310.0
  20
-73.95
+74.0
  42
 1.0
  10
-304.05
+304.0
  20
-73.95
+74.0
  10
-304.05
+304.0
  20
-60.05
+60.0
  42
 1.0
   0
@@ -9405,7 +9405,7 @@ AcDbText
  40
 2.8
   1
-2 x (19.8 x 5.9)
+2 x (20 x 6)
   7
 OpenSans
  72
@@ -9439,7 +9439,7 @@ AcDbText
  40
 2.3
   1
-P07 T1, P08 T1, P09 T2
+P07 R1, P08 R1, P09 R2
   7
 OpenSans
  72
@@ -9493,7 +9493,7 @@ LWPOLYLINE
 100
 AcDbEntity
   8
-TENON
+MORTISE
 100
 AcDbPolyline
  90
@@ -9501,23 +9501,23 @@ AcDbPolyline
  70
 1
  10
-357.95
+358.0
  20
-59.55
+59.5
  10
-357.95
+358.0
  20
-74.45
+74.5
  42
 1.0
  10
-353.05
+353.0
  20
-74.45
+74.5
  10
-353.05
+353.0
  20
-59.55
+59.5
  42
 1.0
   0
@@ -9529,7 +9529,7 @@ LWPOLYLINE
 100
 AcDbEntity
   8
-TENON
+MORTISE
 100
 AcDbPolyline
  90
@@ -9537,23 +9537,23 @@ AcDbPolyline
  70
 1
  10
-348.95
+349.0
  20
-59.55
+59.5
  10
-348.95
+349.0
  20
-74.45
+74.5
  42
 1.0
  10
-344.05
+344.0
  20
-74.45
+74.5
  10
-344.05
+344.0
  20
-59.55
+59.5
  42
 1.0
   0
@@ -9577,7 +9577,7 @@ AcDbText
  40
 2.8
   1
-2 x (19.8 x 4.9)
+2 x (20 x 5)
   7
 OpenSans
  72
@@ -9647,7 +9647,7 @@ AcDbText
  40
 2.3
   1
-P05 T2
+P05 R2
   7
 OpenSans
  72
@@ -9681,7 +9681,7 @@ AcDbText
  40
 2.8
   1
-Tenon ends of the rails, top face up
+Rail end mortises (27 deep), top up
   7
 OpenSans
  11
@@ -9739,13 +9739,13 @@ AcDbText
  10
 395.0
  20
-78.0
+76.0
  30
 0.0
  40
-3.0
+2.8
   1
-lean 10.0°
+lean & foot 10.0°
  50
 90.0
   7
@@ -9753,7 +9753,7 @@ OpenSans
  11
 395.0
  21
-78.0
+76.0
  31
 0.0
 100
@@ -10919,7 +10919,7 @@ DictionaryVariables
 280
 0
   1
-1.4.5 @ 2026-12-29T12:31:38.406099+00:00
+1.4.5 @ 2026-12-29T23:37:06.518255+00:00
   0
 VISUALSTYLE
   5
@@ -11631,7 +11631,7 @@ DictionaryVariables
 280
 0
   1
-1.4.5 @ 2026-12-29T12:31:38.430937+00:00
+1.4.5 @ 2026-12-29T23:37:06.533247+00:00
   0
 ENDSEC
   0

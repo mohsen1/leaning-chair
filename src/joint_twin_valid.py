@@ -38,7 +38,7 @@ if __name__ == '__main__':
         Js[kind] = joint(kind, L)
         print(kind, L, Js[kind].info, round(time.time()-t0), 's', flush=True)
     for lab, k in (('our chair level', 1.), ('level of these factory joints', f)):
-        p = {**base, 'S': base['S']*k, 'Gf': base['Gf']*k*k, 'MOR': 1e9, 'pcap': 13. if k > 1 else base['pcap']}
+        p = {**base, 'S': base['S']*k, 'Gf': base['Gf']*k*k, 'MOR': 105.0, 'pcap': 13. if k > 1 else base['pcap']}
         r = {}
         for kind, J in Js.items():
             q = J.lv(0, Mt=-m*sh, Vy=-m/1e3*c45/d, N=-m/1e3*c45/d)

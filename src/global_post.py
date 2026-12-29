@@ -13,9 +13,27 @@ def net_props(post, f):
             if j['post'] == post and m[1][0] <= f <= m[1][1]: on &= ~((E > m[0][0]) & (E < m[0][1]) & (Z > m[2][0]) & (Z < m[2][1]))
     A = on.sum()*q*q; ec, zc = E[on].mean(), Z[on].mean(); return A, ec, zc, ((E[on]-ec)**2).sum()*q*q, ((Z[on]-zc)**2).sum()*q*q, ((E[on]-ec)*(Z[on]-zc)).sum()*q*q, E[on], Z[on]
 def bend(p, N, Me, Mz, c0):
-    """extreme stress from axial force N at the gross centroid c0 and moments (N.m) about e and z, unsymmetrical bending"""
-    A, ec, zc, Izz, Iee, Iez, E, Z = p; Me, Mz = Me*1000+N*(c0[1]-zc)*0, Mz*1000; D = Iee*Izz-Iez**2; x, y = E-ec, Z-zc          # sigma = N/A + a*x + b*y with int sigma*y = Me, int sigma*x = -Mz
+    """extreme stress from axial force N at the gross centroid c0 and moments (N.m) about e and z, unsymmetrical bending.
+    Includes exact axial-force eccentricity N*(c0 - c_net) about the net section centroid."""
+    A, ec, zc, Izz, Iee, Iez, E, Z = p; Me, Mz = Me*1000 + N*(c0[1]-zc), Mz*1000 - N*(c0[0]-ec); D = Iee*Izz-Iez**2; x, y = E-ec, Z-zc
     a = (-Mz*Iee-Me*Iez)/D; b = (Me*Izz+Mz*Iez)/D; s = N/A+a*x+b*y; return float(np.abs(s).max())
+def seat_domino_check(c):
+    """Explicit check of the 6 seat Dominos (D1..D6) and the 5.9 mm ash lip above/below the 8 mm seat slots."""
+    m = c.m; out = {}
+    for d in cp.dominos(c.theta):
+        did = d['id']; sel = (m.elb == m.nb[did])
+        if not sel.any(): continue
+        # Vertical shear force transferred through the Domino into the side rail (from Domino internal forces on rail face)
+        f = c.fint(sel); nd = np.unique(m.conn[sel])
+        e_face = d['e_face']; at_face = nd[abs(m.X[nd, 0] - e_face) < 1e-6]
+        F_dom = f[at_face].sum(0)
+        # Nominal bearing on 5.9 mm ash seat lip (depth 25 mm, width 22 mm -> lip shear plane 2*25*5.9 = 295 mm2, bearing 25*22 = 550 mm2)
+        V_vert = float(abs(F_dom[1]))
+        tau_lip = V_vert / (2.0 * cp.DOM_SEAT * 5.9)      # shear stress on two 5.9 mm lip planes (ash fv ~ 12.5 MPa mean, 9 MPa p05)
+        sig_bear = V_vert / (cp.DOM_SEAT * cp.DOM_W)       # bearing pressure on seat slot wall (fc90 ~ 8.0 MPa)
+        out[did] = dict(rail=d['rail'], glued=bool(d['glued']), F_N=F_dom.round(1).tolist(), V_vert_N=round(V_vert, 1),
+                        lip_shear_MPa=round(tau_lip, 2), slot_bearing_MPa=round(sig_bear, 2), lip_shear_use_p05=round(tau_lip/9.0, 3))
+    return out
 def seat_link(c):
     """force and moment that each side rail applies to the seat, about the shoulder point of the seat-level rails (e = 15 or 355, f = 430, z = 0), frame axes"""
     m = c.m; f = c.fint((m.elb == m.nb['P12'])); f -= c.F.reshape(-1, 3)*np.isin(np.arange(len(m.X)), np.unique(m.conn[m.elb == m.nb['P12']]))[:, None]; nd = np.unique(m.conn[m.elb == m.nb['P12']]); out = {}
@@ -35,7 +53,7 @@ if __name__ == '__main__':
     for k in KEYS:
         p = os.path.join(gr.WK, f'u_h{h:g}_{k}.npz')
         if not os.path.exists(p): continue
-        c.u = np.load(p)['u'].astype(float); c.F, _ = gr.loads(c, k); r = dict(seat=seat_link(c), net={}); 
+        c.u = np.load(p)['u'].astype(float); c.F, _ = gr.loads(c, k); r = dict(seat=seat_link(c), seat_dominos=seat_domino_check(c), net={}); 
         for post in ('P01', 'P02', 'P03', 'P04'):
             best = (0,)
             for j in cp.joints():

@@ -20,20 +20,29 @@ def solve_contact(fr,stops):
     raise RuntimeError('contact did not converge')
 def case(name,theta=None,**kw):
     fr=f3.chair(theta,**kw); fr.gnd={}; L=lambda P,x=XS,z=A_Z: f3.seat_load(fr,P,x,z); jn=fr.jn
-    rail_y=cp.to_world((185,785,-185),theta)[1]; seat_y=440.; zf='P03','P04'; zb='P01','P02'; notip=1.0
+    d=cp.derived(theta); t=np.radians(d['theta_deg']); xs=(cp.to_world((15,d['seat_left'][1],0),theta)[0]+cp.to_world((355,d['seat_right'][1],0),theta)[0])/2
+    seat_y=(cp.to_world((15,d['seat_left'][1],0),theta)[1]+cp.to_world((355,d['seat_right'][1],0),theta)[1])/2
+    ec_mid=(xs-d['A'][0]-785.*np.sin(t))/np.cos(t); ec_top=(xs-d['A'][0]-800.*np.sin(t))/np.cos(t)
+    rail_y=cp.to_world((ec_mid,785.,-185.),theta)[1]; top=cp.to_world((ec_top,800.,-185.),theta)[1]; zf='P03','P04'; zb='P01','P02'
+    def H_back(F):
+        s_frac=float(np.clip((ec_mid-15.)/cp.SPAN,0.,1.)); pts=sorted(jn['P07'].items())
+        for (t0,n0),(t1,n1) in zip(pts[:-1],pts[1:]):
+            if t0-1e-9<=s_frac<=t1+1e-9:
+                w1=(s_frac-t0)/(t1-t0); w0=1.-w1; fr.load(n0,[w0*v for v in F]+[0,0,0]); fr.load(n1,[w1*v for v in F]+[0,0,0]); return
+        fr.load(jn['P07'][.5],list(F)+[0,0,0])
     if name=='S1 seat static 1300':  L(1300); st=[]
-    elif name=='S2 seat+back static':  # moment about the seat kept constant (EN 1728 6.4): point is 100 mm below top of back
-        top=cp.to_world((15,800,-185),theta)[1]; F=450*(top-100-seat_y)/(rail_y-seat_y); fr.Fb=F; L(1300+150); fr.load(jn['P07'][.5],[0,0,-F,0,0,0]); st=[(p,2) for p in zb]
+    elif name=='S2 seat+back static':  # moment about the seat kept constant (EN 1728 6.4) at true seat centreline X=xs
+        F=450*(top-100-seat_y)/(rail_y-seat_y); fr.Fb=F; L(1300+150); H_back([0,0,-F]); st=[(p,2) for p in zb]
     elif name=='S3 front edge 1300': L(1300,z=100); st=[]
     elif name=='S3b front corner 800 (lean side)': L(800,x=XS+100 if 0 else 210-100-0,z=100); st=[]
     elif name=='S4 leg forward 400+1000': L(1000); fr.load(jn['P06'][.5],[0,0,400,0,0,0]); st=[(p,2) for p in zf]
     elif name=='S5a sideways 300 to lean +1000': L(1000,x=-200+150); fr.load(jn['P08'][.5],[300,0,0,0,0,0]); st=[('P02',0),('P04',0)]
     elif name=='S5b sideways 300 away +1000': L(1000,x=210-150); fr.load(jn['P09'][.5],[-300,0,0,0,0,0]); st=[('P01',0),('P03',0)]
     elif name=='D1 durability 1000+300':
-        top=cp.to_world((15,800,-185),theta)[1]; F=300*(top-100-seat_y)/(rail_y-seat_y); L(1000); fr.load(jn['P07'][.5],[0,0,-F,0,0,0]); st=[(p,2) for p in zb]
+        F=300*(top-100-seat_y)/(rail_y-seat_y); L(1000); H_back([0,0,-F]); st=[(p,2) for p in zb]
     elif name=='D2 durability front corner 800 (lean side)': L(800,x=110,z=100); st=[]
     elif name=='U1 seated 110 kg centred': L(1079,z=5); st=[]
-    elif name=='U2 seated 110 kg, 60 mm to lean side, leaning back': L(1079*.85,x=XS+60,z=-20); fr.load(jn['P07'][.5],[0,0,-140,0,0,0]); st=[(p,2) for p in zb]
+    elif name=='U2 seated 110 kg, 60 mm to lean side, leaning back': L(1079*.85,x=XS+60,z=-20); H_back([0,0,-140]); st=[(p,2) for p in zb]
     fr,r,act=solve_contact(fr,st); sf=fr.spring_forces(); return fr,r,sf
 CASES=['S1 seat static 1300','S2 seat+back static','S3 front edge 1300','S4 leg forward 400+1000','S5a sideways 300 to lean +1000','S5b sideways 300 away +1000','D1 durability 1000+300','D2 durability front corner 800 (lean side)','U1 seated 110 kg centred','U2 seated 110 kg, 60 mm to lean side, leaning back']
 JT=['P05L','P05R','P06L','P06R','P07L','P07R','P08r','P08f','P09r','P09f','P10r','P10f','P11r','P11f']

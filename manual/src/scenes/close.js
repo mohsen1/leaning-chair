@@ -3,15 +3,15 @@ import { tap, blows, stood, behind, turnover, clamps, cauls, cloth, glue, brushi
 const L = E.linear, RED = 0xd22a1e, TAPS = [[430, 185], [430, -185], [785, -185]], LJ = ['J01', 'J03', 'J05'], RJ = ['J02', 'J04', 'J06'], OPEN = 16;      // OPEN: how far the feet still stand above the steps before they are tapped down
 export default {
   beats: [
-    { d: 2.5, li: 0, cap: 'Left ends first: glue in the mortises for the three rails', cam: [-20, 46, 1060, [205, 115, 20]] },
-    { d: 2.8, li: 0, cap: 'And in the middle slot, and on 70 mm of the seat’s side edge', cam: [-66, 38, 760, [70, 225, 0]] },
+    { d: 2.5, li: 0, cap: 'Left ends first: coat the rail mortises with slow-set structural epoxy', cam: [-20, 46, 1060, [205, 115, 20]] },
+    { d: 2.8, li: 0, cap: 'Epoxy the middle slot and 70 mm on the bare seat end (zero glue on outer slots)', cam: [-66, 38, 760, [70, 225, 0]] },
     { d: 2.5, li: 0, cap: 'Put in the three rails, their tenons glued too, and the seat', cam: [-34, 24, 1800, [50, 325, 0]] },
     { d: 2.5, li: 1, cap: 'Then the right ends: mortises and middle slot of the right frame', cam: [-16, 55, 1050, [25, 25, -705]] },
     { d: 2.5, li: 1, cap: 'The rail ends, and 70 mm of the seat’s other side edge', cam: [-26, 32, 1180, [185, 430, 0]] },
     { d: 3.8, li: 1, cap: 'Turn the right frame over, lower it and tap it closed', cam: [-30, 18, 2150, [40, 385, -20]] },
     { d: 2.5, li: 2, cap: 'Stand the chair in the closing jig, seen from behind here', cam: [-26, 13, 2850, [0, 570, 0]] },
     { d: 2.5, li: 2, cap: 'Tap the feet down until all four sit on the steps', cam: [-24, 13, 1800, [0, 370, 20]] },
-    { d: 2.5, li: 3, cap: 'Cards into both seat gaps, then four clamps, the one in the middle light', cam: [-34, 20, 2150, [-40, 545, 0]] },
+    { d: 2.5, li: 3, cap: 'Cards into both seat gaps, then four 600 mm clamps (middle clamp OVER the seat)', cam: [-34, 20, 2150, [-40, 545, 0]] },
     { d: 2.5, li: 4, cap: 'Both gaps must match your table. Then take the cards out again', cam: [-14, 32, 1120, [-15, 560, 0]] },
     { d: 2.9, li: 5, cap: 'Measure both diagonals of the back at once, then wipe off the glue', cam: [-8, 13, 1480, [0, 690, 185]] },
     { d: 2.5, li: 5, cap: 'Leave the chair in the jig overnight', cam: [24, 14, 2450, [0, 480, 0]] },

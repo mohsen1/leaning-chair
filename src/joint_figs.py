@@ -33,7 +33,7 @@ def util():
         M=np.array([[100*float(next(r[k] for r in R if r['case'].split()[0]==c and r['joint']==j)) for j in J] for c in cases]); ax.imshow(M,cmap=SEQ,vmin=0,vmax=150,aspect='auto'); ax.grid(False); ax.set_xticks(range(len(J)),J); ax.set_yticks(range(len(cases)),[NM[c] for c in cases]); ax.set_title(ti); ax.tick_params(length=0); [s.set_visible(False) for s in ax.spines.values()]
         for i in range(M.shape[0]):
             for j in range(M.shape[1]): ax.text(j,i,f'{M[i,j]:.0f}',ha='center',va='center',fontsize=8,color='white' if M[i,j]>88 else INK,fontweight='bold' if M[i,j]>=100 else 'normal')
-    fig.text(.02,.055,'Version 2 (twin tenons). Bold: 100 % or more. Bond as in the slip-fit tests of Kasal. J01 with J08 and J03 with J07 share a post: same value.',fontsize=8,color=INK2); fig.savefig(DOC/'fig_joint_utilisation.png'); plt.close(fig)
+    fig.text(.02,.055,'Version 3 (milled ash loose twin tenons, structural epoxy). Bold: 100 % or more. Bond as in Kasal slip-fit baseline. J01+J08 and J03+J07 share a post: same value.',fontsize=8,color=INK2); fig.savefig(DOC/'fig_joint_utilisation.png'); plt.close(fig)
 def curve():
     D=json.load(open(OUT/'curves.json')); fig,ax=plt.subplots(figsize=(6.6,3.9)); xm=0
     for i,(k,v) in enumerate(D.items()): x=np.array(v['rot'])*1e3; y=np.array(v['M']); n=int(np.argmax(y)); xm=max(xm,x[n]); ax.plot(np.r_[0,x[:n+1]],np.r_[0,y[:n+1]],color=C[i],lw=2,label=k); ax.plot(x[n],y[n],'o',color=C[i],ms=8,mec='white')

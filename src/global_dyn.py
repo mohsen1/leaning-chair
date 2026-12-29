@@ -1,7 +1,7 @@
 """Natural frequencies of the empty chair from the solid model, and racking / torsion stiffness from the stiffness cases of global_run.py.
 usage: global_dyn.py [h] ; writes fea/global/dynamics.json"""
 import os, sys, json; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import numpy as np, scipy.sparse as sp, scipy.sparse.linalg as sla, pypardiso, global_run as gr
+import numpy as np, scipy.sparse as sp, scipy.sparse.linalg as sla, sparse_solve, global_run as gr
 from global_fe import Chair, RHO
 def modes(c, support, shoulders, n=8):
     """support: 'free' (hanging on a soft cord) or 'standing' (feet held at the contact edge in all directions); shoulders closed (tight, no slip apart) or open"""
@@ -9,7 +9,7 @@ def modes(c, support, shoulders, n=8):
     if support == 'standing':
         for f in c.foot.values():
             for i in range(3): np.add.at(d, 3*f['edge']+i, 5e4*f['w'])
-    M = np.repeat(c.nv*RHO, 3); K = c.Ku+sp.triu(B.T@sp.diags(k)@B)+sp.diags(d); sh = (2*np.pi*(5. if support == 'standing' else 8.))**2*(0 if support == 'standing' else -1); A = (K-sp.diags(M*sh)).tocsr(); A.sort_indices(); ps = pypardiso.PyPardisoSolver(mtype=2); ps.factorize(A)
+    M = np.repeat(c.nv*RHO, 3); K = c.Ku+sp.triu(B.T@sp.diags(k)@B)+sp.diags(d); sh = (2*np.pi*(5. if support == 'standing' else 8.))**2*(0 if support == 'standing' else -1); A = (K-sp.diags(M*sh)).tocsr(); A.sort_indices(); ps = sparse_solve.Solver(mtype=2); ps.factorize(A)
     Kf = K+sp.triu(K, 1).T; op = sla.LinearOperator((c.n, c.n), matvec=lambda b: ps.solve(A, b)); w, V = sla.eigsh(Kf, k=n+(6 if support == 'free' else 0), M=sp.diags(M).tocsc(), sigma=sh, OPinv=op, which='LM'); ps.free_memory(everything=True)
     f = np.sqrt(np.maximum(w, 0))/2/np.pi; o = np.argsort(f); f, V = f[o], V[:, o]
     if support == 'free': rb, f, V = f[:6], f[6:], V[:, 6:]; print('   rigid body frequencies (should be near 0)', rb.round(3))

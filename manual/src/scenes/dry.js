@@ -15,11 +15,11 @@ const raise = (k, b, A, B, p) => { const X = V([1, 0, 0]), q = (ax, d) => new TH
 
 export default {
   beats: [
-    { d: 3.6, li: 0, cap: 'Measure first. This tenon is 5.90 mm thick', cam: [-60, 24, 400, [-121, 34, -92]] },
-    { d: 3.4, li: 0, cap: 'Its mortise is 6.00 mm wide, so there is 0.10 mm of play', cam: [-54, 27, 430, [-121, 32, -124]] },
-    { d: 3.6, li: 1, cap: 'Push the pair in by hand and pull it out again. No force', cam: [-44, 34, 560, [-112, 18, -92]] },
-    { d: 3.6, li: 2, cap: 'Too tight: sand the flat sides a little and evenly, never the shoulder', cam: [-58, 25, 350, [-121, 18, -56]] },
-    { d: 3.6, li: 3, cap: 'More than 0.15 mm of play: glue on a strip of ash veneer and trim it', cam: [-52, 33, 350, [-121, 20, -56]] },
+    { d: 3.6, li: 0, cap: 'Check epoxy fit: loose tenon is 5.80 mm thick (H02/H03)', cam: [-60, 24, 400, [-121, 34, -92]] },
+    { d: 3.4, li: 0, cap: 'Mortise is 6.00 mm wide: 0.20 mm nominal play (0.14 to 0.30 mm)', cam: [-54, 27, 430, [-121, 32, -124]] },
+    { d: 3.6, li: 1, cap: 'Push each loose tenon pair in by hand with zero force (0.10 feeler slips, 0.35 blocked)', cam: [-44, 34, 560, [-112, 18, -92]] },
+    { d: 3.6, li: 2, cap: 'Too tight: sand the flat cheeks evenly, never the rail shoulder', cam: [-58, 25, 350, [-121, 18, -56]] },
+    { d: 3.6, li: 3, cap: 'Over 0.35 mm play: toughened epoxy fills up to 0.50 mm, or shim with ash veneer', cam: [-52, 33, 350, [-121, 20, -56]] },
     { d: 5.0, li: 4, cap: 'Lay each side frame on the jig board, clamp it lightly and measure', cam: [-26, 38, 1880, [-22, 20, 0]] },
     { d: 5.0, li: 4, cap: 'Then try the whole chair', cam: [-26, 17, 2400, [0, 410, 0]] },
     { d: 3.6, cap: 'A 0.10 mm feeler gauge must not go in at any shoulder', cam: [38, 19, 480, [-158, 436, 226]] },
@@ -32,10 +32,10 @@ export default {
       k.pose(k.mixP(low, 'boardL', b(5, .06, .36), 34)); k.show(['P03', 'P10']); if (!sheet) k.off('P10', [0, 0, -open]);
       const y0 = 21, x0 = -127, c = k.make('fine', fine, b(0, .04, .16) * (1 - b(2, .1, .18))); c.quaternion.copy(UPRIGHT);
       const on = b(0, .2, .42), tight = b(0, .46, .66), off = b(1, .04, .26), into = b(1, .3, .5), wide = b(1, .54, .7), back = b(2, 0, .12);
-      const w = back > 0 ? 6 - back * .8 : off > 0 ? lerp(lerp(5.9, 9, b(1, .02, .1)), lerp(5.1, 6, wide), b(1, .16, .28)) : lerp(9, 5.9, tight);
+      const w = back > 0 ? 6 - back * .8 : off > 0 ? lerp(lerp(5.8, 9, b(1, .02, .1)), lerp(5.1, 6, wide), b(1, .16, .28)) : lerp(9, 5.8, tight);
       const z = T(OUT) - 24 * (1 - on) - 24 * off - 21 * into + 21 * back; c.gap(w); c.position.set(x0, y0 + 46 * (1 - b(0, .06, .22)) + 60 * b(2, .06, .18), z);
       if (tight > 0 && b(1) <= .04) k.readout(`${w.toFixed(2)} mm`); else if (b(1) > 0 && wide > 0 && b(2) <= 0) k.readout(`${w.toFixed(2)} mm`);
-      k.label('t', 'tenon 5.90', [-121, 40, T(OUT) + 48], b(1, .1, .22) * (1 - b(2, .08, .18))); k.label('m', 'mortise 6.00', [-186, 46, -186], b(1, .7, .82) * (1 - b(2, .08, .18))); k.label('thin', 'J01 and J07: 4.90 in 5.00', [-222, 0, -134], b(1, .78, .9) * (1 - b(2, .04, .14)), 'soft');
+      k.label('t', 'loose tenon 5.80', [-121, 40, T(OUT) + 48], b(1, .1, .22) * (1 - b(2, .08, .18))); k.label('m', 'mortise 6.00', [-186, 46, -186], b(1, .7, .82) * (1 - b(2, .08, .18))); k.label('thin', 'J01 and J07: 4.80 in 5.00', [-222, 0, -134], b(1, .78, .9) * (1 - b(2, .04, .14)), 'soft');
       /* in and out by hand */
       k.arrow('in', [-98, 38, open - 110], [-98, 38, open - 168], b(2, .06, .16) * (1 - b(2, .46, .54))); k.arrow('out', [-98, 38, -150 + open], [-98, 38, -70 + open], b(2, .6, .68) * (1 - b(2, .9, 1)));
       k.label('easy', 'light resistance is good', [-121, 62, -150], b(2, .46, .54) * (1 - b(2, .7, .78)), 'good');

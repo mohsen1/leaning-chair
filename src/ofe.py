@@ -1,6 +1,6 @@
 """Orthotropic linear solid FE with 10-node tets, MKL PARDISO, node-pair unilateral contact (active set). N, mm, MPa.
 Independent of CalculiX; cross-checked against it in verify_fe.py."""
-import numpy as np, scipy.sparse as sp, pypardiso
+import numpy as np, scipy.sparse as sp, sparse_solve
 GP=np.array([[.5854101966,.1381966011,.1381966011],[.1381966011,.5854101966,.1381966011],[.1381966011,.1381966011,.5854101966],[.1381966011]*3]); GW=1/24
 def cmat(m):
     S=np.zeros((6,6)); S[0,0],S[1,1],S[2,2]=1/m['EL'],1/m['ER'],1/m['ET']; S[0,1]=S[1,0]=-m['nLR']/m['EL']; S[0,2]=S[2,0]=-m['nLT']/m['EL']; S[1,2]=S[2,1]=-m['nRT']/m['ER']
@@ -41,7 +41,7 @@ class Model:
             K=K0
             if act is not None and act.any():
                 a,b,v,w=na[act],nb[act],nv[act],ar[act]*kc; m=len(a); r=np.repeat(np.arange(m),6); c=np.stack([a*3,a*3+1,a*3+2,b*3,b*3+1,b*3+2],1).ravel(); d=np.hstack([-v,v]).ravel(); G=sp.csr_matrix((d,(r,c)),shape=(m,s.n)); K=K0+G.T@sp.diags(w)@G
-            A=sp.triu(K[free][:,free],format='csr'); ps=pypardiso.PyPardisoSolver(mtype=-2 if springs is None else -2); u=np.zeros(s.n); u[free]=ps.solve(A,F[free]); ps.free_memory(everything=True)
+            A=sp.triu(K[free][:,free],format='csr'); ps=sparse_solve.Solver(mtype=-2); u=np.zeros(s.n); u[free]=ps.solve(A,F[free]); ps.free_memory(everything=True)
             if act is None: break
             gap=np.einsum('ij,ij->i',u.reshape(-1,3)[nb]-u.reshape(-1,3)[na],nv); new=gap<0
             if verbose: print('  contact it',it,act.sum(),'->',new.sum())

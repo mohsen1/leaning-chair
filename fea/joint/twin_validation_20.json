@@ -8,18 +8,18 @@
  "test_ratio": 1.67,
  "levels": {
   "our chair level": {
-   "single": 92.1,
+   "single": 91.2,
    "single_tenon_stress": 34.0,
-   "double": 171.7,
+   "double": 170.2,
    "double_tenon_stress": 38.0,
-   "ratio": 1.86
+   "ratio": 1.87
   },
   "level of these factory joints": {
    "single": 201.4,
    "single_tenon_stress": 87.0,
-   "double": 390.5,
+   "double": 387.5,
    "double_tenon_stress": 97.0,
-   "ratio": 1.94
+   "ratio": 1.92
   }
  }
 }

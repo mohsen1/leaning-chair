@@ -1,7 +1,7 @@
 """Whole-chair orthotropic solid FE on global_mesh.Mesh. 20-node bricks, 27 integration points, PARDISO, one-way contact by active set.
 Units N, mm, MPa. Unknowns and mesh are in FRAME axes (e, f, z); loads and floor are given in WORLD (GLB) axes and rotated."""
 import os, sys, time; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import numpy as np, scipy.sparse as sp, pypardiso, chair_params as cp, ofe
+import numpy as np, scipy.sparse as sp, sparse_solve, chair_params as cp, ofe
 from global_mesh import Mesh, shape, dshape
 ASH = dict(EL=13000., ER=1500., ET=820., GLR=1340., GLT=890., GRT=270., nLR=.30, nLT=.52, nRT=.70)     # research/material_ash.json, mean, 12 % MC
 RHO = 690e-12          # t/mm3
@@ -48,9 +48,16 @@ class Chair:
     def feet(s):
         m = s.m; P = m.d['pitch']; h = m.d['h']; s.foot = {}
         for pid, e0, f0, z0 in (('P01', 0, 0, -185), ('P02', P, h, -185), ('P03', 0, 0, 185), ('P04', P, h, 185)):
-            el = np.unique(m.conn[m.elb == m.nb[pid]]); X = m.X[el]; on = el[(abs(X[:, 0]-e0-15) < 1e-6) & (abs(X[:, 1]-f0) < 1e-6)]; on = on[np.argsort(m.X[on, 2])]; z = m.X[on, 2]; w = np.zeros(len(on))
-            for i in range(0, len(on)-2, 2): L = z[i+2]-z[i]; w[i:i+3] += L*np.array([1, 4, 1])/6
-            base = el[abs(X[:, 1]-f0) < 1e-6]; zs = z0-15 if z0 < 0 else z0+15; s.foot[pid] = dict(edge=on, w=w/w.sum(), zface=base[abs(m.X[base, 2]-zs) < 1e-6], zin=base[abs(m.X[base, 2]-(z0+15 if z0 < 0 else z0-15)) < 1e-6], base=base)
+            el = np.unique(m.conn[m.elb == m.nb[pid]]); X = m.X[el]; zs = z0-15 if z0 < 0 else z0+15; zin_v = z0+15 if z0 < 0 else z0-15
+            if cp.FLAT_FEET:
+                # Full 30.46 x 30 mm flat floor-parallel foot face on Y_world = 0 with 8-node quadratic face area weights
+                on, ar = s.face(pid, lambda Xf: abs((Xf @ s.Q.T + s.A)[:, 1]) < 1e-3)
+                w = ar / ar.sum(); base = on
+            else:
+                on = el[(abs(X[:, 0]-e0-15) < 1e-6) & (abs(X[:, 1]-f0) < 1e-6)]; on = on[np.argsort(m.X[on, 2])]; z = m.X[on, 2]; w = np.zeros(len(on))
+                for i in range(0, len(on)-2, 2): L = z[i+2]-z[i]; w[i:i+3] += L*np.array([1, 4, 1])/6
+                w = w/w.sum(); base = el[abs(X[:, 1]-f0) < 1e-6]
+            s.foot[pid] = dict(edge=on, w=w, zface=base[abs(m.X[base, 2]-zs) < 1e-6], zin=base[abs(m.X[base, 2]-zin_v) < 1e-6], base=base)
     # --- constraint rows: gap = B u, force = k * max(0, -gap)  ----------------------------------
     def build_contacts(s, stops=(), bilateral=False):
         r, c, v, k, tag = [], [], [], [], []; n = 0
@@ -84,7 +91,7 @@ class Chair:
         key = np.repeat(np.arange(n, dtype=np.int64), np.diff(P.indptr))*n+P.indices; pos = lambda r, c: np.searchsorted(key, r.astype(np.int64)*n+c)
         s.base = np.bincount(pos(K.row, K.col), K.data, minlength=len(key)); s.base += np.bincount(pos(np.arange(n), np.arange(n)), s.dr, minlength=len(key)); s.cp, s.cv, s.cw, s.P = pos(R, C), V, W, P
         if getattr(s, 'ps', None) is not None: s.ps.free_memory(everything=True)
-        s.ps = pypardiso.PyPardisoSolver(mtype=2); s.fresh = True
+        s.ps = sparse_solve.Solver(mtype=2); s.fresh = True
     def lin(s, act, F):
         s.P.data = s.base+np.bincount(s.cp, s.cv*act[s.cw], minlength=len(s.base)); b = np.asfortranarray(F.reshape(s.n, -1)); s.ps.set_phase(12 if s.fresh else 22); s.fresh = False; s.ps._call_pardiso(s.P, b); s.ps.set_phase(33); return s.ps._call_pardiso(s.P, b).reshape(F.shape)
     def solve(s, F, stops=(), kdrift=.05, maxit=40, verbose=False, act0=None):
@@ -119,8 +126,13 @@ class Chair:
         X = s.Xw[n]; yc = np.interp(x, [X[:, 0].min(), X[:, 0].max()], [X[np.argmin(X[:, 0]), 1], X[np.argmax(X[:, 0]), 1]]); c = np.array([x, yc, z]); s.loadpt = c
         # vertical load; pad radius measured in plan
         return s.patch(n, a, c, r, [0, -P, 0])+(s.patch(n, a, c, r, [H[0], 0, 0]) if H[0] else 0)
-    def rail_push(s, body, pick, half, F):
-        n, a = s.face(body, pick); X = s.Xw[n]; c = (X.min(0)+X.max(0))/2; s.pushpt = c; return s.patch(n, a, c, None, F, shape_='box', half=half)
+    def rail_push(s, body, pick, half, F, center_x=None):
+        n, a = s.face(body, pick); X = s.Xw[n]; c = (X.min(0)+X.max(0))/2
+        if center_x is not None:
+            # Interpolate Y along the tilted rail at the specified world X (e.g., true seat centreline X = +7.8 mm on P07)
+            c = c.copy(); i0, i1 = int(np.argmin(X[:, 0])), int(np.argmax(X[:, 0]))
+            c[0] = center_x; c[1] = float(np.interp(center_x, [X[i0, 0], X[i1, 0]], [X[i0, 1], X[i1, 1]]))
+        s.pushpt = c; return s.patch(n, a, c, None, F, shape_='box', half=half)
     def gravity(s, rho=RHO, g=9810.): return (s.nv[:, None]*rho*g*(-s.up)[None]).ravel()
     # --- results ---------------------------------------------------------------------------------
     def fint(s, mask, u=None):

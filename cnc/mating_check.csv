@@ -1,29 +1,57 @@
-joint,tenon,mortise,centre_error_mm,clearance_thickness_mm,clearance_height_mm,free_depth_mm,result
-J02,P05 T1a,P04 M1a,0.0,0.1,0.2,1.0,pass
-J02,P05 T1b,P04 M1b,0.0,0.1,0.2,1.0,pass
-J01,P05 T2a,P03 M1a,0.0,0.1,0.2,1.0,pass
-J01,P05 T2b,P03 M1b,0.0,0.1,0.2,1.0,pass
-J03,P06 T1a,P01 M1a,0.0,0.1,0.2,1.0,pass
-J03,P06 T1b,P01 M1b,0.0,0.1,0.2,1.0,pass
-J04,P06 T2a,P02 M1a,0.0,0.1,0.2,1.0,pass
-J04,P06 T2b,P02 M1b,0.0,0.1,0.2,1.0,pass
-J05,P07 T1a,P01 M2a,0.0,0.1,0.2,1.0,pass
-J05,P07 T1b,P01 M2b,0.0,0.1,0.2,1.0,pass
-J06,P07 T2a,P02 M2a,0.0,0.1,0.2,1.0,pass
-J06,P07 T2b,P02 M2b,0.0,0.1,0.2,1.0,pass
-J08,P08 T1a,P03 M2a,0.0,0.1,0.2,1.0,pass
-J08,P08 T1b,P03 M2b,0.0,0.1,0.2,1.0,pass
-J07,P08 T2a,P01 M3a,0.0,0.1,0.2,1.0,pass
-J07,P08 T2b,P01 M3b,0.0,0.1,0.2,1.0,pass
-J09,P09 T1a,P02 M3a,0.0,0.1,0.2,1.0,pass
-J09,P09 T1b,P02 M3b,0.0,0.1,0.2,1.0,pass
-J10,P09 T2a,P04 M2a,0.0,0.1,0.2,1.0,pass
-J10,P09 T2b,P04 M2b,0.0,0.1,0.2,1.0,pass
-J12,P10 T1a,P03 M3a,0.0,0.1,0.2,1.0,pass
-J12,P10 T1b,P03 M3b,0.0,0.1,0.2,1.0,pass
-J11,P10 T2a,P01 M4a,0.0,0.1,0.2,1.0,pass
-J11,P10 T2b,P01 M4b,0.0,0.1,0.2,1.0,pass
-J13,P11 T1a,P02 M4a,0.0,0.1,0.2,1.0,pass
-J13,P11 T1b,P02 M4b,0.0,0.1,0.2,1.0,pass
-J14,P11 T2a,P04 M3a,0.0,0.1,0.2,1.0,pass
-J14,P11 T2b,P04 M3b,0.0,0.1,0.2,1.0,pass
+joint,loose_tenon,side,mortise,centre_error_mm,clearance_thickness_mm,clearance_height_mm,free_depth_mm,result
+J01,H05_J01a,post,P03 M1a,0.0,0.2,0.6,2.0,pass
+J01,H05_J01a,rail,P05 R2a,0.0,0.2,0.6,2.0,pass
+J01,H05_J01b,post,P03 M1b,0.0,0.2,0.6,2.0,pass
+J01,H05_J01b,rail,P05 R2b,0.0,0.2,0.6,2.0,pass
+J02,H02_J02a,post,P04 M1a,0.0,0.2,0.6,2.0,pass
+J02,H02_J02a,rail,P05 R1a,0.0,0.2,0.6,2.0,pass
+J02,H02_J02b,post,P04 M1b,0.0,0.2,0.6,2.0,pass
+J02,H02_J02b,rail,P05 R1b,0.0,0.2,0.6,2.0,pass
+J03,H06_J03a,post,P01 M1a,0.0,0.2,0.6,1.0,pass
+J03,H06_J03a,rail,P06 R1a,0.0,0.2,0.6,2.0,pass
+J03,H06_J03b,post,P01 M1b,0.0,0.2,0.6,1.0,pass
+J03,H06_J03b,rail,P06 R1b,0.0,0.2,0.6,2.0,pass
+J04,H02_J04a,post,P02 M1a,0.0,0.2,0.6,2.0,pass
+J04,H02_J04a,rail,P06 R2a,0.0,0.2,0.6,2.0,pass
+J04,H02_J04b,post,P02 M1b,0.0,0.2,0.6,2.0,pass
+J04,H02_J04b,rail,P06 R2b,0.0,0.2,0.6,2.0,pass
+J05,H03_J05a,post,P01 M2a,0.0,0.2,0.6,2.0,pass
+J05,H03_J05a,rail,P07 R1a,0.0,0.2,0.6,2.0,pass
+J05,H03_J05b,post,P01 M2b,0.0,0.2,0.6,2.0,pass
+J05,H03_J05b,rail,P07 R1b,0.0,0.2,0.6,2.0,pass
+J06,H02_J06a,post,P02 M2a,0.0,0.2,0.6,2.0,pass
+J06,H02_J06a,rail,P07 R2a,0.0,0.2,0.6,2.0,pass
+J06,H02_J06b,post,P02 M2b,0.0,0.2,0.6,2.0,pass
+J06,H02_J06b,rail,P07 R2b,0.0,0.2,0.6,2.0,pass
+J07,H04_J07a,post,P01 M3a,0.0,0.2,0.6,2.0,pass
+J07,H04_J07a,rail,P08 R2a,0.0,0.2,0.6,2.0,pass
+J07,H04_J07b,post,P01 M3b,0.0,0.2,0.6,2.0,pass
+J07,H04_J07b,rail,P08 R2b,0.0,0.2,0.6,2.0,pass
+J08,H07_J08a,post,P03 M2a,0.0,0.2,0.6,1.0,pass
+J08,H07_J08a,rail,P08 R1a,0.0,0.2,0.6,2.0,pass
+J08,H07_J08b,post,P03 M2b,0.0,0.2,0.6,1.0,pass
+J08,H07_J08b,rail,P08 R1b,0.0,0.2,0.6,2.0,pass
+J09,H02_J09a,post,P02 M3a,0.0,0.2,0.6,2.0,pass
+J09,H02_J09a,rail,P09 R1a,0.0,0.2,0.6,2.0,pass
+J09,H02_J09b,post,P02 M3b,0.0,0.2,0.6,2.0,pass
+J09,H02_J09b,rail,P09 R1b,0.0,0.2,0.6,2.0,pass
+J10,H03_J10a,post,P04 M2a,0.0,0.2,0.6,2.0,pass
+J10,H03_J10a,rail,P09 R2a,0.0,0.2,0.6,2.0,pass
+J10,H03_J10b,post,P04 M2b,0.0,0.2,0.6,2.0,pass
+J10,H03_J10b,rail,P09 R2b,0.0,0.2,0.6,2.0,pass
+J11,H02_J11a,post,P01 M4a,0.0,0.2,0.6,2.0,pass
+J11,H02_J11a,rail,P10 R2a,0.0,0.2,0.6,2.0,pass
+J11,H02_J11b,post,P01 M4b,0.0,0.2,0.6,2.0,pass
+J11,H02_J11b,rail,P10 R2b,0.0,0.2,0.6,2.0,pass
+J12,H02_J12a,post,P03 M3a,0.0,0.2,0.6,2.0,pass
+J12,H02_J12a,rail,P10 R1a,0.0,0.2,0.6,2.0,pass
+J12,H02_J12b,post,P03 M3b,0.0,0.2,0.6,2.0,pass
+J12,H02_J12b,rail,P10 R1b,0.0,0.2,0.6,2.0,pass
+J13,H02_J13a,post,P02 M4a,0.0,0.2,0.6,2.0,pass
+J13,H02_J13a,rail,P11 R1a,0.0,0.2,0.6,2.0,pass
+J13,H02_J13b,post,P02 M4b,0.0,0.2,0.6,2.0,pass
+J13,H02_J13b,rail,P11 R1b,0.0,0.2,0.6,2.0,pass
+J14,H02_J14a,post,P04 M3a,0.0,0.2,0.6,2.0,pass
+J14,H02_J14a,rail,P11 R2a,0.0,0.2,0.6,2.0,pass
+J14,H02_J14b,post,P04 M3b,0.0,0.2,0.6,2.0,pass
+J14,H02_J14b,rail,P11 R2b,0.0,0.2,0.6,2.0,pass

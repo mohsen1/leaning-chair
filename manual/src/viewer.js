@@ -73,7 +73,14 @@ export class Chair {
   }
   finish(f) {   // 'black' | 'natural' | '#rrggbb' (opaque open-pore paint)
     this.fin = f; const paint = f[0] === '#'; let i = 0;
-    for (const o of Object.values(this.parts)) { const dom = o.name.startsWith('H01'); o.material.map = this.tex[dom ? 'natural' : paint ? 'paint' : f][i++ % 3]; o.material.color.set(dom ? 0xd8a878 : paint ? f : 0xffffff); o.material.roughness = f === 'black' ? .58 : paint && !dom ? .5 : .75; if (o.name === 'P12' && this.seatTex) { o.material.map = f === 'natural' ? this.seatTex.natural : this.seatTex.paint; if (f === 'black') o.material.color.set(0x222326); } o.material.needsUpdate = true; } this.s.dirty = true; }
+    for (const o of Object.values(this.parts)) {
+      const dom = o.name.startsWith('H01'), lt = /^H0[2-7]_/.test(o.name);
+      o.material.map = this.tex[(dom || lt) ? 'natural' : paint ? 'paint' : f][i++ % 3];
+      o.material.color.set(dom ? 0xd8a878 : lt ? 0xe3c396 : paint ? f : 0xffffff);
+      o.material.roughness = f === 'black' ? .58 : (paint && !dom && !lt) ? .5 : .75;
+      if (o.name === 'P12' && this.seatTex) { o.material.map = f === 'natural' ? this.seatTex.natural : this.seatTex.paint; if (f === 'black') o.material.color.set(0x222326); }
+      o.material.needsUpdate = true;
+    } this.s.dirty = true; }
   seat(form) {   // 'wedge' as in the 3D file, 'even' as in the photograph
     const o = this.parts.P12, base = this.d.parts.find(p => p.id === 'P12'), src = form === 'even' ? { ...this.d.altSeat, seed: base.seed, key: 'P12E' } : base;
     o.geometry = geometryOf(src); o.edges.geometry = edgesOf(src); this.form = form; this.s.dirty = true; }
@@ -81,18 +88,28 @@ export class Chair {
     const a = THREE.MathUtils.smoothstep(t, 0, .55), b = THREE.MathUtils.smoothstep(t, .4, 1), E = 190, Z = 130; let e = 0, f = 0, z = 0; const n = id.replace('H01_', '');
     if ('P01 P03 P08 P10'.includes(n)) e = -E * a; if ('P02 P04 P09 P11'.includes(n)) e = E * a;
     if (n === 'P01' || n === 'P02') z = -Z * b; if (n === 'P03' || n === 'P04') z = Z * b;
-    if (/^D[123]$/.test(n)) e = -E * .55 * a; if (/^D[456]$/.test(n)) e = E * .55 * a; return [e, f, z];
+    if (/^D[123]$/.test(n)) e = -E * .55 * a; if (/^D[456]$/.test(n)) e = E * .55 * a;
+    const u = this.parts[id]?.userData;
+    if (u && u.loose) {
+      if (u.dir === 'e') { e = u.side * E * .55 * a; }
+      else { e = ('P01 P03'.includes(u.post) ? -E : E) * a; z = u.side * Z * .55 * b; }
+    }
+    return [e, f, z];
   }
   update() {
     const p = this.d.params, t = this.lean * Math.PI / 180, mm = .001; this.frame.scale.setScalar(mm);
     for (const o of Object.values(this.parts)) o.position.set(...this.offset(o.name, this.explode));
-    // frame (e,f,z) -> world: rotate by -lean about z; keep the lowest left foot corner on the floor
-    this.frame.rotation.z = -t; const s = p.S / 2, x0 = p.A[0] + p.pitch / Math.cos(p.theta * Math.PI / 180) / 2, cx = p.pitch / 2, low = s * Math.sin(t);
-    const cyc = 0; this.frame.position.set((x0 - cx * Math.cos(t) - 0) * mm, (low + 0) * mm, 0); const step = p.pitch * Math.tan(p.theta * Math.PI / 180), rightFoot = -p.pitch * Math.sin(t) + step * Math.cos(t);
-    this.rightLift = rightFoot; if (this.explode === 0 || true) { const lift = Math.max(0, -(rightFoot)); this.frame.position.y += lift * mm; } this.s.dirty = true;
+    // frame (e,f,z) -> world: rotate by -lean about z; flat-cut feet sit flush at Y = 0 using A[1] = -s*sin(t)
+    this.frame.rotation.z = -t; const s = p.S / 2, x0 = p.A[0] + p.pitch / Math.cos(p.theta * Math.PI / 180) / 2, cx = p.pitch / 2, low = p.flat_feet ? -s * Math.sin(t) : s * Math.sin(t);
+    this.frame.position.set((x0 - cx * Math.cos(t)) * mm, low * mm, 0); const step = p.pitch * Math.tan(p.theta * Math.PI / 180), rightFoot = -p.pitch * Math.sin(t) + step * Math.cos(t);
+    this.rightLift = rightFoot; const lift = Math.max(0, -rightFoot); this.frame.position.y += lift * mm; this.s.dirty = true;
   }
   ghost(ids, on) { for (const o of Object.values(this.parts)) { const g = on && !ids.includes(o.name); o.material.transparent = g; o.material.needsUpdate = true; o.material.opacity = g ? .13 : 1; o.material.depthWrite = !g; o.castShadow = !g; o.edges.material.opacity = g ? .35 : (this.lines ? .8 : 0); } this.s.dirty = true; }
-  select(id) { for (const o of Object.values(this.parts)) o.material.emissive.set(o.name === id ? 0xb5532c : 0), o.material.emissiveIntensity = o.name === id ? .55 : 0; this.sel = id; this.s.dirty = true; }
+  select(id) {
+    const hit = name => id === 'H01' ? name.startsWith('H01') : id === 'H02_H07' ? /^H0[2-7]_/.test(name) : name === id;
+    for (const o of Object.values(this.parts)) { const on = hit(o.name); o.material.emissive.set(on ? 0xb5532c : 0); o.material.emissiveIntensity = on ? .55 : 0; }
+    this.sel = id; this.s.dirty = true;
+  }
   pick(ev) { const r = this.s.r.domElement.getBoundingClientRect(), v = new THREE.Vector2((ev.clientX - r.left) / r.width * 2 - 1, -(ev.clientY - r.top) / r.height * 2 + 1), c = new THREE.Raycaster(); c.setFromCamera(v, this.s.cam); const h = c.intersectObjects(Object.values(this.parts), false).filter(x => x.object.material.opacity > .5); return h[0]?.object.name; }
 }
 /* finite element result viewer: shared mesh, per-case displacement and scalar */

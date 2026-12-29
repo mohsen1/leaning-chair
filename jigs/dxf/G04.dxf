@@ -489,7 +489,7 @@ $SKPOLY
   9
 $TDCREATE
  40
-2461404.5227083336
+2461405.02630787
   9
 $TDUCREATE
  40
@@ -497,7 +497,7 @@ $TDUCREATE
   9
 $TDUPDATE
  40
-2461404.5227083336
+2461405.02630787
   9
 $TDUUPDATE
  40
@@ -549,7 +549,7 @@ $SPLINESEGS
   9
 $HANDSEED
   5
-B6
+B7
   9
 $SURFTAB1
  70
@@ -929,11 +929,11 @@ $PSTYLEMODE
   9
 $FINGERPRINTGUID
   2
-{6E151ABA-BD50-4498-AAA8-D14C79A2E27D}
+{9EFF357F-994A-4412-A39E-89FD9F9CAC01}
   9
 $VERSIONGUID
   2
-{B1B2E1E9-4D48-4F65-BE8C-BE522C5D2B39}
+{D627C5A8-B003-4908-B1FA-4FEDF98C26F7}
   9
 $EXTNAMES
 290
@@ -3229,7 +3229,7 @@ ACAD
   0
 APPID
   5
-B3
+B4
 330
 3
 100
@@ -3243,7 +3243,7 @@ HATCHBACKGROUNDCOLOR
   0
 APPID
   5
-B4
+B5
 330
 3
 100
@@ -5187,7 +5187,7 @@ _CLOSEDBLANK
   0
 BLOCK_RECORD
   5
-96
+97
 330
 9
 100
@@ -5207,7 +5207,7 @@ AcDbBlockTableRecord
   0
 BLOCK_RECORD
   5
-A5
+A6
 330
 9
 100
@@ -5527,9 +5527,9 @@ AcDbBlockEnd
   0
 BLOCK
   5
-97
+98
 330
-96
+97
 100
 AcDbEntity
   8
@@ -5553,9 +5553,9 @@ AcDbBlockBegin
   0
 LINE
   5
-99
+9A
 330
-96
+97
 100
 AcDbEntity
   8
@@ -5577,9 +5577,9 @@ AcDbLine
   0
 LINE
   5
-9A
+9B
 330
-96
+97
 100
 AcDbEntity
   8
@@ -5601,9 +5601,9 @@ AcDbLine
   0
 INSERT
   5
-9B
+9C
 330
-96
+97
 100
 AcDbEntity
   8
@@ -5627,9 +5627,9 @@ _CLOSEDFILLED
   0
 INSERT
   5
-9D
+9E
 330
-96
+97
 100
 AcDbEntity
   8
@@ -5651,9 +5651,9 @@ _CLOSEDFILLED
   0
 LINE
   5
-9F
+A0
 330
-96
+97
 100
 AcDbEntity
   8
@@ -5675,9 +5675,9 @@ AcDbLine
   0
 MTEXT
   5
-A0
+A1
 330
-96
+97
 100
 AcDbEntity
   8
@@ -5701,9 +5701,9 @@ OpenSans
   0
 POINT
   5
-A1
+A2
 330
-96
+97
 100
 AcDbEntity
   8
@@ -5719,9 +5719,9 @@ AcDbPoint
   0
 POINT
   5
-A2
+A3
 330
-96
+97
 100
 AcDbEntity
   8
@@ -5737,9 +5737,9 @@ AcDbPoint
   0
 POINT
   5
-A3
+A4
 330
-96
+97
 100
 AcDbEntity
   8
@@ -5755,9 +5755,9 @@ AcDbPoint
   0
 ENDBLK
   5
-98
+99
 330
-96
+97
 100
 AcDbEntity
   8
@@ -5767,9 +5767,9 @@ AcDbBlockEnd
   0
 BLOCK
   5
-A6
+A7
 330
-A5
+A6
 100
 AcDbEntity
   8
@@ -5793,9 +5793,9 @@ AcDbBlockBegin
   0
 LINE
   5
-A8
+A9
 330
-A5
+A6
 100
 AcDbEntity
   8
@@ -5817,9 +5817,9 @@ AcDbLine
   0
 LINE
   5
-A9
+AA
 330
-A5
+A6
 100
 AcDbEntity
   8
@@ -5829,21 +5829,21 @@ AcDbLine
  10
 -1.0
  20
-40.0
+45.0
  30
 0.0
  11
 -13.0
  21
-40.0
+45.0
  31
 0.0
   0
 INSERT
   5
-AA
+AB
 330
-A5
+A6
 100
 AcDbEntity
   8
@@ -5867,9 +5867,9 @@ _CLOSEDFILLED
   0
 INSERT
   5
-AC
+AD
 330
-A5
+A6
 100
 AcDbEntity
   8
@@ -5881,7 +5881,7 @@ _CLOSEDFILLED
  10
 -12.0
  20
-40.0
+45.0
  30
 0.0
  41
@@ -5893,9 +5893,9 @@ _CLOSEDFILLED
   0
 LINE
   5
-AE
+AF
 330
-A5
+A6
 100
 AcDbEntity
   8
@@ -5911,15 +5911,15 @@ AcDbLine
  11
 -12.0
  21
-37.5
+42.5
  31
 0.0
   0
 MTEXT
   5
-AF
+B0
 330
-A5
+A6
 100
 AcDbEntity
   8
@@ -5929,7 +5929,7 @@ AcDbMText
  10
 -14.3
  20
-20.0
+22.5
  30
 0.0
  40
@@ -5937,7 +5937,7 @@ AcDbMText
  71
 5
   1
-40
+45
   7
 OpenSans
  50
@@ -5945,9 +5945,9 @@ OpenSans
   0
 POINT
   5
-B0
+B1
 330
-A5
+A6
 100
 AcDbEntity
   8
@@ -5963,9 +5963,9 @@ AcDbPoint
   0
 POINT
   5
-B1
+B2
 330
-A5
+A6
 100
 AcDbEntity
   8
@@ -5981,9 +5981,9 @@ AcDbPoint
   0
 POINT
   5
-B2
+B3
 330
-A5
+A6
 100
 AcDbEntity
   8
@@ -5993,15 +5993,15 @@ AcDbPoint
  10
 0.0
  20
-40.0
+45.0
  30
 0.0
   0
 ENDBLK
   5
-A7
+A8
 330
-A5
+A6
 100
 AcDbEntity
   8
@@ -6041,11 +6041,11 @@ AcDbPolyline
  10
 50.0
  20
-40.0
+45.0
  10
 0.0
  20
-40.0
+45.0
   0
 CIRCLE
   5
@@ -6059,13 +6059,13 @@ CUT
 100
 AcDbCircle
  10
-12.0
+15.0
  20
-20.0
+22.5
  30
 0.0
  40
-2.25
+3.0
   0
 CIRCLE
   5
@@ -6079,17 +6079,37 @@ CUT
 100
 AcDbCircle
  10
-38.0
+25.0
  20
-20.0
+22.5
  30
 0.0
  40
 2.25
   0
-TEXT
+CIRCLE
   5
 94
+330
+17
+100
+AcDbEntity
+  8
+CUT
+100
+AcDbCircle
+ 10
+35.0
+ 20
+22.5
+ 30
+0.0
+ 40
+3.0
+  0
+TEXT
+  5
+95
 330
 17
 100
@@ -6101,7 +6121,7 @@ AcDbText
  10
 0.0
  20
-58.0
+63.0
  30
 0.0
  40
@@ -6113,7 +6133,7 @@ OpenSans
  11
 0.0
  21
-58.0
+63.0
  31
 0.0
 100
@@ -6121,7 +6141,7 @@ AcDbText
   0
 DIMENSION
   5
-95
+96
 330
 17
 100
@@ -6175,7 +6195,7 @@ AcDbRotatedDimension
   0
 DIMENSION
   5
-A4
+A5
 330
 17
 100
@@ -6199,7 +6219,7 @@ SHOP
  11
 -14.3
  21
-20.0
+22.5
  31
 0.0
  70
@@ -6219,7 +6239,7 @@ AcDbAlignedDimension
  14
 0.0
  24
-40.0
+45.0
  34
 0.0
  50
@@ -7317,7 +7337,7 @@ CREATED_BY_EZDXF
   3
 WRITTEN_BY_EZDXF
 350
-B5
+B6
   0
 DICTIONARYVAR
   5
@@ -7329,7 +7349,7 @@ DictionaryVariables
 280
 0
   1
-1.4.5 @ 2026-12-29T12:32:42.200171+00:00
+1.4.5 @ 2026-12-29T23:37:53.179796+00:00
   0
 VISUALSTYLE
   5
@@ -8033,7 +8053,7 @@ X-Ray
   0
 DICTIONARYVAR
   5
-B5
+B6
 330
 2D
 100
@@ -8041,7 +8061,7 @@ DictionaryVariables
 280
 0
   1
-1.4.5 @ 2026-12-29T12:32:42.210817+00:00
+1.4.5 @ 2026-12-29T23:37:53.181345+00:00
   0
 ENDSEC
   0

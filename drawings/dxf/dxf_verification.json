@@ -3,7 +3,7 @@
   "file": "drawings/dxf/P01.dxf",
   "version": "AC1024",
   "units": 4,
-  "entities": 56,
+  "entities": 57,
   "layers": [
    "CUT",
    "DIM",
@@ -26,7 +26,7 @@
   "file": "drawings/dxf/P02.dxf",
   "version": "AC1024",
   "units": 4,
-  "entities": 56,
+  "entities": 57,
   "layers": [
    "CUT",
    "DIM",
@@ -49,7 +49,7 @@
   "file": "drawings/dxf/P03.dxf",
   "version": "AC1024",
   "units": 4,
-  "entities": 46,
+  "entities": 47,
   "layers": [
    "CUT",
    "DIM",
@@ -72,7 +72,7 @@
   "file": "drawings/dxf/P04.dxf",
   "version": "AC1024",
   "units": 4,
-  "entities": 46,
+  "entities": 47,
   "layers": [
    "CUT",
    "DIM",
@@ -95,15 +95,16 @@
   "file": "drawings/dxf/P05.dxf",
   "version": "AC1024",
   "units": 4,
-  "entities": 47,
+  "entities": 41,
   "layers": [
    "CUT",
    "DIM",
-   "TENON",
+   "HIDDEN",
+   "MORTISE",
    "TEXT"
   ],
-  "outlines_checked": 16,
-  "largest_error_mm": 0.0,
+  "outlines_checked": 8,
+  "largest_error_mm": 0,
   "cut_extents_mm": [
    -130.0,
    -30.0,
@@ -117,15 +118,16 @@
   "file": "drawings/dxf/P06.dxf",
   "version": "AC1024",
   "units": 4,
-  "entities": 47,
+  "entities": 41,
   "layers": [
    "CUT",
    "DIM",
-   "TENON",
+   "HIDDEN",
+   "MORTISE",
    "TEXT"
   ],
-  "outlines_checked": 16,
-  "largest_error_mm": 0.0,
+  "outlines_checked": 8,
+  "largest_error_mm": 0,
   "cut_extents_mm": [
    -130.0,
    -30.0,
@@ -139,15 +141,16 @@
   "file": "drawings/dxf/P07.dxf",
   "version": "AC1024",
   "units": 4,
-  "entities": 47,
+  "entities": 41,
   "layers": [
    "CUT",
    "DIM",
-   "TENON",
+   "HIDDEN",
+   "MORTISE",
    "TEXT"
   ],
-  "outlines_checked": 16,
-  "largest_error_mm": 0.0,
+  "outlines_checked": 8,
+  "largest_error_mm": 0,
   "cut_extents_mm": [
    -130.0,
    -30.0,
@@ -161,17 +164,16 @@
   "file": "drawings/dxf/P08.dxf",
   "version": "AC1024",
   "units": 4,
-  "entities": 68,
+  "entities": 62,
   "layers": [
    "CUT",
    "DIM",
    "HIDDEN",
    "MORTISE",
-   "TENON",
    "TEXT"
   ],
-  "outlines_checked": 19,
-  "largest_error_mm": 0.0,
+  "outlines_checked": 11,
+  "largest_error_mm": 0,
   "cut_extents_mm": [
    -130.0,
    -30.0,
@@ -185,17 +187,16 @@
   "file": "drawings/dxf/P09.dxf",
   "version": "AC1024",
   "units": 4,
-  "entities": 68,
+  "entities": 62,
   "layers": [
    "CUT",
    "DIM",
    "HIDDEN",
    "MORTISE",
-   "TENON",
    "TEXT"
   ],
-  "outlines_checked": 19,
-  "largest_error_mm": 0.0,
+  "outlines_checked": 11,
+  "largest_error_mm": 0,
   "cut_extents_mm": [
    -130.0,
    -30.0,
@@ -209,15 +210,16 @@
   "file": "drawings/dxf/P10.dxf",
   "version": "AC1024",
   "units": 4,
-  "entities": 47,
+  "entities": 41,
   "layers": [
    "CUT",
    "DIM",
-   "TENON",
+   "HIDDEN",
+   "MORTISE",
    "TEXT"
   ],
-  "outlines_checked": 16,
-  "largest_error_mm": 0.0,
+  "outlines_checked": 8,
+  "largest_error_mm": 0,
   "cut_extents_mm": [
    -130.0,
    -30.0,
@@ -231,15 +233,16 @@
   "file": "drawings/dxf/P11.dxf",
   "version": "AC1024",
   "units": 4,
-  "entities": 47,
+  "entities": 41,
   "layers": [
    "CUT",
    "DIM",
-   "TENON",
+   "HIDDEN",
+   "MORTISE",
    "TEXT"
   ],
-  "outlines_checked": 16,
-  "largest_error_mm": 0.0,
+  "outlines_checked": 8,
+  "largest_error_mm": 0,
   "cut_extents_mm": [
    -130.0,
    -30.0,
@@ -265,9 +268,30 @@
   "largest_error_mm": 0,
   "cut_extents_mm": [
    0.0,
-   -612.29,
+   -608.29,
    351.373,
    34.754
+  ],
+  "errors": 0,
+  "ok": true
+ },
+ {
+  "file": "drawings/dxf/loose_tenons_H02_H07.dxf",
+  "version": "AC1024",
+  "units": 4,
+  "entities": 37,
+  "layers": [
+   "DIM",
+   "TENON",
+   "TEXT"
+  ],
+  "outlines_checked": 12,
+  "largest_error_mm": 0.0,
+  "cut_extents_mm": [
+   0.0,
+   -26.9,
+   460.0,
+   25.4
   ],
   "errors": 0,
   "ok": true
@@ -288,7 +312,7 @@
   "largest_error_mm": 0,
   "cut_extents_mm": [
    0.0,
-   -607.0,
+   -603.0,
    351.856,
    29.462
   ],
@@ -305,7 +329,6 @@
    "DIM",
    "HIDDEN",
    "MORTISE",
-   "TENON",
    "TEXT"
   ],
   "outlines_checked": 0,
