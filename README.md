@@ -1,12 +1,12 @@
 # The leaning chair
 
-![A red chair that leans to the right, in a pink room](site/preview.jpg)
+![A red chair that leans to the right, in a pink room](site/cover.jpg)
 
 This repository holds what you need to build a chair in solid ash that leans ten degrees to one side and stands on four feet: drawings, CAD files, cutting tables, jigs, a guide with a 3D film for each of its twelve steps, and the calculations behind the joints.
 
 The shape is the 9.5° Chair, designed by Rasmus Bækkel Fex and made by FRAMA. We reconstructed it from their published 3D file, data sheet and photographs. They have not made, approved or sponsored this project. If you want the chair and not the work, [buy the original](https://framacph.com/products/9-5deg-chair-black-ash).
 
-[See the chair](https://mohsen1.github.io/leaning-chair/) or [open the building guide](https://mohsen1.github.io/leaning-chair/guide/).
+[See the chair](https://azimi.me/leaning-chair/) or [open the building guide](https://azimi.me/leaning-chair/guide/).
 
 ## Before you build one
 
@@ -20,7 +20,7 @@ The chair is meant for one sitting person of up to 110 kg. It is not for childre
 
 ## Build one
 
-1. Choose the seat. FRAMA's 3D file shows a wedge and its photographs show an even board. Only part P12 differs, and [the guide](https://mohsen1.github.io/leaning-chair/guide/#seat) compares the two.
+1. Choose the seat. FRAMA's 3D file shows a wedge and its photographs show an even board. Only part P12 differs, and [the guide](https://azimi.me/leaning-chair/guide/#seat) compares the two.
 2. Send [the shop brief](docs/manufacturing/shop_brief.pdf) to a wood shop, together with the folders `cad`, `cnc`, `drawings` and `jigs`. The joints need an accuracy of about a tenth of a millimetre, so we assume CNC milling.
 3. Follow the guide. The work takes about two days plus painting, spread over five weeks because the wood, glue and paint need time.
 
