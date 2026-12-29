@@ -1,0 +1,542 @@
+{
+ "P06R plus": {
+  "joint": "P06R",
+  "id": "J04",
+  "direction": "plus",
+  "M_raw_Nm": 85.2,
+  "mode": "glue line / wood next to it",
+  "tenon_edge_stress": 64.0,
+  "edge_force_top_N": 501,
+  "edge_force_bottom_N": 110,
+  "zones": {
+   "below the tenons": {
+    "tension_across_grain": 2.8,
+    "shear_along_grain": 3.44,
+    "rolling_shear": 0.92
+   },
+   "side walls": {
+    "tension_across_grain": 3.94,
+    "shear_along_grain": 5.28,
+    "rolling_shear": 2.14
+   },
+   "elsewhere": {
+    "tension_across_grain": 4.2,
+    "shear_along_grain": 5.06,
+    "rolling_shear": 1.17
+   },
+   "rib": {
+    "tension_across_grain": 3.66,
+    "shear_along_grain": 5.79,
+    "rolling_shear": 1.25
+   },
+   "above the tenons": {
+    "tension_across_grain": 0.54,
+    "shear_along_grain": 4.24,
+    "rolling_shear": 0.6
+   },
+   "blind wall": {
+    "tension_across_grain": 1.1,
+    "shear_along_grain": 3.47,
+    "rolling_shear": 0.43
+   }
+  }
+ },
+ "P06R minus": {
+  "joint": "P06R",
+  "id": "J04",
+  "direction": "minus",
+  "M_raw_Nm": 85.9,
+  "mode": "glue line / wood next to it",
+  "tenon_edge_stress": 64.5,
+  "edge_force_top_N": 113,
+  "edge_force_bottom_N": 512,
+  "zones": {
+   "below the tenons": {
+    "tension_across_grain": 0.55,
+    "shear_along_grain": 3.93,
+    "rolling_shear": 0.42
+   },
+   "side walls": {
+    "tension_across_grain": 3.8,
+    "shear_along_grain": 5.43,
+    "rolling_shear": 2.06
+   },
+   "elsewhere": {
+    "tension_across_grain": 4.55,
+    "shear_along_grain": 3.42,
+    "rolling_shear": 1.43
+   },
+   "rib": {
+    "tension_across_grain": 3.51,
+    "shear_along_grain": 5.87,
+    "rolling_shear": 1.24
+   },
+   "above the tenons": {
+    "tension_across_grain": 3.61,
+    "shear_along_grain": 4.8,
+    "rolling_shear": 1.29
+   },
+   "blind wall": {
+    "tension_across_grain": 1.15,
+    "shear_along_grain": 3.47,
+    "rolling_shear": 0.45
+   }
+  }
+ },
+ "P07L plus": {
+  "joint": "P07L",
+  "id": "J05",
+  "direction": "plus",
+  "M_raw_Nm": 64.7,
+  "mode": "glue line / wood next to it",
+  "tenon_edge_stress": 66.4,
+  "edge_force_top_N": 259,
+  "edge_force_bottom_N": 186,
+  "zones": {
+   "elsewhere": {
+    "tension_across_grain": 4.37,
+    "shear_along_grain": 5.15,
+    "rolling_shear": 1.3
+   },
+   "blind wall": {
+    "tension_across_grain": 1.18,
+    "shear_along_grain": 3.48,
+    "rolling_shear": 0.41
+   },
+   "below the tenons": {
+    "tension_across_grain": 2.78,
+    "shear_along_grain": 3.64,
+    "rolling_shear": 0.88
+   },
+   "side walls": {
+    "tension_across_grain": 3.72,
+    "shear_along_grain": 5.53,
+    "rolling_shear": 1.97
+   },
+   "rib": {
+    "tension_across_grain": 3.73,
+    "shear_along_grain": 5.8,
+    "rolling_shear": 1.12
+   },
+   "above the tenons": {
+    "tension_across_grain": 0.26,
+    "shear_along_grain": 3.79,
+    "rolling_shear": 0.61
+   }
+  },
+  "cover": {
+   "cover_mm": 7.0,
+   "shear_area_mm2": 448,
+   "strength_N": 5824,
+   "force_N": 259
+  }
+ },
+ "P07L minus": {
+  "joint": "P07L",
+  "id": "J05",
+  "direction": "minus",
+  "M_raw_Nm": 63.7,
+  "mode": "glue line / wood next to it",
+  "tenon_edge_stress": 81.2,
+  "edge_force_top_N": 157,
+  "edge_force_bottom_N": 754,
+  "zones": {
+   "elsewhere": {
+    "tension_across_grain": 2.0,
+    "shear_along_grain": 3.12,
+    "rolling_shear": 1.29
+   },
+   "blind wall": {
+    "tension_across_grain": 1.21,
+    "shear_along_grain": 3.43,
+    "rolling_shear": 0.45
+   },
+   "below the tenons": {
+    "tension_across_grain": 0.64,
+    "shear_along_grain": 3.94,
+    "rolling_shear": 0.37
+   },
+   "side walls": {
+    "tension_across_grain": 3.64,
+    "shear_along_grain": 5.68,
+    "rolling_shear": 2.04
+   },
+   "rib": {
+    "tension_across_grain": 3.17,
+    "shear_along_grain": 6.29,
+    "rolling_shear": 1.21
+   },
+   "above the tenons": {
+    "tension_across_grain": 3.96,
+    "shear_along_grain": 3.36,
+    "rolling_shear": 1.47
+   }
+  },
+  "cover": {
+   "cover_mm": 7.0,
+   "shear_area_mm2": 448,
+   "strength_N": 5824,
+   "force_N": 157
+  }
+ },
+ "P05L plus": {
+  "joint": "P05L",
+  "id": "J01",
+  "direction": "plus",
+  "M_raw_Nm": 50.8,
+  "mode": "glue line / wood next to it",
+  "tenon_edge_stress": 58.2,
+  "edge_force_top_N": 123,
+  "edge_force_bottom_N": 138,
+  "zones": {
+   "elsewhere": {
+    "tension_across_grain": 5.32,
+    "shear_along_grain": 5.45,
+    "rolling_shear": 2.79
+   },
+   "blind wall": {
+    "tension_across_grain": 1.28,
+    "shear_along_grain": 3.42,
+    "rolling_shear": 0.38
+   },
+   "below the tenons": {
+    "tension_across_grain": 2.41,
+    "shear_along_grain": 3.61,
+    "rolling_shear": 0.87
+   },
+   "side walls": {
+    "tension_across_grain": 3.32,
+    "shear_along_grain": 4.74,
+    "rolling_shear": 1.72
+   },
+   "rib": {
+    "tension_across_grain": 3.24,
+    "shear_along_grain": 5.46,
+    "rolling_shear": 0.52
+   },
+   "above the tenons": {
+    "tension_across_grain": 0.37,
+    "shear_along_grain": 3.81,
+    "rolling_shear": 0.47
+   }
+  },
+  "cover": {
+   "cover_mm": 7.0,
+   "shear_area_mm2": 420,
+   "strength_N": 5460,
+   "force_N": 123
+  }
+ },
+ "P05L minus": {
+  "joint": "P05L",
+  "id": "J01",
+  "direction": "minus",
+  "M_raw_Nm": 49.5,
+  "mode": "glue line / wood next to it",
+  "tenon_edge_stress": 72.9,
+  "edge_force_top_N": 122,
+  "edge_force_bottom_N": 476,
+  "zones": {
+   "elsewhere": {
+    "tension_across_grain": 5.99,
+    "shear_along_grain": 5.82,
+    "rolling_shear": 2.9
+   },
+   "blind wall": {
+    "tension_across_grain": 1.24,
+    "shear_along_grain": 3.38,
+    "rolling_shear": 0.44
+   },
+   "below the tenons": {
+    "tension_across_grain": 0.54,
+    "shear_along_grain": 3.51,
+    "rolling_shear": 0.39
+   },
+   "side walls": {
+    "tension_across_grain": 3.35,
+    "shear_along_grain": 4.87,
+    "rolling_shear": 1.94
+   },
+   "rib": {
+    "tension_across_grain": 2.93,
+    "shear_along_grain": 5.91,
+    "rolling_shear": 0.47
+   },
+   "above the tenons": {
+    "tension_across_grain": 4.11,
+    "shear_along_grain": 3.03,
+    "rolling_shear": 1.57
+   }
+  },
+  "cover": {
+   "cover_mm": 7.0,
+   "shear_area_mm2": 420,
+   "strength_N": 5460,
+   "force_N": 122
+  }
+ },
+ "P08f plus": {
+  "joint": "P08f",
+  "id": "J08",
+  "direction": "plus",
+  "M_raw_Nm": 25.1,
+  "mode": "glue line / wood next to it",
+  "tenon_edge_stress": 21.1,
+  "edge_force_top_N": 13,
+  "edge_force_bottom_N": 31,
+  "zones": {
+   "below the tenons": {
+    "tension_across_grain": 2.0,
+    "shear_along_grain": 2.43,
+    "rolling_shear": 0.53
+   },
+   "elsewhere": {
+    "tension_across_grain": 2.62,
+    "shear_along_grain": 3.35,
+    "rolling_shear": 0.71
+   },
+   "side walls": {
+    "tension_across_grain": 2.39,
+    "shear_along_grain": 3.21,
+    "rolling_shear": 1.36
+   },
+   "blind wall": {
+    "tension_across_grain": 1.78,
+    "shear_along_grain": 2.76,
+    "rolling_shear": 0.46
+   },
+   "above the tenons": {
+    "tension_across_grain": -0.03,
+    "shear_along_grain": 2.06,
+    "rolling_shear": 0.4
+   },
+   "rib": {
+    "tension_across_grain": 2.05,
+    "shear_along_grain": 2.73,
+    "rolling_shear": 0.81
+   }
+  },
+  "cover": {
+   "cover_mm": 7.0,
+   "shear_area_mm2": 252,
+   "strength_N": 3276,
+   "force_N": 13
+  }
+ },
+ "P08f minus": {
+  "joint": "P08f",
+  "id": "J08",
+  "direction": "minus",
+  "M_raw_Nm": 26.7,
+  "mode": "glue line / wood next to it",
+  "tenon_edge_stress": 27.6,
+  "edge_force_top_N": 92,
+  "edge_force_bottom_N": 248,
+  "zones": {
+   "below the tenons": {
+    "tension_across_grain": 0.24,
+    "shear_along_grain": 2.38,
+    "rolling_shear": 0.31
+   },
+   "elsewhere": {
+    "tension_across_grain": 2.33,
+    "shear_along_grain": 1.31,
+    "rolling_shear": 0.58
+   },
+   "side walls": {
+    "tension_across_grain": 2.61,
+    "shear_along_grain": 3.89,
+    "rolling_shear": 1.55
+   },
+   "blind wall": {
+    "tension_across_grain": 1.47,
+    "shear_along_grain": 2.94,
+    "rolling_shear": 0.54
+   },
+   "above the tenons": {
+    "tension_across_grain": 3.1,
+    "shear_along_grain": 2.61,
+    "rolling_shear": 1.03
+   },
+   "rib": {
+    "tension_across_grain": 2.2,
+    "shear_along_grain": 3.52,
+    "rolling_shear": 0.89
+   }
+  },
+  "cover": {
+   "cover_mm": 7.0,
+   "shear_area_mm2": 252,
+   "strength_N": 3276,
+   "force_N": 92
+  }
+ },
+ "P08r plus": {
+  "joint": "P08r",
+  "id": "J07",
+  "direction": "plus",
+  "M_raw_Nm": 63.6,
+  "mode": "glue line / wood next to it",
+  "tenon_edge_stress": 56.6,
+  "edge_force_top_N": 314,
+  "edge_force_bottom_N": 85,
+  "zones": {
+   "elsewhere": {
+    "tension_across_grain": 5.77,
+    "shear_along_grain": 5.21,
+    "rolling_shear": 2.92
+   },
+   "below the tenons": {
+    "tension_across_grain": 2.36,
+    "shear_along_grain": 3.27,
+    "rolling_shear": 0.93
+   },
+   "blind wall": {
+    "tension_across_grain": 1.23,
+    "shear_along_grain": 3.2,
+    "rolling_shear": 0.43
+   },
+   "side walls": {
+    "tension_across_grain": 3.43,
+    "shear_along_grain": 4.53,
+    "rolling_shear": 1.91
+   },
+   "above the tenons": {
+    "tension_across_grain": 0.47,
+    "shear_along_grain": 3.43,
+    "rolling_shear": 0.48
+   },
+   "rib": {
+    "tension_across_grain": 3.22,
+    "shear_along_grain": 5.17,
+    "rolling_shear": 0.48
+   }
+  }
+ },
+ "P08r minus": {
+  "joint": "P08r",
+  "id": "J07",
+  "direction": "minus",
+  "M_raw_Nm": 66.3,
+  "mode": "glue line / wood next to it",
+  "tenon_edge_stress": 57.1,
+  "edge_force_top_N": 95,
+  "edge_force_bottom_N": 337,
+  "zones": {
+   "elsewhere": {
+    "tension_across_grain": 5.39,
+    "shear_along_grain": 5.43,
+    "rolling_shear": 2.58
+   },
+   "below the tenons": {
+    "tension_across_grain": 0.45,
+    "shear_along_grain": 3.65,
+    "rolling_shear": 0.32
+   },
+   "blind wall": {
+    "tension_across_grain": 1.31,
+    "shear_along_grain": 3.36,
+    "rolling_shear": 0.38
+   },
+   "side walls": {
+    "tension_across_grain": 3.18,
+    "shear_along_grain": 4.64,
+    "rolling_shear": 1.73
+   },
+   "above the tenons": {
+    "tension_across_grain": 3.53,
+    "shear_along_grain": 4.48,
+    "rolling_shear": 1.22
+   },
+   "rib": {
+    "tension_across_grain": 3.27,
+    "shear_along_grain": 5.45,
+    "rolling_shear": 0.42
+   }
+  }
+ },
+ "P06L plus": {
+  "joint": "P06L",
+  "id": "J03",
+  "direction": "plus",
+  "M_raw_Nm": 31.9,
+  "mode": "glue line / wood next to it",
+  "tenon_edge_stress": 20.7,
+  "edge_force_top_N": 168,
+  "edge_force_bottom_N": 37,
+  "zones": {
+   "elsewhere": {
+    "tension_across_grain": 2.91,
+    "shear_along_grain": 3.19,
+    "rolling_shear": 0.75
+   },
+   "blind wall": {
+    "tension_across_grain": 1.82,
+    "shear_along_grain": 2.45,
+    "rolling_shear": 0.43
+   },
+   "below the tenons": {
+    "tension_across_grain": 2.04,
+    "shear_along_grain": 2.4,
+    "rolling_shear": 0.52
+   },
+   "side walls": {
+    "tension_across_grain": 2.67,
+    "shear_along_grain": 3.19,
+    "rolling_shear": 1.51
+   },
+   "rib": {
+    "tension_across_grain": 2.28,
+    "shear_along_grain": 2.72,
+    "rolling_shear": 1.04
+   },
+   "above the tenons": {
+    "tension_across_grain": 0.17,
+    "shear_along_grain": 2.25,
+    "rolling_shear": 0.31
+   }
+  }
+ },
+ "P06L minus": {
+  "joint": "P06L",
+  "id": "J03",
+  "direction": "minus",
+  "M_raw_Nm": 32.3,
+  "mode": "glue line / wood next to it",
+  "tenon_edge_stress": 20.8,
+  "edge_force_top_N": 39,
+  "edge_force_bottom_N": 171,
+  "zones": {
+   "elsewhere": {
+    "tension_across_grain": 2.83,
+    "shear_along_grain": 1.92,
+    "rolling_shear": 1.37
+   },
+   "blind wall": {
+    "tension_across_grain": 1.44,
+    "shear_along_grain": 2.45,
+    "rolling_shear": 0.43
+   },
+   "below the tenons": {
+    "tension_across_grain": 0.2,
+    "shear_along_grain": 2.42,
+    "rolling_shear": 0.27
+   },
+   "side walls": {
+    "tension_across_grain": 2.74,
+    "shear_along_grain": 3.19,
+    "rolling_shear": 1.39
+   },
+   "rib": {
+    "tension_across_grain": 2.45,
+    "shear_along_grain": 2.76,
+    "rolling_shear": 0.98
+   },
+   "above the tenons": {
+    "tension_across_grain": 2.92,
+    "shear_along_grain": 3.14,
+    "rolling_shear": 0.76
+   }
+  }
+ }
+}

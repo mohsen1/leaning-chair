@@ -1,0 +1,130 @@
+{
+ "model": "twin_2",
+ "tenons": {
+  "*": {
+   "T": 6.0,
+   "H": 26.0,
+   "LEN": 23.0,
+   "MD": 24.0,
+   "LO": 2.0,
+   "TW": 12.0
+  }
+ },
+ "stiffness_fe_Nmm_rad": {
+  "P06R": 10240000.0
+ },
+ "cases": [
+  {
+   "case": "S2",
+   "end": "P09r",
+   "joints": [
+    "J09"
+   ],
+   "load_factor": 1.288,
+   "use_raw": 0.776,
+   "mode": "glue line",
+   "runs": [
+    1.2883
+   ],
+   "use_v1": 1.401
+  },
+  {
+   "case": "S2",
+   "end": "P11r",
+   "joints": [
+    "J13"
+   ],
+   "load_factor": 1.751,
+   "use_raw": 0.571,
+   "mode": "glue line",
+   "runs": [
+    1.7513
+   ],
+   "use_v1": 0.955
+  },
+  {
+   "case": "S5a",
+   "end": "P05R",
+   "joints": [
+    "J02"
+   ],
+   "load_factor": 3.019,
+   "use_raw": 0.331,
+   "mode": "glue line",
+   "runs": [
+    3.0194
+   ],
+   "use_v1": 0.572
+  },
+  {
+   "case": "D1",
+   "end": "P09r",
+   "joints": [
+    "J09"
+   ],
+   "load_factor": 1.909,
+   "use_raw": 0.524,
+   "mode": "glue line",
+   "runs": [
+    1.909
+   ],
+   "use_v1": 0.95
+  },
+  {
+   "case": "U2",
+   "end": "P09r",
+   "joints": [
+    "J09"
+   ],
+   "load_factor": 2.434,
+   "use_raw": 0.411,
+   "mode": "glue line",
+   "runs": [
+    2.4345
+   ],
+   "use_v1": 0.759
+  },
+  {
+   "case": "D1",
+   "end": "P11r",
+   "joints": [
+    "J13"
+   ],
+   "load_factor": 2.626,
+   "use_raw": 0.381,
+   "mode": "glue line",
+   "runs": [
+    2.6257
+   ],
+   "use_v1": 0.641
+  },
+  {
+   "case": "S5a",
+   "end": "P06R",
+   "joints": [
+    "J04"
+   ],
+   "load_factor": 3.821,
+   "use_raw": 0.262,
+   "mode": "glue line",
+   "runs": [
+    3.821
+   ],
+   "use_v1": 0.446
+  },
+  {
+   "case": "S1",
+   "end": "P09r",
+   "joints": [
+    "J09"
+   ],
+   "load_factor": 5.251,
+   "use_raw": 0.19,
+   "mode": "glue line",
+   "runs": [
+    5.2508
+   ],
+   "use_v1": 0.399
+  }
+ ]
+}

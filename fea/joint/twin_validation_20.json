@@ -1,0 +1,25 @@
+{
+ "source": "Hajdarevic et al. 2020, BioResources 15(4) 8249-8267: beech corners, factory made, closing load, lever 205.06 mm.",
+ "length": 20,
+ "test_mean": {
+  "single": 216.8,
+  "double": 361.4
+ },
+ "test_ratio": 1.67,
+ "levels": {
+  "our chair level": {
+   "single": 92.1,
+   "single_tenon_stress": 34.0,
+   "double": 171.7,
+   "double_tenon_stress": 38.0,
+   "ratio": 1.86
+  },
+  "level of these factory joints": {
+   "single": 201.4,
+   "single_tenon_stress": 87.0,
+   "double": 390.5,
+   "double_tenon_stress": 97.0,
+   "ratio": 1.94
+  }
+ }
+}

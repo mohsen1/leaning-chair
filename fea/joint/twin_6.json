@@ -1,0 +1,101 @@
+{
+ "variant": "twin 6x20x23 open end",
+ "joint": "P07L",
+ "note": "7 mm cover",
+ "geometry": {
+  "T": 6.0,
+  "H": 20.0,
+  "LEN": 23.0,
+  "MD": 24.0,
+  "LO": 3.0,
+  "TW": 12.0
+ },
+ "info": {
+  "dof": 22314.0,
+  "npts": 772.0,
+  "ng": 584.0,
+  "nc": 188.0,
+  "t": 36.99034595489502
+ },
+ "strong+": {
+  "capacity": 64.7,
+  "mode": "glue line / wood next to it",
+  "glue": 64.7,
+  "runs": [
+   64.7,
+   64.1
+  ],
+  "tenon_stress": 66.4,
+  "post": {
+   "t90": 4.37,
+   "tauL": 5.8,
+   "tauR": 1.97,
+   "c90": 9.98
+  }
+ },
+ "seconds": 1440,
+ "strong-": {
+  "capacity": 63.7,
+  "mode": "glue line / wood next to it",
+  "glue": 63.7,
+  "runs": [
+   63.7,
+   63.6
+  ],
+  "tenon_stress": 81.2,
+  "post": {
+   "t90": 3.96,
+   "tauL": 6.29,
+   "tauR": 2.04,
+   "c90": 10.47
+  }
+ },
+ "weak+": {
+  "capacity": 42.4,
+  "mode": "glue line / wood next to it",
+  "glue": 42.4,
+  "runs": [
+   42.4,
+   42.4
+  ],
+  "tenon_stress": 34.7,
+  "post": {
+   "t90": 3.89,
+   "tauL": 7.01,
+   "tauR": 2.12,
+   "c90": 9.87
+  }
+ },
+ "weak-": {
+  "capacity": 43.1,
+  "mode": "glue line / wood next to it",
+  "glue": 43.1,
+  "runs": [
+   43.1,
+   42.7
+  ],
+  "tenon_stress": 34.1,
+  "post": {
+   "t90": 3.83,
+   "tauL": 6.98,
+   "tauR": 2.14,
+   "c90": 9.76
+  }
+ },
+ "withdrawal": {
+  "capacity": 4436.1,
+  "mode": "glue line / wood next to it",
+  "glue": 4436.1,
+  "runs": [
+   4436.1,
+   4423.4
+  ],
+  "tenon_stress": 33.5,
+  "post": {
+   "t90": 2.49,
+   "tauL": 7.37,
+   "tauR": 1.4,
+   "c90": 0.83
+  }
+ }
+}

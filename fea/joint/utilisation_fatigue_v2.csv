@@ -1,0 +1,15 @@
+joint,end,D1_use_of_fatigue_strength_mean,D2_use_of_fatigue_strength_mean,miner_EN12520_D1_D2_mean,years_heavy_user_mean,D1_use_of_fatigue_strength_p05,D2_use_of_fatigue_strength_p05,miner_EN12520_D1_D2_p05,years_heavy_user_p05
+J01,P05L,1.0,0.25,1.093,over 100,1.77,0.44,over 1000,under 0.1
+J02,P05R,0.18,0.49,0.0,over 100,0.32,0.85,0.065,28.4
+J03,P06L,1.11,0.18,8.174,38.2,1.96,0.31,over 1000,under 0.1
+J04,P06R,0.5,0.18,0.0,over 100,0.88,0.33,0.114,over 100
+J05,P07L,0.28,0.04,0.0,over 100,0.49,0.08,0.0,over 100
+J06,P07R,0.2,0.03,0.0,over 100,0.34,0.05,0.0,over 100
+J07,P08r,1.11,0.14,8.174,38.2,1.96,0.25,over 1000,under 0.1
+J08,P08f,1.0,0.25,1.093,over 100,1.77,0.44,over 1000,under 0.1
+J09,P09r,1.01,0.33,1.241,over 100,1.78,0.58,over 1000,under 0.1
+J10,P09f,0.68,0.77,0.015,over 100,1.2,1.35,743.815,under 0.1
+J11,P10r,0.34,0.03,0.0,over 100,0.6,0.05,0.001,over 100
+J12,P10f,0.32,0.03,0.0,over 100,0.57,0.06,0.0,over 100
+J13,P11r,0.77,0.13,0.015,over 100,1.36,0.23,843.619,6.3
+J14,P11f,0.58,0.19,0.0,over 100,1.02,0.34,1.328,over 100

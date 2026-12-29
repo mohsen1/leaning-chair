@@ -1,0 +1,156 @@
+{
+ "joints as calculated, spread 10 %": {
+  "J09": {
+   "as_calculated": 0.61,
+   "weaker": 0.39,
+   "do_not_build": 0.0
+  },
+  "J01": {
+   "as_calculated": 0.26,
+   "weaker": 0.72,
+   "do_not_build": 0.02
+  },
+  "J03": {
+   "as_calculated": 0.85,
+   "weaker": 0.15,
+   "do_not_build": 0.0
+  },
+  "all three types, the worst counts": {
+   "as_calculated": 0.14,
+   "weaker": 0.84,
+   "do_not_build": 0.02
+  }
+ },
+ "joints as calculated, spread 15 %": {
+  "J09": {
+   "as_calculated": 0.54,
+   "weaker": 0.43,
+   "do_not_build": 0.03
+  },
+  "J01": {
+   "as_calculated": 0.31,
+   "weaker": 0.6,
+   "do_not_build": 0.08
+  },
+  "J03": {
+   "as_calculated": 0.72,
+   "weaker": 0.26,
+   "do_not_build": 0.01
+  },
+  "all three types, the worst counts": {
+   "as_calculated": 0.12,
+   "weaker": 0.75,
+   "do_not_build": 0.13
+  }
+ },
+ "joints as calculated, spread 19 %": {
+  "J09": {
+   "as_calculated": 0.48,
+   "weaker": 0.44,
+   "do_not_build": 0.08
+  },
+  "J01": {
+   "as_calculated": 0.31,
+   "weaker": 0.54,
+   "do_not_build": 0.14
+  },
+  "J03": {
+   "as_calculated": 0.63,
+   "weaker": 0.33,
+   "do_not_build": 0.04
+  },
+  "all three types, the worst counts": {
+   "as_calculated": 0.09,
+   "weaker": 0.66,
+   "do_not_build": 0.24
+  }
+ },
+ "joints -10 %, spread 15 %": {
+  "J09": {
+   "as_calculated": 0.13,
+   "weaker": 0.59,
+   "do_not_build": 0.27
+  },
+  "J01": {
+   "as_calculated": 0.04,
+   "weaker": 0.52,
+   "do_not_build": 0.43
+  },
+  "J03": {
+   "as_calculated": 0.27,
+   "weaker": 0.57,
+   "do_not_build": 0.16
+  },
+  "all three types, the worst counts": {
+   "as_calculated": 0.0,
+   "weaker": 0.34,
+   "do_not_build": 0.65
+  }
+ },
+ "joints +10 %, spread 15 %": {
+  "J09": {
+   "as_calculated": 0.88,
+   "weaker": 0.12,
+   "do_not_build": 0.0
+  },
+  "J01": {
+   "as_calculated": 0.73,
+   "weaker": 0.27,
+   "do_not_build": 0.01
+  },
+  "J03": {
+   "as_calculated": 0.95,
+   "weaker": 0.05,
+   "do_not_build": 0.0
+  },
+  "all three types, the worst counts": {
+   "as_calculated": 0.61,
+   "weaker": 0.39,
+   "do_not_build": 0.01
+  }
+ },
+ "joints +20 %, spread 15 %": {
+  "J09": {
+   "as_calculated": 0.98,
+   "weaker": 0.02,
+   "do_not_build": 0.0
+  },
+  "J01": {
+   "as_calculated": 0.94,
+   "weaker": 0.06,
+   "do_not_build": 0.0
+  },
+  "J03": {
+   "as_calculated": 0.99,
+   "weaker": 0.01,
+   "do_not_build": 0.0
+  },
+  "all three types, the worst counts": {
+   "as_calculated": 0.92,
+   "weaker": 0.08,
+   "do_not_build": 0.0
+  }
+ },
+ "joints +30 %, spread 15 %": {
+  "J09": {
+   "as_calculated": 1.0,
+   "weaker": 0.0,
+   "do_not_build": 0.0
+  },
+  "J01": {
+   "as_calculated": 0.99,
+   "weaker": 0.01,
+   "do_not_build": 0.0
+  },
+  "J03": {
+   "as_calculated": 1.0,
+   "weaker": 0.0,
+   "do_not_build": 0.0
+  },
+  "all three types, the worst counts": {
+   "as_calculated": 0.99,
+   "weaker": 0.01,
+   "do_not_build": 0.0
+  }
+ }
+}

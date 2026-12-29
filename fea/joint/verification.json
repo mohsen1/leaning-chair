@@ -1,0 +1,91 @@
+{
+ "calculix_linear": {
+  "dof": 23262,
+  "load": "1 N.m strong axis",
+  "rotation_ofe": 0.0003678496100056674,
+  "rotation_ccx": 0.00036784960979989266,
+  "disp_rel_L2_diff": 1.0996362116348884e-07,
+  "t_ofe": 0.8,
+  "t_ccx": 1.3,
+  "stress_post_rel_L2_diff": 1.291511746992771e-07,
+  "stress_post_max_ofe": 0.9363044157063589,
+  "stress_post_max_ccx": 0.9363044474573815,
+  "stress_rail_rel_L2_diff": 1.3291510182761873e-07,
+  "stress_rail_max_ofe": 1.5487941635505131,
+  "stress_rail_max_ccx": 1.5487937597676078,
+  "stress_tenon_rel_L2_diff": 1.4388849014704892e-07,
+  "stress_tenon_max_ofe": 2.0076956203082785,
+  "stress_tenon_max_ccx": 2.00769592232933
+ },
+ "calculix_contact": {
+  "dof": 23262,
+  "load": "1 N.m strong axis",
+  "rotation_ofe": 0.0002871881774040699,
+  "rotation_ccx": 0.00028643483970923494,
+  "disp_rel_L2_diff": 0.004135172476931017,
+  "t_ofe": 3.6,
+  "t_ccx": 52.8,
+  "stress_post_rel_L2_diff": 0.0618595903667032,
+  "stress_post_max_ofe": 0.6385493592740321,
+  "stress_post_max_ccx": 0.6355149909189861,
+  "stress_rail_rel_L2_diff": 0.07941751401299342,
+  "stress_rail_max_ofe": 1.0152045965852876,
+  "stress_rail_max_ccx": 1.01096516687669,
+  "stress_tenon_rel_L2_diff": 0.01035204720631226,
+  "stress_tenon_max_ofe": 1.414805863743583,
+  "stress_tenon_max_ccx": 1.4089013972908375
+ },
+ "condensed_vs_merged": {
+  "merged_open": 0.0003678496100056674,
+  "merged_contact": 0.000286248352948537,
+  "condensed": [
+   {
+    "ks": 1000000.0,
+    "half": false,
+    "rotation_open": 0.00036793501284921817,
+    "ratio_open": 1.0002321678240993,
+    "rotation_contact": 0.000287224332530624,
+    "ratio_contact": 1.0034095552761573
+   },
+   {
+    "ks": 1000000.0,
+    "half": true,
+    "rotation_open": 0.00037420548595725557,
+    "ratio_open": 1.0172784632053578,
+    "rotation_contact": 0.0002886369957884483,
+    "ratio_contact": 1.008344651821772
+   },
+   {
+    "ks": 3540.0,
+    "half": true,
+    "rotation_open": 0.0003776623500202142,
+    "ratio_open": 1.026675956009293,
+    "rotation_contact": 0.0002900700871655666,
+    "ratio_contact": 1.013351113386901
+   }
+  ]
+ },
+ "patch_test": {
+  "interior_nodes": 110,
+  "max_rel_disp_error": 5.2919120332949295e-11,
+  "max_rel_stress_error": 5.893708701743432e-10
+ },
+ "cantilever": [
+  {
+   "lc": 15.0,
+   "dof": 3381,
+   "tip_mm": 1.5287217880667283,
+   "timoshenko_mm": 1.5336871377529075,
+   "tip_ratio": 0.9967624754984552,
+   "bending_stress_ratio": 1.0000445472960238
+  },
+  {
+   "lc": 10.0,
+   "dof": 10848,
+   "tip_mm": 1.5300269647240325,
+   "timoshenko_mm": 1.5336871377529075,
+   "tip_ratio": 0.9976134813034699,
+   "bending_stress_ratio": 1.0000521004278906
+  }
+ ]
+}

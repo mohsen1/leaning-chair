@@ -1,0 +1,37 @@
+{
+ "variant": "twin 7x26x25, rib 6",
+ "joint": "P06R",
+ "note": "side walls 5 mm, blind wall 4 mm",
+ "geometry": {
+  "T": 7.0,
+  "H": 26.0,
+  "LEN": 25.0,
+  "MD": 26.0,
+  "LO": 2.0,
+  "TW": 13.0
+ },
+ "info": {
+  "dof": 26664.0,
+  "npts": 799.0,
+  "ng": 624.0,
+  "nc": 175.0,
+  "t": 53.32972311973572
+ },
+ "strong+": {
+  "capacity": 95.6,
+  "mode": "glue line / wood next to it",
+  "glue": 95.6,
+  "runs": [
+   95.6,
+   95.6
+  ],
+  "tenon_stress": 64.3,
+  "post": {
+   "t90": 4.29,
+   "tauL": 6.21,
+   "tauR": 2.12,
+   "c90": 9.99
+  }
+ },
+ "seconds": 125
+}

@@ -1,0 +1,34 @@
+variant,joint,note,M_plus,mode_plus,glue_plus,tenon_stress_plus,k_fe_plus,M_minus,mode_minus,glue_minus,tenon_stress_minus,k_fe_minus
+A base 10x24x23,P06R,joinery v1,48.2,glue line / wood next to it,48.2,64.0,6964000.0,48.1,glue line / wood next to it,48.1,64.0,6972000.0
+A length 20,P06R,blind wall 9 mm,43.6,glue line / wood next to it,43.6,58.0,6785000.0,43.7,glue line / wood next to it,43.7,57.0,6773000.0
+A length 25,P06R,blind wall 4 mm,51.1,glue line / wood next to it,51.1,68.0,7086000.0,50.8,glue line / wood next to it,50.8,68.0,7076000.0
+A height 20,P06R,,41.4,glue line / wood next to it,41.4,73.0,5614000.0,41.2,glue line / wood next to it,41.2,74.0,5596000.0
+A height 22,P06R,,44.9,glue line / wood next to it,44.9,69.0,6279000.0,44.5,glue line / wood next to it,44.5,69.0,6279000.0
+A height 26,P06R,2 mm shoulders top and bottom,52.9,glue line / wood next to it,52.9,61.0,7767000.0,52.5,glue line / wood next to it,52.5,61.0,7764000.0
+A thickness 8,P06R,side walls 11 mm,44.4,glue line / wood next to it,44.4,71.0,6573000.0,44.2,glue line / wood next to it,44.2,70.0,6569000.0
+A thickness 12,P06R,side walls 9 mm,53.1,glue line / wood next to it,53.1,61.0,7334000.0,52.4,glue line / wood next to it,52.4,60.0,7332000.0
+A shoulder gap,P06R,shoulder does not touch: bad fit,40.6,glue line / wood next to it,40.6,55.0,4367000.0,40.7,glue line / wood next to it,40.7,55.0,4367000.0
+A shoulder glued,P06R,"glue on the shoulder, end grain to side grain",51.3,glue line / wood next to it,51.3,66.0,11750000.0,52.0,glue line / wood next to it,52.0,67.0,11750000.0
+A clearance 0.05,P06R,"total, thickness direction",49.0,glue line / wood next to it,49.0,64.0,6998000.0,48.8,glue line / wood next to it,48.8,65.0,7006000.0
+A clearance 0.20,P06R,,47.9,glue line / wood next to it,47.9,63.0,6903000.0,47.6,glue line / wood next to it,47.6,63.0,6912000.0
+A clearance 0.30,P06R,,47.3,glue line / wood next to it,47.3,63.0,6848000.0,47.1,glue line / wood next to it,47.1,62.0,6856000.0
+A best 12x26x25,P06R,"largest hidden tenon: side walls 9 mm, blind wall 4 mm",59.4,glue line / wood next to it,59.4,59.0,8358000.0,59.9,glue line / wood next to it,59.9,60.0,8323000.0
+A 12x26x23,P06R,"side walls 9 mm, blind wall 6 mm",56.0,glue line / wood next to it,56.0,56.0,8149000.0,56.1,glue line / wood next to it,56.1,56.0,8149000.0
+A edges unglued,P06R,only the flat cheeks bonded,23.9,glue line / wood next to it,23.9,32.0,5261000.0,23.8,glue line / wood next to it,23.8,31.0,5255000.0
+B base 10x20x23,P07L,"joinery v1, 7 mm cover",42.1,glue line / wood next to it,42.1,65.0,5041000.0,39.7,glue line / wood next to it,39.7,78.0,4449000.0
+B length 25,P07L,,44.1,glue line / wood next to it,44.1,68.0,5096000.0,41.5,glue line / wood next to it,41.5,83.0,4505000.0
+B height 22,P07L,5 mm cover,42.6,glue line / wood next to it,42.6,59.0,5204000.0,44.4,glue line / wood next to it,44.4,73.0,5365000.0
+B height 22 low,P07L,"6 mm cover, 2 mm lower shoulder",44.5,glue line / wood next to it,44.5,60.0,5615000.0,43.5,glue line / wood next to it,43.5,73.0,4972000.0
+B best 12x22x25,P07L,"5 mm cover, blind wall 4 mm",47.4,glue line / wood next to it,47.4,60.0,5509000.0,50.3,glue line / wood next to it,50.3,75.0,5730000.0
+B 12x22x23,P07L,5 mm cover,44.9,glue line / wood next to it,44.9,58.0,5415000.0,47.9,glue line / wood next to it,47.9,71.0,5609000.0
+B shoulder glued,P07L,,44.4,glue line / wood next to it,44.4,68.0,8544000.0,45.8,glue line / wood next to it,45.8,92.0,8574000.0
+FL v1,P05L,corner front left: 23 + 13.5 mm,37.0,glue line / wood next to it,37.0,48.0,4588000.0,34.3,glue line / wood next to it,34.3,58.0,4040000.0
+FL v1,P08f,corner front left: 23 + 13.5 mm,23.2,glue line / wood next to it,23.2,30.0,4030000.0,25.5,glue line / wood next to it,25.5,40.0,3665000.0
+FL interlocked,P05L,both 13.5 mm full height + 23 mm half height,25.0,glue line / wood next to it,25.0,32.0,4257000.0,31.2,glue line / wood next to it,31.2,52.0,3763000.0
+FL interlocked,P08f,both 13.5 mm full height + 23 mm half height,34.5,glue line / wood next to it,34.5,45.0,4191000.0,27.1,glue line / wood next to it,27.1,44.0,3762000.0
+FL thin 8 mm,P05L,"8 mm tenons, 6 mm side walls, short tenon 15.5",34.9,glue line / wood next to it,34.9,57.0,4211000.0,31.9,glue line / wood next to it,31.9,67.0,3662000.0
+FL thin 8 mm,P08f,"8 mm tenons, 6 mm side walls, short tenon 15.5",26.9,glue line / wood next to it,26.9,43.0,3912000.0,26.1,glue line / wood next to it,26.1,52.0,3582000.0
+RL v1,P08r,corner rear left: 23 + 13.5 mm,41.9,glue line / wood next to it,41.9,50.0,6261000.0,43.7,glue line / wood next to it,43.7,50.0,6452000.0
+RL v1,P06L,corner rear left: 23 + 13.5 mm,29.7,glue line / wood next to it,29.7,26.0,5844000.0,30.0,glue line / wood next to it,30.0,27.0,5897000.0
+RL interlocked,P08r,,26.5,glue line / wood next to it,26.5,29.0,5437000.0,38.5,glue line / wood next to it,38.5,42.0,5806000.0
+RL interlocked,P06L,,39.1,glue line / wood next to it,39.1,37.0,6249000.0,31.7,glue line / wood next to it,31.7,29.0,6221000.0

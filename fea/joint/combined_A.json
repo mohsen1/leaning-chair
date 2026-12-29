@@ -1,0 +1,1435 @@
+{
+ "S2 P09r": {
+  "case": "S2",
+  "end": "P09r",
+  "joints": [
+   "J09"
+  ],
+  "forces": {
+   "J09": {
+    "N_N": 306.5,
+    "Vy_N": -532.6,
+    "Vt_N": 86.6,
+    "T_Nm": -5.3,
+    "M_strong_Nm": -51.2,
+    "M_weak_Nm": 2.0
+   }
+  },
+  "load_factor_raw": 1.299,
+  "use_of_mean": 0.963,
+  "mode": "glue line / wood next to it",
+  "runs": [
+   1.299,
+   1.288
+  ],
+  "tenon_edge_stress_at_failure": 50.5,
+  "key": "f0b5206be6",
+  "post_wood_at_load": {
+   "t90": 3.3,
+   "tauL": 3.64,
+   "tauR": 1.31,
+   "c90": 5.81
+  }
+ },
+ "S2 P11r": {
+  "case": "S2",
+  "end": "P11r",
+  "joints": [
+   "J13"
+  ],
+  "forces": {
+   "J13": {
+    "N_N": -379.4,
+    "Vy_N": -245.1,
+    "Vt_N": 25.5,
+    "T_Nm": -3.0,
+    "M_strong_Nm": -48.8,
+    "M_weak_Nm": 4.7
+   }
+  },
+  "load_factor_raw": 1.657,
+  "use_of_mean": 0.754,
+  "mode": "glue line / wood next to it",
+  "runs": [
+   1.657,
+   1.647
+  ],
+  "tenon_edge_stress_at_failure": 62.5,
+  "key": "17c66d860d",
+  "post_wood_at_load": {
+   "t90": 2.71,
+   "tauL": 3.27,
+   "tauR": 1.17,
+   "c90": 6.37
+  }
+ },
+ "S2 P05R": {
+  "case": "S2",
+  "end": "P05R",
+  "joints": [
+   "J02"
+  ],
+  "forces": {
+   "J02": {
+    "N_N": 14.9,
+    "Vy_N": -38.0,
+    "Vt_N": -20.2,
+    "T_Nm": 1.6,
+    "M_strong_Nm": -5.6,
+    "M_weak_Nm": -4.2
+   }
+  },
+  "use_of_mean": 0.286,
+  "mode": "light load: sum of single-load shares, safe side",
+  "key": "c2947e8551"
+ },
+ "S2 P06R": {
+  "case": "S2",
+  "end": "P06R",
+  "joints": [
+   "J04"
+  ],
+  "forces": {
+   "J04": {
+    "N_N": -71.6,
+    "Vy_N": -140.8,
+    "Vt_N": -38.3,
+    "T_Nm": 1.4,
+    "M_strong_Nm": -28.7,
+    "M_weak_Nm": -4.6
+   }
+  },
+  "load_factor_raw": 2.622,
+  "use_of_mean": 0.477,
+  "mode": "glue line / wood next to it",
+  "runs": [
+   2.622,
+   2.616
+  ],
+  "tenon_edge_stress_at_failure": 61.2,
+  "key": "691c147e5e",
+  "post_wood_at_load": {
+   "t90": 1.38,
+   "tauL": 1.93,
+   "tauR": 0.74,
+   "c90": 3.73
+  }
+ },
+ "S2 P11f": {
+  "case": "S2",
+  "end": "P11f",
+  "joints": [
+   "J14"
+  ],
+  "forces": {
+   "J14": {
+    "N_N": -379.4,
+    "Vy_N": 245.1,
+    "Vt_N": -25.5,
+    "T_Nm": 3.0,
+    "M_strong_Nm": 34.5,
+    "M_weak_Nm": -4.0
+   }
+  },
+  "load_factor_raw": 2.366,
+  "use_of_mean": 0.528,
+  "mode": "glue line / wood next to it",
+  "runs": [
+   2.366,
+   2.359
+  ],
+  "tenon_edge_stress_at_failure": 64.0,
+  "key": "fa5d521535",
+  "post_wood_at_load": {
+   "t90": 1.76,
+   "tauL": 2.29,
+   "tauR": 0.95,
+   "c90": 4.64
+  }
+ },
+ "S5a P09r": {
+  "case": "S5a",
+  "end": "P09r",
+  "joints": [
+   "J09"
+  ],
+  "forces": {
+   "J09": {
+    "N_N": -54.0,
+    "Vy_N": -200.1,
+    "Vt_N": 10.5,
+    "T_Nm": -4.3,
+    "M_strong_Nm": -6.2,
+    "M_weak_Nm": 0.5
+   }
+  },
+  "load_factor_raw": 6.135,
+  "use_of_mean": 0.204,
+  "mode": "glue line / wood next to it",
+  "runs": [
+   6.135,
+   5.994
+  ],
+  "tenon_edge_stress_at_failure": 24.9,
+  "key": "d373b566be",
+  "post_wood_at_load": {
+   "t90": 0.58,
+   "tauL": 0.91,
+   "tauR": 0.28,
+   "c90": 1.02
+  }
+ },
+ "S5a P11r": {
+  "case": "S5a",
+  "end": "P11r",
+  "joints": [
+   "J13"
+  ],
+  "forces": {
+   "J13": {
+    "N_N": 70.7,
+    "Vy_N": -0.2,
+    "Vt_N": -6.5,
+    "T_Nm": 1.2,
+    "M_strong_Nm": -0.8,
+    "M_weak_Nm": -0.9
+   }
+  },
+  "use_of_mean": 0.109,
+  "mode": "light load: sum of single-load shares, safe side",
+  "key": "e156d0a2a6"
+ },
+ "S5a P05R": {
+  "case": "S5a",
+  "end": "P05R",
+  "joints": [
+   "J02"
+  ],
+  "forces": {
+   "J02": {
+    "N_N": -238.9,
+    "Vy_N": -191.9,
+    "Vt_N": 29.3,
+    "T_Nm": -0.3,
+    "M_strong_Nm": -58.0,
+    "M_weak_Nm": 1.2
+   }
+  },
+  "load_factor_raw": 1.48,
+  "use_of_mean": 0.844,
+  "mode": "glue line / wood next to it",
+  "runs": [
+   1.48,
+   1.476
+  ],
+  "tenon_edge_stress_at_failure": 64.1,
+  "key": "84b6bef8e9",
+  "post_wood_at_load": {
+   "t90": 3.01,
+   "tauL": 3.91,
+   "tauR": 1.38,
+   "c90": 6.87
+  }
+ },
+ "S5a P06R": {
+  "case": "S5a",
+  "end": "P06R",
+  "joints": [
+   "J04"
+  ],
+  "forces": {
+   "J04": {
+    "N_N": -298.4,
+    "Vy_N": -175.0,
+    "Vt_N": -15.4,
+    "T_Nm": 0.1,
+    "M_strong_Nm": -43.0,
+    "M_weak_Nm": 1.1
+   }
+  },
+  "load_factor_raw": 2.046,
+  "use_of_mean": 0.611,
+  "mode": "glue line / wood next to it",
+  "runs": [
+   2.046,
+   2.043
+  ],
+  "tenon_edge_stress_at_failure": 65.2,
+  "key": "c4dd697cbc",
+  "post_wood_at_load": {
+   "t90": 2.17,
+   "tauL": 2.88,
+   "tauR": 0.99,
+   "c90": 5.22
+  }
+ },
+ "S5a P11f": {
+  "case": "S5a",
+  "end": "P11f",
+  "joints": [
+   "J14"
+  ],
+  "forces": {
+   "J14": {
+    "N_N": 70.7,
+    "Vy_N": 0.2,
+    "Vt_N": 6.5,
+    "T_Nm": -1.2,
+    "M_strong_Nm": -0.7,
+    "M_weak_Nm": 1.3
+   }
+  },
+  "use_of_mean": 0.116,
+  "mode": "light load: sum of single-load shares, safe side",
+  "key": "ecdbda1c96"
+ },
+ "S5b P09r": {
+  "case": "S5b",
+  "end": "P09r",
+  "joints": [
+   "J09"
+  ],
+  "forces": {
+   "J09": {
+    "N_N": -100.2,
+    "Vy_N": -323.2,
+    "Vt_N": 32.5,
+    "T_Nm": -0.2,
+    "M_strong_Nm": -10.2,
+    "M_weak_Nm": 0.4
+   }
+  },
+  "load_factor_raw": 5.693,
+  "use_of_mean": 0.22,
+  "mode": "glue line / wood next to it",
+  "runs": [
+   5.693,
+   5.685
+  ],
+  "tenon_edge_stress_at_failure": 39.7,
+  "key": "ab45239b3c",
+  "post_wood_at_load": {
+   "t90": 0.55,
+   "tauL": 0.68,
+   "tauR": 0.25,
+   "c90": 1.39
+  }
+ },
+ "S5b P11r": {
+  "case": "S5b",
+  "end": "P11r",
+  "joints": [
+   "J13"
+  ],
+  "forces": {
+   "J13": {
+    "N_N": 101.6,
+    "Vy_N": -0.3,
+    "Vt_N": -6.2,
+    "T_Nm": 0.9,
+    "M_strong_Nm": -1.1,
+    "M_weak_Nm": -1.0
+   }
+  },
+  "use_of_mean": 0.11,
+  "mode": "light load: sum of single-load shares, safe side",
+  "key": "1b5e0cd764"
+ },
+ "S5b P05R": {
+  "case": "S5b",
+  "end": "P05R",
+  "joints": [
+   "J02"
+  ],
+  "forces": {
+   "J02": {
+    "N_N": -68.4,
+    "Vy_N": 87.7,
+    "Vt_N": 7.8,
+    "T_Nm": -0.5,
+    "M_strong_Nm": -4.9,
+    "M_weak_Nm": 0.1
+   }
+  },
+  "use_of_mean": 0.148,
+  "mode": "light load: sum of single-load shares, safe side",
+  "key": "a6bf63f06f"
+ },
+ "S5b P06R": {
+  "case": "S5b",
+  "end": "P06R",
+  "joints": [
+   "J04"
+  ],
+  "forces": {
+   "J04": {
+    "N_N": -86.2,
+    "Vy_N": 66.2,
+    "Vt_N": 0.7,
+    "T_Nm": -0.0,
+    "M_strong_Nm": 2.1,
+    "M_weak_Nm": 0.6
+   }
+  },
+  "use_of_mean": 0.08,
+  "mode": "light load: sum of single-load shares, safe side",
+  "key": "cb21f7ce1d"
+ },
+ "S5b P11f": {
+  "case": "S5b",
+  "end": "P11f",
+  "joints": [
+   "J14"
+  ],
+  "forces": {
+   "J14": {
+    "N_N": 101.6,
+    "Vy_N": 0.3,
+    "Vt_N": 6.2,
+    "T_Nm": -0.9,
+    "M_strong_Nm": -1.0,
+    "M_weak_Nm": 1.1
+   }
+  },
+  "use_of_mean": 0.109,
+  "mode": "light load: sum of single-load shares, safe side",
+  "key": "fff8bca5ce"
+ },
+ "D1 P09r": {
+  "case": "D1",
+  "end": "P09r",
+  "joints": [
+   "J09"
+  ],
+  "forces": {
+   "J09": {
+    "N_N": 201.7,
+    "Vy_N": -372.8,
+    "Vt_N": 60.2,
+    "T_Nm": -3.6,
+    "M_strong_Nm": -34.6,
+    "M_weak_Nm": 1.4
+   }
+  },
+  "load_factor_raw": 1.914,
+  "use_of_mean": 0.653,
+  "mode": "glue line / wood next to it",
+  "runs": [
+   1.914,
+   1.899
+  ],
+  "tenon_edge_stress_at_failure": 50.3,
+  "key": "c0dde5ad32",
+  "post_wood_at_load": {
+   "t90": 2.23,
+   "tauL": 2.47,
+   "tauR": 0.89,
+   "c90": 3.94
+  }
+ },
+ "D1 P11r": {
+  "case": "D1",
+  "end": "P11r",
+  "joints": [
+   "J13"
+  ],
+  "forces": {
+   "J13": {
+    "N_N": -250.9,
+    "Vy_N": -163.5,
+    "Vt_N": 16.0,
+    "T_Nm": -1.9,
+    "M_strong_Nm": -32.6,
+    "M_weak_Nm": 2.9
+   }
+  },
+  "load_factor_raw": 2.496,
+  "use_of_mean": 0.501,
+  "mode": "glue line / wood next to it",
+  "runs": [
+   2.496,
+   2.493
+  ],
+  "tenon_edge_stress_at_failure": 62.4,
+  "key": "0d0e362298",
+  "post_wood_at_load": {
+   "t90": 1.8,
+   "tauL": 2.18,
+   "tauR": 0.77,
+   "c90": 4.21
+  }
+ },
+ "D1 P05R": {
+  "case": "D1",
+  "end": "P05R",
+  "joints": [
+   "J02"
+  ],
+  "forces": {
+   "J02": {
+    "N_N": 13.2,
+    "Vy_N": -26.5,
+    "Vt_N": -12.4,
+    "T_Nm": 0.9,
+    "M_strong_Nm": -3.6,
+    "M_weak_Nm": -2.7
+   }
+  },
+  "load_factor_raw": 11.461,
+  "use_of_mean": 0.109,
+  "mode": "glue line / wood next to it",
+  "runs": [
+   11.461,
+   11.46
+  ],
+  "tenon_edge_stress_at_failure": 47.0,
+  "key": "be1faf2800",
+  "post_wood_at_load": {
+   "t90": 0.28,
+   "tauL": 0.43,
+   "tauR": 0.15,
+   "c90": 0.78
+  }
+ },
+ "D1 P06R": {
+  "case": "D1",
+  "end": "P06R",
+  "joints": [
+   "J04"
+  ],
+  "forces": {
+   "J04": {
+    "N_N": -51.3,
+    "Vy_N": -97.2,
+    "Vt_N": -24.5,
+    "T_Nm": 0.8,
+    "M_strong_Nm": -19.9,
+    "M_weak_Nm": -2.9
+   }
+  },
+  "load_factor_raw": 3.85,
+  "use_of_mean": 0.325,
+  "mode": "glue line / wood next to it",
+  "runs": [
+   3.85,
+   3.835
+  ],
+  "tenon_edge_stress_at_failure": 61.7,
+  "key": "f9b00da288",
+  "post_wood_at_load": {
+   "t90": 0.95,
+   "tauL": 1.34,
+   "tauR": 0.51,
+   "c90": 2.55
+  }
+ },
+ "D1 P11f": {
+  "case": "D1",
+  "end": "P11f",
+  "joints": [
+   "J14"
+  ],
+  "forces": {
+   "J14": {
+    "N_N": -250.9,
+    "Vy_N": 163.5,
+    "Vt_N": -16.0,
+    "T_Nm": 1.9,
+    "M_strong_Nm": 23.0,
+    "M_weak_Nm": -2.5
+   }
+  },
+  "load_factor_raw": 3.554,
+  "use_of_mean": 0.352,
+  "mode": "glue line / wood next to it",
+  "runs": [
+   3.554,
+   3.546
+  ],
+  "tenon_edge_stress_at_failure": 63.9,
+  "key": "c3c053209d",
+  "post_wood_at_load": {
+   "t90": 1.16,
+   "tauL": 1.53,
+   "tauR": 0.63,
+   "c90": 3.07
+  }
+ },
+ "S4 P09r": {
+  "case": "S4",
+  "end": "P09r",
+  "joints": [
+   "J09"
+  ],
+  "forces": {
+   "J09": {
+    "N_N": 83.4,
+    "Vy_N": -187.5,
+    "Vt_N": -20.0,
+    "T_Nm": -1.4,
+    "M_strong_Nm": 7.1,
+    "M_weak_Nm": -3.2
+   }
+  },
+  "load_factor_raw": 8.015,
+  "use_of_mean": 0.156,
+  "mode": "glue line / wood next to it",
+  "runs": [
+   8.015,
+   7.958
+  ],
+  "tenon_edge_stress_at_failure": 59.8,
+  "key": "3879bed85b",
+  "post_wood_at_load": {
+   "t90": 0.52,
+   "tauL": 0.66,
+   "tauR": 0.26,
+   "c90": 1.16
+  }
+ },
+ "S4 P11r": {
+  "case": "S4",
+  "end": "P11r",
+  "joints": [
+   "J13"
+  ],
+  "forces": {
+   "J13": {
+    "N_N": -288.1,
+    "Vy_N": 169.8,
+    "Vt_N": -22.2,
+    "T_Nm": 1.7,
+    "M_strong_Nm": 21.9,
+    "M_weak_Nm": -4.8
+   }
+  },
+  "load_factor_raw": 3.606,
+  "use_of_mean": 0.347,
+  "mode": "glue line / wood next to it",
+  "runs": [
+   3.606,
+   3.594
+  ],
+  "tenon_edge_stress_at_failure": 65.5,
+  "key": "80da8aa38d",
+  "post_wood_at_load": {
+   "t90": 1.21,
+   "tauL": 1.63,
+   "tauR": 0.65,
+   "c90": 3.33
+  }
+ },
+ "S4 P05R": {
+  "case": "S4",
+  "end": "P05R",
+  "joints": [
+   "J02"
+  ],
+  "forces": {
+   "J02": {
+    "N_N": -50.0,
+    "Vy_N": -108.6,
+    "Vt_N": 21.2,
+    "T_Nm": -0.7,
+    "M_strong_Nm": -23.2,
+    "M_weak_Nm": 2.5
+   }
+  },
+  "load_factor_raw": 3.348,
+  "use_of_mean": 0.373,
+  "mode": "glue line / wood next to it",
+  "runs": [
+   3.348,
+   3.33
+  ],
+  "tenon_edge_stress_at_failure": 61.7,
+  "key": "16f4bdc4f0",
+  "post_wood_at_load": {
+   "t90": 1.33,
+   "tauL": 1.56,
+   "tauR": 0.6,
+   "c90": 2.98
+  }
+ },
+ "S4 P06R": {
+  "case": "S4",
+  "end": "P06R",
+  "joints": [
+   "J04"
+  ],
+  "forces": {
+   "J04": {
+    "N_N": -45.6,
+    "Vy_N": -20.1,
+    "Vt_N": 204.8,
+    "T_Nm": -0.4,
+    "M_strong_Nm": -3.2,
+    "M_weak_Nm": 5.8
+   }
+  },
+  "load_factor_raw": 6.68,
+  "use_of_mean": 0.187,
+  "mode": "glue line / wood next to it",
+  "runs": [
+   6.68,
+   6.537
+  ],
+  "tenon_edge_stress_at_failure": 36.4,
+  "key": "15cb4845cb",
+  "post_wood_at_load": {
+   "t90": 0.56,
+   "tauL": 0.94,
+   "tauR": 0.31,
+   "c90": 1.45
+  }
+ },
+ "S4 P11f": {
+  "case": "S4",
+  "end": "P11f",
+  "joints": [
+   "J14"
+  ],
+  "forces": {
+   "J14": {
+    "N_N": -288.1,
+    "Vy_N": -169.8,
+    "Vt_N": 22.2,
+    "T_Nm": -1.7,
+    "M_strong_Nm": -35.9,
+    "M_weak_Nm": 2.8
+   }
+  },
+  "load_factor_raw": 2.31,
+  "use_of_mean": 0.541,
+  "mode": "glue line / wood next to it",
+  "runs": [
+   2.31,
+   2.303
+  ],
+  "tenon_edge_stress_at_failure": 62.9,
+  "key": "e50e8f4d14",
+  "post_wood_at_load": {
+   "t90": 1.94,
+   "tauL": 2.4,
+   "tauR": 0.85,
+   "c90": 4.57
+  }
+ },
+ "U2 P09r": {
+  "case": "U2",
+  "end": "P09r",
+  "joints": [
+   "J09"
+  ],
+  "forces": {
+   "J09": {
+    "N_N": 67.6,
+    "Vy_N": -420.9,
+    "Vt_N": 57.7,
+    "T_Nm": -3.4,
+    "M_strong_Nm": -24.2,
+    "M_weak_Nm": 0.9
+   }
+  },
+  "load_factor_raw": 2.522,
+  "use_of_mean": 0.496,
+  "mode": "glue line / wood next to it",
+  "runs": [
+   2.522,
+   2.51
+  ],
+  "tenon_edge_stress_at_failure": 44.9,
+  "key": "e6a6724735",
+  "post_wood_at_load": {
+   "t90": 1.59,
+   "tauL": 1.78,
+   "tauR": 0.62,
+   "c90": 2.96
+  }
+ },
+ "U2 P11r": {
+  "case": "U2",
+  "end": "P11r",
+  "joints": [
+   "J13"
+  ],
+  "forces": {
+   "J13": {
+    "N_N": -93.1,
+    "Vy_N": -84.4,
+    "Vt_N": 7.4,
+    "T_Nm": -1.1,
+    "M_strong_Nm": -17.6,
+    "M_weak_Nm": 1.3
+   }
+  },
+  "load_factor_raw": 4.542,
+  "use_of_mean": 0.275,
+  "mode": "glue line / wood next to it",
+  "runs": [
+   4.542,
+   4.532
+  ],
+  "tenon_edge_stress_at_failure": 61.1,
+  "key": "bf94f6dad2",
+  "post_wood_at_load": {
+   "t90": 0.99,
+   "tauL": 1.18,
+   "tauR": 0.42,
+   "c90": 2.19
+  }
+ },
+ "U2 P05R": {
+  "case": "U2",
+  "end": "P05R",
+  "joints": [
+   "J02"
+  ],
+  "forces": {
+   "J02": {
+    "N_N": -27.1,
+    "Vy_N": -27.5,
+    "Vt_N": -5.8,
+    "T_Nm": 0.4,
+    "M_strong_Nm": -7.0,
+    "M_weak_Nm": -1.6
+   }
+  },
+  "load_factor_raw": 10.473,
+  "use_of_mean": 0.119,
+  "mode": "glue line / wood next to it",
+  "runs": [
+   10.473,
+   10.426
+  ],
+  "tenon_edge_stress_at_failure": 62.0,
+  "key": "56d493ceee",
+  "post_wood_at_load": {
+   "t90": 0.35,
+   "tauL": 0.48,
+   "tauR": 0.19,
+   "c90": 0.99
+  }
+ },
+ "U2 P06R": {
+  "case": "U2",
+  "end": "P06R",
+  "joints": [
+   "J04"
+  ],
+  "forces": {
+   "J04": {
+    "N_N": -60.5,
+    "Vy_N": -80.8,
+    "Vt_N": -15.0,
+    "T_Nm": 0.3,
+    "M_strong_Nm": -17.8,
+    "M_weak_Nm": -1.7
+   }
+  },
+  "load_factor_raw": 4.524,
+  "use_of_mean": 0.276,
+  "mode": "glue line / wood next to it",
+  "runs": [
+   4.524,
+   4.516
+  ],
+  "tenon_edge_stress_at_failure": 62.9,
+  "key": "daf58b6659",
+  "post_wood_at_load": {
+   "t90": 0.86,
+   "tauL": 1.2,
+   "tauR": 0.44,
+   "c90": 2.15
+  }
+ },
+ "U2 P11f": {
+  "case": "U2",
+  "end": "P11f",
+  "joints": [
+   "J14"
+  ],
+  "forces": {
+   "J14": {
+    "N_N": -93.1,
+    "Vy_N": 84.4,
+    "Vt_N": -7.4,
+    "T_Nm": 1.1,
+    "M_strong_Nm": 11.1,
+    "M_weak_Nm": -1.2
+   }
+  },
+  "load_factor_raw": 7.052,
+  "use_of_mean": 0.177,
+  "mode": "glue line / wood next to it",
+  "runs": [
+   7.052,
+   7.031
+  ],
+  "tenon_edge_stress_at_failure": 61.5,
+  "key": "4158d95340",
+  "post_wood_at_load": {
+   "t90": 0.58,
+   "tauL": 0.74,
+   "tauR": 0.31,
+   "c90": 1.47
+  }
+ },
+ "U1 P09r": {
+  "case": "U1",
+  "end": "P09r",
+  "joints": [
+   "J09"
+  ],
+  "forces": {
+   "J09": {
+    "N_N": -85.3,
+    "Vy_N": -272.9,
+    "Vt_N": 27.0,
+    "T_Nm": -2.5,
+    "M_strong_Nm": -8.3,
+    "M_weak_Nm": 0.1
+   }
+  },
+  "load_factor_raw": 6.03,
+  "use_of_mean": 0.207,
+  "mode": "glue line / wood next to it",
+  "runs": [
+   6.03,
+   6.02
+  ],
+  "tenon_edge_stress_at_failure": 33.9,
+  "key": "8dbceafba5",
+  "post_wood_at_load": {
+   "t90": 0.57,
+   "tauL": 0.68,
+   "tauR": 0.22,
+   "c90": 1.26
+  }
+ },
+ "U1 P11r": {
+  "case": "U1",
+  "end": "P11r",
+  "joints": [
+   "J13"
+  ],
+  "forces": {
+   "J13": {
+    "N_N": 91.6,
+    "Vy_N": 1.3,
+    "Vt_N": -1.2,
+    "T_Nm": 0.2,
+    "M_strong_Nm": -0.7,
+    "M_weak_Nm": -0.3
+   }
+  },
+  "use_of_mean": 0.044,
+  "mode": "light load: sum of single-load shares, safe side",
+  "key": "a5c23051ee"
+ },
+ "U1 P05R": {
+  "case": "U1",
+  "end": "P05R",
+  "joints": [
+   "J02"
+  ],
+  "forces": {
+   "J02": {
+    "N_N": -38.7,
+    "Vy_N": -74.8,
+    "Vt_N": 8.3,
+    "T_Nm": -0.1,
+    "M_strong_Nm": -14.9,
+    "M_weak_Nm": 0.5
+   }
+  },
+  "load_factor_raw": 5.513,
+  "use_of_mean": 0.227,
+  "mode": "glue line / wood next to it",
+  "runs": [
+   5.513,
+   5.498
+  ],
+  "tenon_edge_stress_at_failure": 62.0,
+  "key": "984d3cbe3e",
+  "post_wood_at_load": {
+   "t90": 0.8,
+   "tauL": 1.0,
+   "tauR": 0.36,
+   "c90": 1.76
+  }
+ },
+ "U1 P06R": {
+  "case": "U1",
+  "end": "P06R",
+  "joints": [
+   "J04"
+  ],
+  "forces": {
+   "J04": {
+    "N_N": -38.8,
+    "Vy_N": -61.7,
+    "Vt_N": -5.9,
+    "T_Nm": 0.3,
+    "M_strong_Nm": -12.0,
+    "M_weak_Nm": -0.2
+   }
+  },
+  "load_factor_raw": 6.995,
+  "use_of_mean": 0.179,
+  "mode": "glue line / wood next to it",
+  "runs": [
+   6.995,
+   6.969
+  ],
+  "tenon_edge_stress_at_failure": 61.3,
+  "key": "c5f5e78af9",
+  "post_wood_at_load": {
+   "t90": 0.61,
+   "tauL": 0.81,
+   "tauR": 0.28,
+   "c90": 1.42
+  }
+ },
+ "U1 P11f": {
+  "case": "U1",
+  "end": "P11f",
+  "joints": [
+   "J14"
+  ],
+  "forces": {
+   "J14": {
+    "N_N": 91.6,
+    "Vy_N": -1.3,
+    "Vt_N": 1.2,
+    "T_Nm": -0.2,
+    "M_strong_Nm": -1.2,
+    "M_weak_Nm": 0.1
+   }
+  },
+  "use_of_mean": 0.048,
+  "mode": "light load: sum of single-load shares, safe side",
+  "key": "c4d1921908"
+ },
+ "S1 P09r": {
+  "case": "S1",
+  "end": "P09r",
+  "joints": [
+   "J09"
+  ],
+  "forces": {
+   "J09": {
+    "N_N": -102.8,
+    "Vy_N": -328.8,
+    "Vt_N": 32.6,
+    "T_Nm": -3.1,
+    "M_strong_Nm": -10.0,
+    "M_weak_Nm": 0.1
+   }
+  },
+  "load_factor_raw": 5.005,
+  "use_of_mean": 0.25,
+  "mode": "glue line / wood next to it",
+  "runs": [
+   5.005,
+   4.997
+  ],
+  "tenon_edge_stress_at_failure": 33.9,
+  "key": "679ac53719",
+  "post_wood_at_load": {
+   "t90": 0.68,
+   "tauL": 0.81,
+   "tauR": 0.27,
+   "c90": 1.51
+  }
+ },
+ "S1 P11r": {
+  "case": "S1",
+  "end": "P11r",
+  "joints": [
+   "J13"
+  ],
+  "forces": {
+   "J13": {
+    "N_N": 110.4,
+    "Vy_N": 1.6,
+    "Vt_N": -1.4,
+    "T_Nm": 0.2,
+    "M_strong_Nm": -0.9,
+    "M_weak_Nm": -0.3
+   }
+  },
+  "use_of_mean": 0.053,
+  "mode": "light load: sum of single-load shares, safe side",
+  "key": "451ff02766"
+ },
+ "S1 P05R": {
+  "case": "S1",
+  "end": "P05R",
+  "joints": [
+   "J02"
+  ],
+  "forces": {
+   "J02": {
+    "N_N": -46.6,
+    "Vy_N": -90.1,
+    "Vt_N": 10.0,
+    "T_Nm": -0.2,
+    "M_strong_Nm": -18.0,
+    "M_weak_Nm": 0.6
+   }
+  },
+  "load_factor_raw": 4.576,
+  "use_of_mean": 0.273,
+  "mode": "glue line / wood next to it",
+  "runs": [
+   4.576,
+   4.563
+  ],
+  "tenon_edge_stress_at_failure": 62.0,
+  "key": "66be3f8db3",
+  "post_wood_at_load": {
+   "t90": 0.97,
+   "tauL": 1.21,
+   "tauR": 0.44,
+   "c90": 2.12
+  }
+ },
+ "S1 P06R": {
+  "case": "S1",
+  "end": "P06R",
+  "joints": [
+   "J04"
+  ],
+  "forces": {
+   "J04": {
+    "N_N": -46.7,
+    "Vy_N": -74.4,
+    "Vt_N": -7.1,
+    "T_Nm": 0.3,
+    "M_strong_Nm": -14.4,
+    "M_weak_Nm": -0.2
+   }
+  },
+  "load_factor_raw": 5.805,
+  "use_of_mean": 0.215,
+  "mode": "glue line / wood next to it",
+  "runs": [
+   5.805,
+   5.784
+  ],
+  "tenon_edge_stress_at_failure": 61.3,
+  "key": "1b7ca4520d",
+  "post_wood_at_load": {
+   "t90": 0.73,
+   "tauL": 0.97,
+   "tauR": 0.34,
+   "c90": 1.71
+  }
+ },
+ "S1 P11f": {
+  "case": "S1",
+  "end": "P11f",
+  "joints": [
+   "J14"
+  ],
+  "forces": {
+   "J14": {
+    "N_N": 110.4,
+    "Vy_N": -1.6,
+    "Vt_N": 1.4,
+    "T_Nm": -0.2,
+    "M_strong_Nm": -1.4,
+    "M_weak_Nm": 0.2
+   }
+  },
+  "use_of_mean": 0.058,
+  "mode": "light load: sum of single-load shares, safe side",
+  "key": "11a63df5c8"
+ },
+ "S3 P09r": {
+  "case": "S3",
+  "end": "P09r",
+  "joints": [
+   "J09"
+  ],
+  "forces": {
+   "J09": {
+    "N_N": -93.4,
+    "Vy_N": -149.1,
+    "Vt_N": 2.6,
+    "T_Nm": -1.0,
+    "M_strong_Nm": -9.0,
+    "M_weak_Nm": 0.6
+   }
+  },
+  "load_factor_raw": 7.571,
+  "use_of_mean": 0.165,
+  "mode": "glue line / wood next to it",
+  "runs": [
+   7.571,
+   7.57
+  ],
+  "tenon_edge_stress_at_failure": 49.1,
+  "key": "a4c566db5d",
+  "post_wood_at_load": {
+   "t90": 0.53,
+   "tauL": 0.59,
+   "tauR": 0.2,
+   "c90": 1.19
+  }
+ },
+ "S3 P11r": {
+  "case": "S3",
+  "end": "P11r",
+  "joints": [
+   "J13"
+  ],
+  "forces": {
+   "J13": {
+    "N_N": 95.6,
+    "Vy_N": -10.5,
+    "Vt_N": -5.7,
+    "T_Nm": 1.4,
+    "M_strong_Nm": -2.8,
+    "M_weak_Nm": -1.0
+   }
+  },
+  "load_factor_raw": 13.599,
+  "use_of_mean": 0.092,
+  "mode": "glue line / wood next to it",
+  "runs": [
+   13.599,
+   13.464
+  ],
+  "tenon_edge_stress_at_failure": 37.4,
+  "key": "5766e7a134",
+  "post_wood_at_load": {
+   "t90": 0.26,
+   "tauL": 0.34,
+   "tauR": 0.13,
+   "c90": 0.36
+  }
+ },
+ "S3 P05R": {
+  "case": "S3",
+  "end": "P05R",
+  "joints": [
+   "J02"
+  ],
+  "forces": {
+   "J02": {
+    "N_N": -27.7,
+    "Vy_N": -131.4,
+    "Vt_N": 13.2,
+    "T_Nm": -0.2,
+    "M_strong_Nm": -26.1,
+    "M_weak_Nm": 1.0
+   }
+  },
+  "load_factor_raw": 3.093,
+  "use_of_mean": 0.404,
+  "mode": "glue line / wood next to it",
+  "runs": [
+   3.093,
+   3.085
+  ],
+  "tenon_edge_stress_at_failure": 61.4,
+  "key": "0730cd4c40",
+  "post_wood_at_load": {
+   "t90": 1.43,
+   "tauL": 1.76,
+   "tauR": 0.65,
+   "c90": 3.04
+  }
+ },
+ "S3 P06R": {
+  "case": "S3",
+  "end": "P06R",
+  "joints": [
+   "J04"
+  ],
+  "forces": {
+   "J04": {
+    "N_N": -42.9,
+    "Vy_N": -41.1,
+    "Vt_N": -1.9,
+    "T_Nm": 0.2,
+    "M_strong_Nm": -8.1,
+    "M_weak_Nm": 0.5
+   }
+  },
+  "load_factor_raw": 10.365,
+  "use_of_mean": 0.121,
+  "mode": "glue line / wood next to it",
+  "runs": [
+   10.365,
+   10.35
+  ],
+  "tenon_edge_stress_at_failure": 64.2,
+  "key": "e9603d6fba",
+  "post_wood_at_load": {
+   "t90": 0.42,
+   "tauL": 0.54,
+   "tauR": 0.2,
+   "c90": 1.0
+  }
+ },
+ "S3 P11f": {
+  "case": "S3",
+  "end": "P11f",
+  "joints": [
+   "J14"
+  ],
+  "forces": {
+   "J14": {
+    "N_N": 95.6,
+    "Vy_N": 10.5,
+    "Vt_N": 5.7,
+    "T_Nm": -1.4,
+    "M_strong_Nm": 0.8,
+    "M_weak_Nm": 0.9
+   }
+  },
+  "use_of_mean": 0.133,
+  "mode": "light load: sum of single-load shares, safe side",
+  "key": "95634d6da6"
+ },
+ "D2 P09r": {
+  "case": "D2",
+  "end": "P09r",
+  "joints": [
+   "J09"
+  ],
+  "forces": {
+   "J09": {
+    "N_N": -87.6,
+    "Vy_N": -147.5,
+    "Vt_N": -1.4,
+    "T_Nm": -0.6,
+    "M_strong_Nm": -8.4,
+    "M_weak_Nm": 0.5
+   }
+  },
+  "load_factor_raw": 8.364,
+  "use_of_mean": 0.149,
+  "mode": "glue line / wood next to it",
+  "runs": [
+   8.364,
+   8.345
+  ],
+  "tenon_edge_stress_at_failure": 50.4,
+  "key": "8e23fca5cc",
+  "post_wood_at_load": {
+   "t90": 0.47,
+   "tauL": 0.55,
+   "tauR": 0.19,
+   "c90": 1.09
+  }
+ },
+ "D2 P11r": {
+  "case": "D2",
+  "end": "P11r",
+  "joints": [
+   "J13"
+  ],
+  "forces": {
+   "J13": {
+    "N_N": 88.1,
+    "Vy_N": -9.2,
+    "Vt_N": -5.8,
+    "T_Nm": 1.3,
+    "M_strong_Nm": -2.5,
+    "M_weak_Nm": -1.0
+   }
+  },
+  "load_factor_raw": 14.468,
+  "use_of_mean": 0.086,
+  "mode": "glue line / wood next to it",
+  "runs": [
+   14.468,
+   14.389,
+   13.575
+  ],
+  "tenon_edge_stress_at_failure": 36.9,
+  "key": "adbcf565e5",
+  "post_wood_at_load": {
+   "t90": 0.24,
+   "tauL": 0.32,
+   "tauR": 0.12,
+   "c90": 0.34
+  }
+ },
+ "D2 P05R": {
+  "case": "D2",
+  "end": "P05R",
+  "joints": [
+   "J02"
+  ],
+  "forces": {
+   "J02": {
+    "N_N": -54.2,
+    "Vy_N": -73.3,
+    "Vt_N": 9.3,
+    "T_Nm": 0.1,
+    "M_strong_Nm": -21.3,
+    "M_weak_Nm": 0.9
+   }
+  },
+  "load_factor_raw": 3.933,
+  "use_of_mean": 0.318,
+  "mode": "glue line / wood next to it",
+  "runs": [
+   3.933,
+   3.918
+  ],
+  "tenon_edge_stress_at_failure": 63.6,
+  "key": "32948c87ca",
+  "post_wood_at_load": {
+   "t90": 1.13,
+   "tauL": 1.43,
+   "tauR": 0.53,
+   "c90": 2.5
+  }
+ },
+ "D2 P06R": {
+  "case": "D2",
+  "end": "P06R",
+  "joints": [
+   "J04"
+  ],
+  "forces": {
+   "J04": {
+    "N_N": -50.2,
+    "Vy_N": -22.8,
+    "Vt_N": -0.3,
+    "T_Nm": 0.2,
+    "M_strong_Nm": -5.8,
+    "M_weak_Nm": 0.7
+   }
+  },
+  "use_of_mean": 0.121,
+  "mode": "light load: sum of single-load shares, safe side",
+  "key": "6d9196875a"
+ },
+ "D2 P11f": {
+  "case": "D2",
+  "end": "P11f",
+  "joints": [
+   "J14"
+  ],
+  "forces": {
+   "J14": {
+    "N_N": 88.1,
+    "Vy_N": 9.2,
+    "Vt_N": 5.8,
+    "T_Nm": -1.3,
+    "M_strong_Nm": 0.7,
+    "M_weak_Nm": 1.0
+   }
+  },
+  "use_of_mean": 0.125,
+  "mode": "light load: sum of single-load shares, safe side",
+  "key": "fe961fc482"
+ }
+}

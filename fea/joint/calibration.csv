@@ -1,0 +1,58 @@
+id,group,unit,test,cov_pct,n,predicted,test_over_predicted,mode,derikvand_formula
+K16-T 30x30,Kasal 2016 T,N.m,104.48,11.3,10,94.6,1.1,glue line,114.5
+K16-T 30x40,Kasal 2016 T,N.m,87.92,12.2,10,105.1,0.84,glue line,152.6
+K16-T 30x50,Kasal 2016 T,N.m,158.93,5.1,10,118.9,1.34,glue line,190.8
+K16-T 40x30,Kasal 2016 T,N.m,107.05,6.3,10,119.7,0.89,glue line,133.0
+K16-T 40x40,Kasal 2016 T,N.m,196.7,4.2,10,139.5,1.41,glue line,177.4
+K16-T 40x50,Kasal 2016 T,N.m,212.93,6.0,10,150.9,1.41,glue line,221.7
+K16-T 50x30,Kasal 2016 T,N.m,81.23,14.6,10,150.0,0.54,glue line,144.8
+K16-T 50x40,Kasal 2016 T,N.m,117.35,4.8,10,179.3,0.65,glue line,193.0
+K16-T 50x50,Kasal 2016 T,N.m,169.59,12.6,10,198.4,0.85,glue line,241.3
+K16-L 30x30,Kasal 2016 L,N.m,100.26,5.5,10,89.8,1.12,glue line,114.5
+K16-L 30x40,Kasal 2016 L,N.m,96.66,11.2,10,104.6,0.92,glue line,152.6
+K16-L 30x50,Kasal 2016 L,N.m,129.69,11.8,10,116.2,1.12,tenon,190.8
+K16-L 40x30,Kasal 2016 L,N.m,104.99,8.3,10,109.5,0.96,glue line,133.0
+K16-L 40x40,Kasal 2016 L,N.m,136.2,8.5,10,133.5,1.02,glue line,177.4
+K16-L 40x50,Kasal 2016 L,N.m,140.25,11.0,10,153.8,0.91,glue line,221.7
+K16-L 50x30,Kasal 2016 L,N.m,98.96,14.1,10,130.8,0.76,glue line,144.8
+K16-L 50x40,Kasal 2016 L,N.m,178.42,8.9,10,165.0,1.08,glue line,193.0
+K16-L 50x50,Kasal 2016 L,N.m,220.36,4.3,10,192.3,1.15,glue line,241.3
+K15-C 30x30,Kasal 2015 closing,N.m,123,3.9,5,114.7,1.07,glue line,114.5
+K15-C 30x40,Kasal 2015 closing,N.m,145,3.7,5,130.2,1.11,glue line,152.6
+K15-C 30x50,Kasal 2015 closing,N.m,197,5.6,5,134.8,1.46,tenon,190.8
+K15-C 40x30,Kasal 2015 closing,N.m,164,11.2,5,153.7,1.07,glue line,133.0
+K15-C 40x40,Kasal 2015 closing,N.m,155,5.9,5,173.0,0.9,glue line,177.4
+K15-C 40x50,Kasal 2015 closing,N.m,238,11.5,5,184.9,1.29,glue line,221.7
+K15-C 50x30,Kasal 2015 closing,N.m,154,7.5,5,208.7,0.74,glue line,144.8
+K15-C 50x40,Kasal 2015 closing,N.m,215,8.2,5,238.4,0.9,glue line,193.0
+K15-C 50x50,Kasal 2015 closing,N.m,221,4.0,5,244.1,0.91,glue line,241.3
+K15-O 30x30,Kasal 2015 opening,N.m,140,11.8,5,105.5,1.33,glue line,114.5
+K15-O 30x40,Kasal 2015 opening,N.m,178,13.3,5,124.0,1.44,glue line,152.6
+K15-O 30x50,Kasal 2015 opening,N.m,246,6.5,5,136.5,1.8,tenon,190.8
+K15-O 40x30,Kasal 2015 opening,N.m,111,5.7,5,130.0,0.85,glue line,133.0
+K15-O 40x40,Kasal 2015 opening,N.m,160,6.8,5,158.1,1.01,glue line,177.4
+K15-O 40x50,Kasal 2015 opening,N.m,172,8.7,5,184.4,0.93,glue line,221.7
+K15-O 50x30,Kasal 2015 opening,N.m,93,14.7,5,155.6,0.6,glue line,144.8
+K15-O 50x40,Kasal 2015 opening,N.m,156,6.2,5,195.4,0.8,glue line,193.0
+K15-O 50x50,Kasal 2015 opening,N.m,209,3.5,5,219.5,0.95,glue line,241.3
+K16-stretcher 30x30,Kasal 2016 stretcher,N.m,65.23,,10,64.5,1.01,glue line,55.0
+Der 1a,Derikvand 2014,N.m,145.5,5.4,5,113.8,1.28,glue line,141.0
+Der 1b,Derikvand 2014,N.m,143.05,10.1,5,100.0,1.43,glue line,127.0
+Der 1c,Derikvand 2014,N.m,112.3,8.1,5,81.5,1.38,glue line,106.4
+Der 1d,Derikvand 2014,N.m,82.9,12.1,5,67.7,1.22,glue line,85.0
+Der 1e,Derikvand 2014,N.m,72.15,11.4,5,59.1,1.22,glue line,69.0
+Der 2a,Derikvand 2014,N.m,75.45,12.1,5,89.8,0.84,glue line,84.6
+Der 2b,Derikvand 2014,N.m,100.8,6.1,5,105.5,0.96,glue line,112.8
+Der 2c,Derikvand 2014,N.m,146.4,7.3,5,113.8,1.29,glue line,141.0
+Der 2d,Derikvand 2014,N.m,149.8,5.3,5,103.5,1.45,glue line,152.3
+Der 2e,Derikvand 2014,N.m,147.55,5.1,5,90.0,1.64,glue line,149.0
+Der 3a,Derikvand 2014,N.m,79.75,8.6,5,61.5,1.3,glue line,83.7
+Der 3b,Derikvand 2014,N.m,92.75,7.9,5,71.1,1.3,glue line,96.1
+Der 3c,Derikvand 2014,N.m,113.5,7.7,5,81.5,1.39,glue line,106.4
+Der 3d,Derikvand 2014,N.m,140.15,5.9,5,103.4,1.35,glue line,137.8
+Der 3e,Derikvand 2014,N.m,165.2,8.8,5,123.1,1.34,glue line,169.8
+Bas closing,Bas 2024 bending,N.m,88.0,17,10,40.1,2.19,glue line,67.6
+Bas opening,Bas 2024 bending,N.m,90.9,19,10,29.8,3.05,glue line,67.6
+Bas withdrawal,Bas 2024 withdrawal,N,7737.9,5,10,2685.9,2.88,glue line,
+Haj 30x20,Hajdarevic 2020 closing,N.m,216.82833333333335,13.9,6,90.1,2.41,glue line,85.1
+Haj 30x30,Hajdarevic 2020 closing,N.m,271.816,9.3,5,112.8,2.41,glue line,127.7

@@ -1,0 +1,14 @@
+﻿id,part,teil,qty,length_mm,width_mm,thickness_mm,material,shape,tolerance,purpose,dxf
+G01,Side frame board,Rahmenbrett,1,600.0,480.0,18.0,birch plywood,rectangle,edges straight within 0.2,flat base for both side frames; the back is the flat surface for the foot check,jigs/dxf/G01.dxf
+G02,Foot fence,Fußanschlag,1,480.0,40.0,18.0,birch plywood,rectangle,front edge straight within 0.1,all four foot ends push against it,jigs/dxf/G02.dxf
+G03,"Side fence, long",Seitenanschlag lang,1,200.0,40.0,18.0,birch plywood,rectangle,square to G02 within 0.1 over 355,sets the first leg square to the foot fence,jigs/dxf/G03.dxf
+G04,"Side fence, short",Seitenanschlag kurz,1,50.0,40.0,18.0,birch plywood,rectangle,in line with G03 within 0.1,as G03; the gaps leave room for the clamps,jigs/dxf/G04.dxf
+G05,Closing jig plate,"Schließlehre, Platte",2,400.0,280.0,18.0,birch plywood,see DXF,"step 65.24 ±0.10, span 339.8 0/-0.2, cut both plates as one stack",carries the feet at the right step and holds the clear span,jigs/dxf/G05.dxf
+G06,Closing jig spacer,"Schließlehre, Abstandhalter",2,352.0,120.0,18.0,birch plywood,rectangle,"both the same length within 0.1, ends square",joins the two plates to a stiff box,jigs/dxf/G06.dxf
+G07,Long caul,Zulage lang,2,440.0,110.0,18.0,birch plywood,rectangle,ISO 2768-c,spreads the clamps at seat level; one face with 3 mm cork,jigs/dxf/G07.dxf
+G08,Small caul,Zulage klein,6,80.0,30.0,18.0,birch plywood,rectangle,ISO 2768-c,one under each clamp jaw; one face with 3 mm cork,jigs/dxf/G08.dxf
+G09,Angle gauge,Winkellehre,1,105.0,300.0,18.0,birch plywood,see DXF,10.0° ±0.05° (0.25 over 300),checks the lean of the finished chair and the tilt of the saw blade,jigs/dxf/G09.dxf
+G10,Angle gauge foot,"Winkellehre, Fuß",1,105.0,60.0,18.0,birch plywood,rectangle,ISO 2768-c,"glued flush to the lower edge of G09, so that it stands by itself",jigs/dxf/G10.dxf
+G11,Twin dummy tenon for J01,Doppel-Dummyzapfen,1,48.0,30.0,30.0,"ash offcut 30 x 30, waxed","two tongues (4.7 x 19 x 23), centres 8.5 and 17.5 from the outer face, long edges chamfered",loose fit,"keeps glue out of the open mortises for P05 in P03 during stage 1; can be pulled under a clamp with at least 85 mm reach, not under a 60 mm clamp",
+G11,Twin dummy tenon for J03,Doppel-Dummyzapfen,1,34.0,30.0,30.0,"ash offcut 30 x 30, waxed","two tongues (5.7 x 25 x 9), centres 9 and 21 from the outer face, long edges chamfered",loose fit,"keeps glue out of the open mortises for P06 in P01 during stage 1; can be pulled under a clamp with at least 85 mm reach, not under a 60 mm clamp",
+-,Cork sheet,Korkplatte,1,500,250,3.0,cork,cut to the cauls,,face of all cauls,

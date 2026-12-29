@@ -1,0 +1,248 @@
+{
+ "S1": {
+  "hand": {
+   "left": {
+    "vertical_N": 433.78999999999996,
+    "horizontal_N": 0,
+    "lever_X_mm": 74.66871639678004,
+    "lever_Y_mm": 423.46733379524943,
+    "moment_Nm": 32.39054248575921
+   },
+   "right": {
+    "vertical_N": 866.2090000000001,
+    "horizontal_N": 0,
+    "lever_X_mm": 33.79550602320515,
+    "lever_Y_mm": 364.42695338849313,
+    "moment_Nm": 29.273971476854513
+   }
+  },
+  "hand_total_Nm": 61.664513962613725,
+  "solid": {
+   "left": {
+    "rail_moments": {
+     "P05": -12.67,
+     "P06": -10.85,
+     "P07": -2.99
+    },
+    "sum_rails": -26.506999999999998,
+    "top_rail_axial_couple": -1.4484000000000001
+   },
+   "right": {
+    "rail_moments": {
+     "P05": -17.96,
+     "P06": -14.44,
+     "P07": -2.77
+    },
+    "sum_rails": -35.168,
+    "top_rail_axial_couple": 1.4484000000000001
+   }
+  },
+  "solid_rail_end_sum_Nm": -61.68,
+  "average_per_rail_end_hand": 10.277418993768954
+ },
+ "S3": {
+  "hand": {
+   "left": {
+    "vertical_N": 433.78999999999996,
+    "horizontal_N": 0,
+    "lever_X_mm": 74.66871639678004,
+    "lever_Y_mm": 423.46733379524943,
+    "moment_Nm": 32.39054248575921
+   },
+   "right": {
+    "vertical_N": 866.2090000000001,
+    "horizontal_N": 0,
+    "lever_X_mm": 33.79550602320515,
+    "lever_Y_mm": 364.42695338849313,
+    "moment_Nm": 29.273971476854513
+   }
+  },
+  "hand_total_Nm": 61.664513962613725,
+  "solid": {
+   "left": {
+    "rail_moments": {
+     "P05": -18.59,
+     "P06": -5.89,
+     "P07": -1.7
+    },
+    "sum_rails": -26.180999999999997,
+    "top_rail_axial_couple": -1.00465
+   },
+   "right": {
+    "rail_moments": {
+     "P05": -26.08,
+     "P06": -8.07,
+     "P07": -1.53
+    },
+    "sum_rails": -35.68,
+    "top_rail_axial_couple": 1.00465
+   }
+  },
+  "solid_rail_end_sum_Nm": -61.86,
+  "average_per_rail_end_hand": 10.277418993768954
+ },
+ "U1": {
+  "hand": {
+   "left": {
+    "vertical_N": 360.04499999999996,
+    "horizontal_N": 0,
+    "lever_X_mm": 74.66871639678004,
+    "lever_Y_mm": 423.46733379524943,
+    "moment_Nm": 26.88409799507867
+   },
+   "right": {
+    "vertical_N": 718.953,
+    "horizontal_N": 0,
+    "lever_X_mm": 33.79550602320515,
+    "lever_Y_mm": 364.42695338849313,
+    "moment_Nm": 24.297380441901414
+   }
+  },
+  "hand_total_Nm": 51.181478436980086,
+  "solid": {
+   "left": {
+    "rail_moments": {
+     "P05": -10.51,
+     "P06": -9.0,
+     "P07": -2.48
+    },
+    "sum_rails": -22.000999999999998,
+    "top_rail_axial_couple": -1.1999
+   },
+   "right": {
+    "rail_moments": {
+     "P05": -14.91,
+     "P06": -11.98,
+     "P07": -2.3
+    },
+    "sum_rails": -29.189,
+    "top_rail_axial_couple": 1.1999
+   }
+  },
+  "solid_rail_end_sum_Nm": -51.18,
+  "average_per_rail_end_hand": 8.530246406163348
+ },
+ "S5a": {
+  "hand": {
+   "left": {
+    "vertical_N": 145.232,
+    "horizontal_N": 0,
+    "lever_X_mm": 74.66871639678004,
+    "lever_Y_mm": 423.46733379524943,
+    "moment_Nm": 12.407120618739528
+   },
+   "right": {
+    "vertical_N": 854.767,
+    "horizontal_N": -299.29,
+    "lever_X_mm": 33.79550602320515,
+    "lever_Y_mm": 364.42695338849313,
+    "moment_Nm": 137.95662617657914
+   }
+  },
+  "hand_total_Nm": 150.36374679531866,
+  "solid": {
+   "left": {
+    "rail_moments": {
+     "P05": -7.21,
+     "P06": -16.53,
+     "P07": -9.68
+    },
+    "sum_rails": -33.422,
+    "top_rail_axial_couple": -26.1635
+   },
+   "right": {
+    "rail_moments": {
+     "P05": -58.02,
+     "P06": -42.96,
+     "P07": -3.02
+    },
+    "sum_rails": -104.0,
+    "top_rail_axial_couple": 26.1635
+   }
+  },
+  "solid_rail_end_sum_Nm": -137.42000000000002,
+  "average_per_rail_end_hand": 25.060624465886445
+ },
+ "S5b": {
+  "hand": {
+   "left": {
+    "vertical_N": 532.8820000000001,
+    "horizontal_N": 299.202,
+    "lever_X_mm": 74.66871639678004,
+    "lever_Y_mm": 423.46733379524943,
+    "moment_Nm": -86.91265827525727
+   },
+   "right": {
+    "vertical_N": 467.11699999999996,
+    "horizontal_N": 0,
+    "lever_X_mm": 33.79550602320515,
+    "lever_Y_mm": 364.42695338849313,
+    "moment_Nm": -1.925658734985387
+   }
+  },
+  "hand_total_Nm": -88.83831701024266,
+  "solid": {
+   "left": {
+    "rail_moments": {
+     "P05": 34.76,
+     "P06": 20.37,
+     "P07": -0.31
+    },
+    "sum_rails": 54.814,
+    "top_rail_axial_couple": -25.11625
+   },
+   "right": {
+    "rail_moments": {
+     "P05": -4.94,
+     "P06": 2.14,
+     "P07": 6.65
+    },
+    "sum_rails": 3.849,
+    "top_rail_axial_couple": 25.11625
+   }
+  },
+  "solid_rail_end_sum_Nm": 58.67,
+  "average_per_rail_end_hand": -14.806386168373777
+ },
+ "D2": {
+  "hand": {
+   "left": {
+    "vertical_N": 49.349,
+    "horizontal_N": 0,
+    "lever_X_mm": 74.66871639678004,
+    "lever_Y_mm": 423.46733379524943,
+    "moment_Nm": 3.6848264854646984
+   },
+   "right": {
+    "vertical_N": 750.668,
+    "horizontal_N": 0,
+    "lever_X_mm": 33.79550602320515,
+    "lever_Y_mm": 364.42695338849313,
+    "moment_Nm": 25.369204915427364
+   }
+  },
+  "hand_total_Nm": 29.05403140089206,
+  "solid": {
+   "left": {
+    "rail_moments": {
+     "P05": -3.66,
+     "P06": -2.0,
+     "P07": -1.28
+    },
+    "sum_rails": -6.94,
+    "top_rail_axial_couple": -3.7097499999999997
+   },
+   "right": {
+    "rail_moments": {
+     "P05": -21.25,
+     "P06": -5.76,
+     "P07": -0.33
+    },
+    "sum_rails": -27.346,
+    "top_rail_axial_couple": 3.7097499999999997
+   }
+  },
+  "solid_rail_end_sum_Nm": -34.28,
+  "average_per_rail_end_hand": 4.842338566815344
+ }
+}

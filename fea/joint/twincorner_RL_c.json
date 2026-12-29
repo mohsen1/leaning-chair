@@ -1,0 +1,40 @@
+{
+ "variant": "RL_c",
+ "note": "long twin 2 x 5 x 26 x 23, short twin 2 x 6 x 26 x 9",
+ "over": {
+  "P08r": {
+   "T": 5.0,
+   "TW": 9.0,
+   "OFF": -2.0,
+   "H": 26.0,
+   "LO": 2.0,
+   "LEN": 23.0,
+   "MD": 24.0
+  },
+  "P06L": {
+   "T": 6.0,
+   "TW": 12.0,
+   "OFF": 0.0,
+   "H": 26.0,
+   "LO": 2.0,
+   "LEN": 9.0,
+   "MD": 10.5
+  }
+ },
+ "P08r strong+": [
+  63.6,
+  "glue line / wood next to it"
+ ],
+ "P08r strong-": [
+  66.3,
+  "glue line / wood next to it"
+ ],
+ "P06L strong+": [
+  31.9,
+  "glue line / wood next to it"
+ ],
+ "P06L strong-": [
+  32.3,
+  "glue line / wood next to it"
+ ]
+}

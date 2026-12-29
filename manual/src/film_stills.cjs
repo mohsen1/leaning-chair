@@ -1,0 +1,10 @@
+// Still pictures from the step films, for readers without 3D and for the jig section. Writes renders/web/film_<name>.jpg
+// usage: node film_stills.cjs     (after build_manual.py; the pictures go into the page with the next build)
+const { chromium } = require('playwright'); const fs = require('fs'), path = require('path');
+const LIST = JSON.parse(fs.readFileSync(path.join(__dirname, 'scenes/stills.json'))), OUT = path.resolve(__dirname, '../../renders/web');      // name -> [scene, beat, part of the beat 0..1, 1 = without labels]
+(async () => {
+  const b = await chromium.launch({ args: ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader'] }), p = await b.newPage({ viewport: { width: 1440, height: 900 }, deviceScaleFactor: 1.5, reducedMotion: 'reduce' }), err = []; p.on('pageerror', e => err.push(e.message));
+  await p.goto('file://' + path.resolve(__dirname, '../../site/guide/index.html')); await p.waitForTimeout(500); await p.evaluate(() => document.querySelector('#build').scrollIntoView()); await p.waitForTimeout(1200);
+  await p.addStyleTag({ content: '.player{position:fixed!important;inset:0 auto auto 0;width:900px!important;height:720px!important;z-index:99}.cap2,.ctrl{display:none!important}:root{--stage:#cfd0cb!important}' }); await p.waitForTimeout(400);
+  for (const [name, [scene, beat, part, bare]] of Object.entries(LIST)) { await p.evaluate(b => { document.querySelectorAll('#step-film .tags').forEach(e => { e.style.display = b ? 'none' : ''; }); }, bare); await p.evaluate(([s, i, q]) => new Promise(r => { const f = window.__film; f.load(s, { play: false }); f.recentre(); f.seek(f.starts[i] + f.d[i] * q - .02); requestAnimationFrame(() => requestAnimationFrame(r)); }), [scene, beat, part]); await p.screenshot({ path: `${OUT}/film_${name}.jpg`, type: 'jpeg', quality: 86, clip: { x: 0, y: 0, width: 900, height: 720 } }); }
+  console.log(Object.keys(LIST).length, 'pictures', err.length ? 'ERRORS ' + err.slice(0, 3) : 'no errors'); await b.close(); process.exit(err.length ? 1 : 0); })();

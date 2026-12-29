@@ -1,0 +1,35 @@
+{
+ "source": "Bas, Denes, Csiha 2024: closing 107.9 glued / 88.0 bare, opening 85.2 glued / 90.9 bare N.m",
+ "test_gain": {
+  "closing": 1.226,
+  "opening": 0.937
+ },
+ "runs": [
+  {
+   "ratio": 0.05,
+   "gain_closing": 1.018,
+   "gain_opening": 1.016,
+   "gain_mean": 1.017
+  },
+  {
+   "ratio": 0.15,
+   "gain_closing": 0.999,
+   "gain_opening": 1.007,
+   "gain_mean": 1.003
+  },
+  {
+   "ratio": 0.3,
+   "gain_closing": 1.043,
+   "gain_opening": 1.023,
+   "gain_mean": 1.033
+  },
+  {
+   "ratio": 0.5,
+   "gain_closing": 1.038,
+   "gain_opening": 1.03,
+   "gain_mean": 1.034
+  }
+ ],
+ "ratio": 0.3,
+ "note": "No shoulder strength between 0.05 and 0.5 of the cheek strength changes the failure moment by more than about 4 %: the shoulder glue breaks before the tenon reaches its peak. The measured +23 % in closing is not reproduced. Ratio 0.3 is an assumption used for the variant only."
+}

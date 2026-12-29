@@ -1,0 +1,53 @@
+{
+ "variant": "twin 6x22x25 open end",
+ "joint": "P07L",
+ "note": "5 mm cover",
+ "geometry": {
+  "T": 6.0,
+  "H": 22.0,
+  "LEN": 25.0,
+  "MD": 26.0,
+  "LO": 3.0,
+  "TW": 12.0
+ },
+ "info": {
+  "dof": 22347.0,
+  "npts": 763.0,
+  "ng": 584.0,
+  "nc": 179.0,
+  "t": 72.38210391998291
+ },
+ "strong+": {
+  "capacity": 71.6,
+  "mode": "glue line / wood next to it",
+  "glue": 71.6,
+  "runs": [
+   71.6,
+   71.5
+  ],
+  "tenon_stress": 68.5,
+  "post": {
+   "t90": 4.85,
+   "tauL": 6.22,
+   "tauR": 2.11,
+   "c90": 9.54
+  }
+ },
+ "seconds": 225,
+ "strong-": {
+  "capacity": 76.8,
+  "mode": "glue line / wood next to it",
+  "glue": 76.8,
+  "runs": [
+   76.8,
+   76.7
+  ],
+  "tenon_stress": 80.5,
+  "post": {
+   "t90": 5.3,
+   "tauL": 6.64,
+   "tauR": 2.06,
+   "c90": 11.16
+  }
+ }
+}

@@ -1,0 +1,71 @@
+case,joint,N,Vy,Vt,T_Nm,M_strong_Nm,M_weak_Nm,use_linear_sum,use_mean,mode
+S2 seat+back static,P06R,-294,-96,-28,1.79,-16.44,-1.79,0.507,0.339,glue line / wood next to it
+S2 seat+back static,P07R,-9,-40,-184,0.55,-7.12,1.93,0.273,0.273,linear sum
+S2 seat+back static,P09r,388,-575,-167,-7.28,-46.21,2.89,1.71,1.401,glue line / wood next to it
+S2 seat+back static,P10r,-227,-125,12,-1.72,-21.98,1.52,0.62,0.475,glue line / wood next to it
+S2 seat+back static,P10f,-227,125,-12,1.72,20.6,-2.43,0.615,0.457,glue line / wood next to it
+S2 seat+back static,P11r,-465,-241,29,-2.7,-45.28,6.57,1.318,0.955,glue line / wood next to it
+S2 seat+back static,P11f,-465,241,-29,2.7,36.65,-3.44,1.067,0.791,glue line / wood next to it
+S2 seat+back static,P05R,-6,-40,-22,2.25,-3.18,-3.78,0.268,0.268,linear sum
+S2 seat+back static,P07L,-9,40,-184,-0.55,6.56,1.95,0.347,0.347,linear sum
+S2 seat+back static,P09f,445,-201,27,-4.36,29.71,-0.66,1.265,0.846,glue line / wood next to it
+S2 seat+back static,P05L,-6,40,22,-2.25,10.26,3.61,0.659,1.059,glue line / wood next to it
+S2 seat+back static,P08f,249,-170,21,5.98,16.61,-1.65,1.742,1.059,glue line / wood next to it
+S2 seat+back static,P08r,307,-481,371,3.8,-34.85,1.35,1.534,1.063,glue line / wood next to it
+S2 seat+back static,P06L,-294,96,28,-1.79,16.03,7.85,1.059,1.063,glue line / wood next to it
+S4 leg forward 400+1000,P06R,-66,-16,208,-0.54,-1.78,3.37,0.192,0.192,linear sum
+S4 leg forward 400+1000,P07R,-15,-6,0,-0.33,-1.44,-0.36,0.056,0.056,linear sum
+S4 leg forward 400+1000,P09r,118,-149,-53,-3.15,13.96,-1.82,0.573,0.353,glue line / wood next to it
+S4 leg forward 400+1000,P10r,-145,98,-8,1.32,14.17,-0.8,0.413,0.322,glue line / wood next to it
+S4 leg forward 400+1000,P10f,-145,-98,8,-1.32,-19.09,1.93,0.541,0.414,glue line / wood next to it
+S4 leg forward 400+1000,P11r,-324,147,-22,1.35,20.94,-3.2,0.636,0.444,glue line / wood next to it
+S4 leg forward 400+1000,P11f,-324,-147,22,-1.35,-29.01,4.24,0.826,0.599,glue line / wood next to it
+S4 leg forward 400+1000,P05R,-218,-83,13,-0.85,-12.73,0.25,0.356,0.262,glue line / wood next to it
+S4 leg forward 400+1000,P07L,-15,6,0,0.33,0.53,-0.27,0.046,0.046,linear sum
+S4 leg forward 400+1000,P09f,84,-403,-130,-5.13,-21.38,1.62,1.176,0.905,glue line / wood next to it
+S4 leg forward 400+1000,P05L,-218,83,-13,0.85,15.48,-4.14,0.633,0.843,glue line / wood next to it
+S4 leg forward 400+1000,P08f,-11,-278,260,2.08,-16.15,0.53,1.25,0.843,glue line / wood next to it
+S4 leg forward 400+1000,P08r,-46,-155,96,4.42,9.9,2.68,0.622,0.353,glue line / wood next to it
+S4 leg forward 400+1000,P06L,-66,16,192,0.54,3.52,0.6,0.26,0.353,glue line / wood next to it
+S5b sideways 300 away +1000,P06R,-34,65,5,-0.22,4.61,0.2,0.137,0.137,linear sum
+S5b sideways 300 away +1000,P07R,79,30,-2,-0.26,7.56,-0.54,0.213,0.213,linear sum
+S5b sideways 300 away +1000,P09r,-71,-336,91,-3.47,-5.86,0.13,0.435,0.306,glue line / wood next to it
+S5b sideways 300 away +1000,P10r,42,0,7,-1.26,-0.16,1.48,0.106,0.106,linear sum
+S5b sideways 300 away +1000,P10f,42,0,-7,1.26,-0.21,-0.99,0.095,0.095,linear sum
+S5b sideways 300 away +1000,P11r,69,-1,-6,0.87,-0.49,-1.1,0.094,0.094,linear sum
+S5b sideways 300 away +1000,P11f,69,1,6,-0.87,-0.09,1.0,0.083,0.083,linear sum
+S5b sideways 300 away +1000,P05R,-98,107,0,-0.36,1.42,0.07,0.095,0.095,linear sum
+S5b sideways 300 away +1000,P07L,79,-30,2,0.26,-2.62,0.08,0.125,0.125,linear sum
+S5b sideways 300 away +1000,P09f,-70,-326,-71,-5.67,-5.21,0.04,0.673,0.523,glue line / wood next to it
+S5b sideways 300 away +1000,P05L,-98,-107,0,0.36,-35.11,0.23,1.125,1.024,glue line / wood next to it
+S5b sideways 300 away +1000,P08f,-41,-207,15,4.53,-3.17,0.63,0.778,1.024,glue line / wood next to it
+S5b sideways 300 away +1000,P08r,-40,-168,-156,1.1,-2.71,-0.57,0.283,0.578,glue line / wood next to it
+S5b sideways 300 away +1000,P06L,-34,-65,-5,0.22,-17.49,-1.36,0.701,0.578,glue line / wood next to it
+D2 durability front corner 800 (lean side),P06R,-62,-14,-1,0.17,-3.08,0.33,0.085,0.085,linear sum
+D2 durability front corner 800 (lean side),P07R,7,-5,0,0.06,-0.7,0.14,0.024,0.024,linear sum
+D2 durability front corner 800 (lean side),P09r,-66,-153,-19,-2.64,-5.28,0.49,0.304,0.304,linear sum
+D2 durability front corner 800 (lean side),P10r,11,-2,1,0.12,-0.46,-0.35,0.027,0.027,linear sum
+D2 durability front corner 800 (lean side),P10f,11,2,-1,-0.12,0.36,-0.6,0.031,0.031,linear sum
+D2 durability front corner 800 (lean side),P11r,66,-9,-5,1.03,-1.85,-0.59,0.118,0.118,linear sum
+D2 durability front corner 800 (lean side),P11f,66,9,5,-1.03,1.27,0.98,0.116,0.116,linear sum
+D2 durability front corner 800 (lean side),P05R,-194,-44,5,0.16,-11.12,-0.31,0.268,0.268,linear sum
+D2 durability front corner 800 (lean side),P07L,7,5,0,-0.06,1.12,0.03,0.037,0.037,linear sum
+D2 durability front corner 800 (lean side),P09f,-61,-524,-101,-7.51,-3.25,0.22,0.844,0.65,glue line / wood next to it
+D2 durability front corner 800 (lean side),P05L,-194,44,-5,-0.16,3.69,-1.94,0.184,0.231,glue line / wood next to it
+D2 durability front corner 800 (lean side),P08f,-16,-94,204,1.19,-0.51,-0.43,0.366,0.231,glue line / wood next to it
+D2 durability front corner 800 (lean side),P08r,-11,-17,55,0.48,-1.2,0.19,0.081,0.081,linear sum
+D2 durability front corner 800 (lean side),P06L,-62,14,1,-0.17,1.56,0.64,0.099,0.099,linear sum
+"U2 seated 110 kg, 60 mm to lean side, leaning back",P06R,-183,-52,-11,0.44,-10.06,-0.43,0.261,0.261,linear sum
+"U2 seated 110 kg, 60 mm to lean side, leaning back",P07R,8,-21,-72,-0.03,-3.4,0.46,0.108,0.108,linear sum
+"U2 seated 110 kg, 60 mm to lean side, leaning back",P09r,113,-456,-77,-5.78,-20.55,1.42,0.946,0.759,glue line / wood next to it
+"U2 seated 110 kg, 60 mm to lean side, leaning back",P10r,-83,-46,4,-0.55,-8.08,0.3,0.218,0.218,linear sum
+"U2 seated 110 kg, 60 mm to lean side, leaning back",P10f,-83,46,-4,0.55,7.54,-0.96,0.224,0.224,linear sum
+"U2 seated 110 kg, 60 mm to lean side, leaning back",P11r,-142,-91,10,-1.02,-17.23,2.43,0.499,0.367,glue line / wood next to it
+"U2 seated 110 kg, 60 mm to lean side, leaning back",P11f,-142,91,-10,1.02,13.63,-1.13,0.394,0.298,glue line / wood next to it
+"U2 seated 110 kg, 60 mm to lean side, leaning back",P05R,-45,-20,-6,0.62,-3.42,-1.4,0.138,0.138,linear sum
+"U2 seated 110 kg, 60 mm to lean side, leaning back",P07L,8,21,-68,0.03,3.9,1.09,0.168,0.168,linear sum
+"U2 seated 110 kg, 60 mm to lean side, leaning back",P09f,136,-196,-11,-4.01,8.5,-0.06,0.603,0.377,glue line / wood next to it
+"U2 seated 110 kg, 60 mm to lean side, leaning back",P05L,-45,20,6,-0.62,3.43,0.74,0.19,0.366,glue line / wood next to it
+"U2 seated 110 kg, 60 mm to lean side, leaning back",P08f,90,-66,49,2.19,5.91,-0.56,0.653,0.366,glue line / wood next to it
+"U2 seated 110 kg, 60 mm to lean side, leaning back",P08r,112,-185,198,1.57,-12.88,0.48,0.596,0.396,glue line / wood next to it
+"U2 seated 110 kg, 60 mm to lean side, leaning back",P06L,-183,52,11,-0.44,7.58,3.16,0.452,0.396,glue line / wood next to it

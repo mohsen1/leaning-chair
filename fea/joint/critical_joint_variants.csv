@@ -1,0 +1,21 @@
+tenon,case,joint,use_mean,mode
+v1 10x24x23,S2 seat+back static,J09,1.389,glue line / wood next to it
+v1 10x24x23,D1 durability 1000+300,J09,0.937,glue line / wood next to it
+v1 10x24x23,"U2 seated 110 kg, 60 mm to lean side, leaning back",J09,0.759,glue line / wood next to it
+v1 10x24x23,S2 seat+back static,J13,0.945,glue line / wood next to it
+12x26x23,S2 seat+back static,J09,1.209,glue line / wood next to it
+12x26x23,D1 durability 1000+300,J09,0.82,glue line / wood next to it
+12x26x23,"U2 seated 110 kg, 60 mm to lean side, leaning back",J09,0.652,glue line / wood next to it
+12x26x23,S2 seat+back static,J13,0.812,glue line / wood next to it
+12x26x25,S2 seat+back static,J09,1.152,glue line / wood next to it
+12x26x25,D1 durability 1000+300,J09,0.79,glue line / wood next to it
+12x26x25,"U2 seated 110 kg, 60 mm to lean side, leaning back",J09,0.629,glue line / wood next to it
+12x26x25,S2 seat+back static,J13,0.773,glue line / wood next to it
+"v1 10x24x23, tight-fit bond",S2 seat+back static,J09,0.57,glue line / wood next to it
+"v1 10x24x23, tight-fit bond",D1 durability 1000+300,J09,0.388,glue line / wood next to it
+"v1 10x24x23, tight-fit bond","U2 seated 110 kg, 60 mm to lean side, leaning back",J09,0.311,glue line / wood next to it
+"v1 10x24x23, tight-fit bond",S2 seat+back static,J13,0.562,tenon rupture
+"12x26x23, tight-fit bond",S2 seat+back static,J09,0.492,glue line / wood next to it
+"12x26x23, tight-fit bond",D1 durability 1000+300,J09,0.332,glue line / wood next to it
+"12x26x23, tight-fit bond","U2 seated 110 kg, 60 mm to lean side, leaning back",J09,0.32,glue line / wood next to it
+"12x26x23, tight-fit bond",S2 seat+back static,J13,0.434,tenon rupture

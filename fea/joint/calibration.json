@@ -1,0 +1,517 @@
+{
+ "n_tests": 57,
+ "groups": {
+  "K16": {
+   "0.2": {
+    "S": 7.3,
+    "Gf": 0.107,
+    "scatter": 0.243,
+    "n": 19
+   },
+   "0.4": {
+    "S": 5.6,
+    "Gf": 0.125,
+    "scatter": 0.246,
+    "n": 19
+   },
+   "0.8": {
+    "S": 4.4,
+    "Gf": 0.155,
+    "scatter": 0.244,
+    "n": 19
+   }
+  },
+  "K15": {
+   "0.2": {
+    "S": 7.5,
+    "Gf": 0.113,
+    "scatter": 0.249,
+    "n": 18
+   },
+   "0.4": {
+    "S": 5.9,
+    "Gf": 0.139,
+    "scatter": 0.271,
+    "n": 18
+   },
+   "0.8": {
+    "S": 4.6,
+    "Gf": 0.169,
+    "scatter": 0.284,
+    "n": 18
+   }
+  },
+  "Der": {
+   "0.2": {
+    "S": 9.1,
+    "Gf": 0.166,
+    "scatter": 0.185,
+    "n": 15
+   },
+   "0.4": {
+    "S": 7.3,
+    "Gf": 0.213,
+    "scatter": 0.163,
+    "n": 15
+   },
+   "0.8": {
+    "S": 6.3,
+    "Gf": 0.318,
+    "scatter": 0.153,
+    "n": 15
+   }
+  },
+  "Bas": {
+   "0.2": {
+    "S": 21.8,
+    "Gf": 0.95,
+    "scatter": 0.263,
+    "n": 3
+   },
+   "0.4": {
+    "S": 21.9,
+    "Gf": 1.918,
+    "scatter": 0.25,
+    "n": 3
+   },
+   "0.8": {
+    "S": 21.8,
+    "Gf": 3.802,
+    "scatter": 0.25,
+    "n": 3
+   }
+  },
+  "Haj": {
+   "0.2": {
+    "S": 22.5,
+    "Gf": 1.012,
+    "scatter": 0.127,
+    "n": 2
+   },
+   "0.4": {
+    "S": 22.5,
+    "Gf": 2.025,
+    "scatter": 0.196,
+    "n": 2
+   },
+   "0.8": {
+    "S": 22.5,
+    "Gf": 4.05,
+    "scatter": 0.169,
+    "n": 2
+   }
+  },
+  "Kasal 2015+2016": {
+   "0.2": {
+    "S": 7.4,
+    "Gf": 0.11,
+    "scatter": 0.243,
+    "n": 37
+   },
+   "0.4": {
+    "S": 5.7,
+    "Gf": 0.13,
+    "scatter": 0.256,
+    "n": 37
+   },
+   "0.8": {
+    "S": 4.5,
+    "Gf": 0.162,
+    "scatter": 0.262,
+    "n": 37
+   }
+  },
+  "all": {
+   "0.2": {
+    "S": 8.5,
+    "Gf": 0.144,
+    "scatter": 0.338,
+    "n": 57
+   },
+   "0.4": {
+    "S": 6.7,
+    "Gf": 0.18,
+    "scatter": 0.355,
+    "n": 57
+   },
+   "0.8": {
+    "S": 5.5,
+    "Gf": 0.242,
+    "scatter": 0.381,
+    "n": 57
+   }
+  }
+ },
+ "elastic": {
+  "K16": {
+   "point": {
+    "critical": 54.85,
+    "scatter": 0.33
+   },
+   "R2": {
+    "critical": 25.34,
+    "scatter": 0.326
+   },
+   "R3": {
+    "critical": 22.66,
+    "scatter": 0.337
+   },
+   "R4": {
+    "critical": 18.37,
+    "scatter": 0.317
+   },
+   "R6": {
+    "critical": 13.39,
+    "scatter": 0.326
+   },
+   "R8": {
+    "critical": 10.79,
+    "scatter": 0.33
+   },
+   "R12": {
+    "critical": 8.39,
+    "scatter": 0.32
+   },
+   "mean_abs": {
+    "critical": 1.12,
+    "scatter": 0.23
+   },
+   "rms": {
+    "critical": 1.7,
+    "scatter": 0.228
+   }
+  },
+  "K15": {
+   "point": {
+    "critical": 51.2,
+    "scatter": 0.458
+   },
+   "R2": {
+    "critical": 23.48,
+    "scatter": 0.465
+   },
+   "R3": {
+    "critical": 21.41,
+    "scatter": 0.433
+   },
+   "R4": {
+    "critical": 17.25,
+    "scatter": 0.428
+   },
+   "R6": {
+    "critical": 12.61,
+    "scatter": 0.417
+   },
+   "R8": {
+    "critical": 10.12,
+    "scatter": 0.429
+   },
+   "R12": {
+    "critical": 7.88,
+    "scatter": 0.405
+   },
+   "mean_abs": {
+    "critical": 1.27,
+    "scatter": 0.192
+   },
+   "rms": {
+    "critical": 1.94,
+    "scatter": 0.193
+   }
+  },
+  "Der": {
+   "point": {
+    "critical": 48.84,
+    "scatter": 0.221
+   },
+   "R2": {
+    "critical": 23.48,
+    "scatter": 0.215
+   },
+   "R3": {
+    "critical": 19.91,
+    "scatter": 0.22
+   },
+   "R4": {
+    "critical": 17.95,
+    "scatter": 0.241
+   },
+   "R6": {
+    "critical": 13.28,
+    "scatter": 0.228
+   },
+   "R8": {
+    "critical": 10.58,
+    "scatter": 0.231
+   },
+   "R12": {
+    "critical": 8.16,
+    "scatter": 0.225
+   },
+   "mean_abs": {
+    "critical": 2.03,
+    "scatter": 0.127
+   },
+   "rms": {
+    "critical": 3.06,
+    "scatter": 0.104
+   }
+  },
+  "Bas": {
+   "point": {
+    "critical": 77.4,
+    "scatter": 0.379
+   },
+   "R2": {
+    "critical": 39.11,
+    "scatter": 0.328
+   },
+   "R3": {
+    "critical": 31.68,
+    "scatter": 0.284
+   },
+   "R4": {
+    "critical": 25.95,
+    "scatter": 0.24
+   },
+   "R6": {
+    "critical": 18.93,
+    "scatter": 0.196
+   },
+   "R8": {
+    "critical": 15.51,
+    "scatter": 0.229
+   },
+   "R12": {
+    "critical": 12.8,
+    "scatter": 0.296
+   },
+   "mean_abs": {
+    "critical": 5.57,
+    "scatter": 0.355
+   },
+   "rms": {
+    "critical": 7.38,
+    "scatter": 0.324
+   }
+  },
+  "Haj": {
+   "point": {
+    "critical": 59.27,
+    "scatter": 0.082
+   },
+   "R2": {
+    "critical": 29.25,
+    "scatter": 0.116
+   },
+   "R3": {
+    "critical": 25.44,
+    "scatter": 0.111
+   },
+   "R4": {
+    "critical": 25.47,
+    "scatter": 0.107
+   },
+   "R6": {
+    "critical": 16.2,
+    "scatter": 0.084
+   },
+   "R8": {
+    "critical": 13.59,
+    "scatter": 0.078
+   },
+   "R12": {
+    "critical": 10.74,
+    "scatter": 0.056
+   },
+   "mean_abs": {
+    "critical": 4.0,
+    "scatter": 0.153
+   },
+   "rms": {
+    "critical": 5.41,
+    "scatter": 0.164
+   }
+  },
+  "Kasal 2015+2016": {
+   "point": {
+    "critical": 53.04,
+    "scatter": 0.393
+   },
+   "R2": {
+    "critical": 24.42,
+    "scatter": 0.396
+   },
+   "R3": {
+    "critical": 22.04,
+    "scatter": 0.383
+   },
+   "R4": {
+    "critical": 17.82,
+    "scatter": 0.371
+   },
+   "R6": {
+    "critical": 13.0,
+    "scatter": 0.369
+   },
+   "R8": {
+    "critical": 10.46,
+    "scatter": 0.377
+   },
+   "R12": {
+    "critical": 8.14,
+    "scatter": 0.36
+   },
+   "mean_abs": {
+    "critical": 1.19,
+    "scatter": 0.218
+   },
+   "rms": {
+    "critical": 1.81,
+    "scatter": 0.219
+   }
+  },
+  "all": {
+   "point": {
+    "critical": 53.15,
+    "scatter": 0.356
+   },
+   "R2": {
+    "critical": 24.93,
+    "scatter": 0.36
+   },
+   "R3": {
+    "critical": 21.98,
+    "scatter": 0.346
+   },
+   "R4": {
+    "critical": 18.44,
+    "scatter": 0.341
+   },
+   "R6": {
+    "critical": 13.44,
+    "scatter": 0.332
+   },
+   "R8": {
+    "critical": 10.81,
+    "scatter": 0.341
+   },
+   "R12": {
+    "critical": 8.42,
+    "scatter": 0.334
+   },
+   "mean_abs": {
+    "critical": 1.55,
+    "scatter": 0.475
+   },
+   "rms": {
+    "critical": 2.33,
+    "scatter": 0.443
+   }
+  }
+ },
+ "formulas": {
+  "K16": {
+   "derikvand_ratio": 0.78,
+   "derikvand_scatter": 0.216,
+   "kasal_ratio": 0.87,
+   "kasal_scatter": 0.27
+  },
+  "K15": {
+   "derikvand_ratio": 0.98,
+   "derikvand_scatter": 0.186,
+   "kasal_ratio": 1.07,
+   "kasal_scatter": 0.177
+  },
+  "Der": {
+   "derikvand_ratio": 1.0,
+   "derikvand_scatter": 0.064,
+   "kasal_ratio": 1.51,
+   "kasal_scatter": 0.135
+  },
+  "Bas": {
+   "derikvand_ratio": 1.32,
+   "derikvand_scatter": 0.023,
+   "kasal_ratio": 3.4,
+   "kasal_scatter": 0.068
+  },
+  "Haj": {
+   "derikvand_ratio": 2.33,
+   "derikvand_scatter": 0.127,
+   "kasal_ratio": 3.57,
+   "kasal_scatter": 0.127
+  }
+ },
+ "chosen": {
+  "Gf10": 0.4,
+  "S": 5.7,
+  "Gf": 0.13,
+  "pcap": 7.4,
+  "campaign_factor": {
+   "K16": 0.98,
+   "K15": 1.03,
+   "Der": 1.28,
+   "Bas": 2.68,
+   "Haj": 2.41
+  },
+  "sd_within": 0.231,
+  "sd_between_labs": 0.479,
+  "cov_specimen": 0.094,
+  "stretcher_test_over_model": 1.01
+ },
+ "stiffness": {
+  "model_over_test": {
+   "Kasal 2016 T": 12.0,
+   "Kasal 2016 L": 14.6
+  },
+  "note": "measured values contain slip, crushing and frame movement; the glued elastic model is far too stiff"
+ },
+ "ash_design": {
+  "S": 5.7,
+  "Gf": 0.13,
+  "pcap": 8.0,
+  "MOR": 105.0,
+  "S_shoulder": 1.71,
+  "Gf_shoulder": 0.0117
+ },
+ "shoulder": {
+  "source": "Bas, Denes, Csiha 2024: closing 107.9 glued / 88.0 bare, opening 85.2 glued / 90.9 bare N.m",
+  "test_gain": {
+   "closing": 1.226,
+   "opening": 0.937
+  },
+  "runs": [
+   {
+    "ratio": 0.05,
+    "gain_closing": 1.018,
+    "gain_opening": 1.016,
+    "gain_mean": 1.017
+   },
+   {
+    "ratio": 0.15,
+    "gain_closing": 0.999,
+    "gain_opening": 1.007,
+    "gain_mean": 1.003
+   },
+   {
+    "ratio": 0.3,
+    "gain_closing": 1.043,
+    "gain_opening": 1.023,
+    "gain_mean": 1.033
+   },
+   {
+    "ratio": 0.5,
+    "gain_closing": 1.038,
+    "gain_opening": 1.03,
+    "gain_mean": 1.034
+   }
+  ],
+  "ratio": 0.3,
+  "note": "No shoulder strength between 0.05 and 0.5 of the cheek strength changes the failure moment by more than about 4 %: the shoulder glue breaks before the tenon reaches its peak. The measured +23 % in closing is not reproduced. Ratio 0.3 is an assumption used for the variant only."
+ },
+ "sd": {
+  "model_within": 0.231,
+  "specimen": 0.094,
+  "species": 0.15
+ }
+}

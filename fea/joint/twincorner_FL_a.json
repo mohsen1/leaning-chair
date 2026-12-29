@@ -1,0 +1,29 @@
+{
+ "variant": "FL_a",
+ "note": "short tenon doubled, long tenon as v1",
+ "over": {
+  "P08f": {
+   "T": 6.0,
+   "TW": 12.0,
+   "OFF": 0.0,
+   "LEN": 13.5,
+   "MD": 14.0
+  }
+ },
+ "P05L strong+": [
+  35.6,
+  "glue line / wood next to it"
+ ],
+ "P05L strong-": [
+  30.7,
+  "glue line / wood next to it"
+ ],
+ "P08f strong+": [
+  40.4,
+  "glue line / wood next to it"
+ ],
+ "P08f strong-": [
+  41.5,
+  "glue line / wood next to it"
+ ]
+}

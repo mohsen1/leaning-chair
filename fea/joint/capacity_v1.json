@@ -1,0 +1,408 @@
+{
+ "P05L": {
+  "id": "J01",
+  "rail": "P05",
+  "post": "P03",
+  "type": "B",
+  "tenon_mm": [
+   10.0,
+   20.0,
+   23.0
+  ],
+  "stiffness_Nmm_rad": 1100000.0,
+  "stiffness_range_Nmm_rad": [
+   300000.0,
+   4000000.0
+  ],
+  "M_mean_Nm": 34.2,
+  "M_p05_Nm": 19.9,
+  "M_mean_top_compressed_Nm": 36.8,
+  "M_mean_bottom_compressed_Nm": 34.2,
+  "M_weak_axis_mean_Nm": 20.0,
+  "M_weak_axis_other_direction_Nm": 42.1,
+  "torsion_mean_Nm": 13.3,
+  "withdrawal_mean_N": 1956,
+  "shear_mean_N": 1827,
+  "M_mean_if_factory_tight_fit_Nm": 51.3,
+  "M_derikvand_formula_Nm": 38.8,
+  "method": "orthotropic FE of the joint with cohesive glue line, glue values fitted to 37 published tests of integral beech tenons (Kasal 2015, 2016), transferred to ash; model FE FL",
+  "notes": "Inferred, no test of this joint exists. Mean = bond level of the weakest of four laboratories (slip fit, PVAc). 5th percentile = mean x 0.58. Moment at the shoulder plane, strong axis, weaker direction. Stiffness = geometric mean of the FE value (perfect glue) and that value scaled to measured stiffness. Shared corner: both rails load the same post; add the use of both rails. Tight-fit value estimated as 1.5 x mean, not calculated."
+ },
+ "P05R": {
+  "id": "J02",
+  "rail": "P05",
+  "post": "P04",
+  "type": "A",
+  "tenon_mm": [
+   10.0,
+   24.0,
+   23.0
+  ],
+  "stiffness_Nmm_rad": 1800000.0,
+  "stiffness_range_Nmm_rad": [
+   490000.0,
+   6500000.0
+  ],
+  "M_mean_Nm": 46.7,
+  "M_p05_Nm": 27.2,
+  "M_mean_top_compressed_Nm": 46.7,
+  "M_mean_bottom_compressed_Nm": 48.0,
+  "M_weak_axis_mean_Nm": 32.5,
+  "M_weak_axis_other_direction_Nm": 51.3,
+  "torsion_mean_Nm": 21.8,
+  "withdrawal_mean_N": 2645,
+  "shear_mean_N": 2052,
+  "M_mean_if_factory_tight_fit_Nm": 70.5,
+  "M_derikvand_formula_Nm": 48.7,
+  "method": "orthotropic FE of the joint with cohesive glue line, glue values fitted to 37 published tests of integral beech tenons (Kasal 2015, 2016), transferred to ash; model FE A4",
+  "notes": "Inferred, no test of this joint exists. Mean = bond level of the weakest of four laboratories (slip fit, PVAc). 5th percentile = mean x 0.58. Moment at the shoulder plane, strong axis, weaker direction. Stiffness = geometric mean of the FE value (perfect glue) and that value scaled to measured stiffness."
+ },
+ "P06L": {
+  "id": "J03",
+  "rail": "P06",
+  "post": "P01",
+  "type": "A",
+  "tenon_mm": [
+   10.0,
+   24.0,
+   13.5
+  ],
+  "stiffness_Nmm_rad": 1600000.0,
+  "stiffness_range_Nmm_rad": [
+   440000.0,
+   5800000.0
+  ],
+  "M_mean_Nm": 29.8,
+  "M_p05_Nm": 17.4,
+  "M_mean_top_compressed_Nm": 29.9,
+  "M_mean_bottom_compressed_Nm": 29.8,
+  "M_weak_axis_mean_Nm": 22.9,
+  "M_weak_axis_other_direction_Nm": 23.4,
+  "torsion_mean_Nm": 14.5,
+  "withdrawal_mean_N": 2448,
+  "shear_mean_N": 1693,
+  "M_mean_if_factory_tight_fit_Nm": 44.7,
+  "M_derikvand_formula_Nm": 28.6,
+  "method": "orthotropic FE of the joint with cohesive glue line, glue values fitted to 37 published tests of integral beech tenons (Kasal 2015, 2016), transferred to ash; model FE RL",
+  "notes": "Inferred, no test of this joint exists. Mean = bond level of the weakest of four laboratories (slip fit, PVAc). 5th percentile = mean x 0.58. Moment at the shoulder plane, strong axis, weaker direction. Stiffness = geometric mean of the FE value (perfect glue) and that value scaled to measured stiffness. Shared corner: both rails load the same post; add the use of both rails. Tight-fit value estimated as 1.5 x mean, not calculated."
+ },
+ "P06R": {
+  "id": "J04",
+  "rail": "P06",
+  "post": "P02",
+  "type": "A",
+  "tenon_mm": [
+   10.0,
+   24.0,
+   23.0
+  ],
+  "stiffness_Nmm_rad": 1900000.0,
+  "stiffness_range_Nmm_rad": [
+   530000.0,
+   7000000.0
+  ],
+  "M_mean_Nm": 48.3,
+  "M_p05_Nm": 28.1,
+  "M_mean_top_compressed_Nm": 48.3,
+  "M_mean_bottom_compressed_Nm": 48.5,
+  "M_weak_axis_mean_Nm": 41.0,
+  "M_weak_axis_other_direction_Nm": 41.2,
+  "torsion_mean_Nm": 22.7,
+  "withdrawal_mean_N": 4156,
+  "shear_mean_N": 2412,
+  "M_mean_if_factory_tight_fit_Nm": 91.8,
+  "M_derikvand_formula_Nm": 48.7,
+  "method": "orthotropic FE of the joint with cohesive glue line, glue values fitted to 37 published tests of integral beech tenons (Kasal 2015, 2016), transferred to ash; model FE A",
+  "notes": "Inferred, no test of this joint exists. Mean = bond level of the weakest of four laboratories (slip fit, PVAc). 5th percentile = mean x 0.58. Moment at the shoulder plane, strong axis, weaker direction. Stiffness = geometric mean of the FE value (perfect glue) and that value scaled to measured stiffness."
+ },
+ "P07L": {
+  "id": "J05",
+  "rail": "P07",
+  "post": "P01",
+  "type": "B",
+  "tenon_mm": [
+   10.0,
+   20.0,
+   23.0
+  ],
+  "stiffness_Nmm_rad": 1200000.0,
+  "stiffness_range_Nmm_rad": [
+   340000.0,
+   4500000.0
+  ],
+  "M_mean_Nm": 39.4,
+  "M_p05_Nm": 22.9,
+  "M_mean_top_compressed_Nm": 41.6,
+  "M_mean_bottom_compressed_Nm": 39.4,
+  "M_weak_axis_mean_Nm": 34.6,
+  "M_weak_axis_other_direction_Nm": 35.6,
+  "torsion_mean_Nm": 14.9,
+  "withdrawal_mean_N": 2998,
+  "shear_mean_N": 2018,
+  "M_mean_if_factory_tight_fit_Nm": 59.5,
+  "M_derikvand_formula_Nm": 38.8,
+  "method": "orthotropic FE of the joint with cohesive glue line, glue values fitted to 37 published tests of integral beech tenons (Kasal 2015, 2016), transferred to ash; model FE B",
+  "notes": "Inferred, no test of this joint exists. Mean = bond level of the weakest of four laboratories (slip fit, PVAc). 5th percentile = mean x 0.58. Moment at the shoulder plane, strong axis, weaker direction. Stiffness = geometric mean of the FE value (perfect glue) and that value scaled to measured stiffness."
+ },
+ "P07R": {
+  "id": "J06",
+  "rail": "P07",
+  "post": "P02",
+  "type": "A",
+  "tenon_mm": [
+   10.0,
+   24.0,
+   23.0
+  ],
+  "stiffness_Nmm_rad": 1900000.0,
+  "stiffness_range_Nmm_rad": [
+   530000.0,
+   7000000.0
+  ],
+  "M_mean_Nm": 48.3,
+  "M_p05_Nm": 28.1,
+  "M_mean_top_compressed_Nm": 48.3,
+  "M_mean_bottom_compressed_Nm": 48.5,
+  "M_weak_axis_mean_Nm": 41.0,
+  "M_weak_axis_other_direction_Nm": 41.2,
+  "torsion_mean_Nm": 22.7,
+  "withdrawal_mean_N": 4156,
+  "shear_mean_N": 2412,
+  "M_mean_if_factory_tight_fit_Nm": 91.8,
+  "M_derikvand_formula_Nm": 48.7,
+  "method": "orthotropic FE of the joint with cohesive glue line, glue values fitted to 37 published tests of integral beech tenons (Kasal 2015, 2016), transferred to ash; model FE A",
+  "notes": "Inferred, no test of this joint exists. Mean = bond level of the weakest of four laboratories (slip fit, PVAc). 5th percentile = mean x 0.58. Moment at the shoulder plane, strong axis, weaker direction. Stiffness = geometric mean of the FE value (perfect glue) and that value scaled to measured stiffness."
+ },
+ "P08r": {
+  "id": "J07",
+  "rail": "P08",
+  "post": "P01",
+  "type": "A",
+  "tenon_mm": [
+   10.0,
+   24.0,
+   23.0
+  ],
+  "stiffness_Nmm_rad": 1700000.0,
+  "stiffness_range_Nmm_rad": [
+   470000.0,
+   6200000.0
+  ],
+  "M_mean_Nm": 42.2,
+  "M_p05_Nm": 24.5,
+  "M_mean_top_compressed_Nm": 42.2,
+  "M_mean_bottom_compressed_Nm": 43.3,
+  "M_weak_axis_mean_Nm": 24.4,
+  "M_weak_axis_other_direction_Nm": 49.5,
+  "torsion_mean_Nm": 20.5,
+  "withdrawal_mean_N": 2364,
+  "shear_mean_N": 1741,
+  "M_mean_if_factory_tight_fit_Nm": 63.3,
+  "M_derikvand_formula_Nm": 48.7,
+  "method": "orthotropic FE of the joint with cohesive glue line, glue values fitted to 37 published tests of integral beech tenons (Kasal 2015, 2016), transferred to ash; model FE RL",
+  "notes": "Inferred, no test of this joint exists. Mean = bond level of the weakest of four laboratories (slip fit, PVAc). 5th percentile = mean x 0.58. Moment at the shoulder plane, strong axis, weaker direction. Stiffness = geometric mean of the FE value (perfect glue) and that value scaled to measured stiffness. Shared corner: both rails load the same post; add the use of both rails. Tight-fit value estimated as 1.5 x mean, not calculated."
+ },
+ "P08f": {
+  "id": "J08",
+  "rail": "P08",
+  "post": "P03",
+  "type": "B",
+  "tenon_mm": [
+   10.0,
+   20.0,
+   13.5
+  ],
+  "stiffness_Nmm_rad": 1000000.0,
+  "stiffness_range_Nmm_rad": [
+   280000.0,
+   3700000.0
+  ],
+  "M_mean_Nm": 23.4,
+  "M_p05_Nm": 13.6,
+  "M_mean_top_compressed_Nm": 23.4,
+  "M_mean_bottom_compressed_Nm": 25.1,
+  "M_weak_axis_mean_Nm": 13.9,
+  "M_weak_axis_other_direction_Nm": 26.4,
+  "torsion_mean_Nm": 10.0,
+  "withdrawal_mean_N": 1510,
+  "shear_mean_N": 1154,
+  "M_mean_if_factory_tight_fit_Nm": 35.1,
+  "M_derikvand_formula_Nm": 22.7,
+  "method": "orthotropic FE of the joint with cohesive glue line, glue values fitted to 37 published tests of integral beech tenons (Kasal 2015, 2016), transferred to ash; model FE FL",
+  "notes": "Inferred, no test of this joint exists. Mean = bond level of the weakest of four laboratories (slip fit, PVAc). 5th percentile = mean x 0.58. Moment at the shoulder plane, strong axis, weaker direction. Stiffness = geometric mean of the FE value (perfect glue) and that value scaled to measured stiffness. Shared corner: both rails load the same post; add the use of both rails. Tight-fit value estimated as 1.5 x mean, not calculated."
+ },
+ "P09r": {
+  "id": "J09",
+  "rail": "P09",
+  "post": "P02",
+  "type": "A",
+  "tenon_mm": [
+   10.0,
+   24.0,
+   23.0
+  ],
+  "stiffness_Nmm_rad": 1900000.0,
+  "stiffness_range_Nmm_rad": [
+   530000.0,
+   7000000.0
+  ],
+  "M_mean_Nm": 48.3,
+  "M_p05_Nm": 28.1,
+  "M_mean_top_compressed_Nm": 48.3,
+  "M_mean_bottom_compressed_Nm": 48.5,
+  "M_weak_axis_mean_Nm": 41.0,
+  "M_weak_axis_other_direction_Nm": 41.2,
+  "torsion_mean_Nm": 22.7,
+  "withdrawal_mean_N": 4156,
+  "shear_mean_N": 2412,
+  "M_mean_if_factory_tight_fit_Nm": 91.8,
+  "M_derikvand_formula_Nm": 48.7,
+  "method": "orthotropic FE of the joint with cohesive glue line, glue values fitted to 37 published tests of integral beech tenons (Kasal 2015, 2016), transferred to ash; model FE A",
+  "notes": "Inferred, no test of this joint exists. Mean = bond level of the weakest of four laboratories (slip fit, PVAc). 5th percentile = mean x 0.58. Moment at the shoulder plane, strong axis, weaker direction. Stiffness = geometric mean of the FE value (perfect glue) and that value scaled to measured stiffness."
+ },
+ "P09f": {
+  "id": "J10",
+  "rail": "P09",
+  "post": "P04",
+  "type": "B",
+  "tenon_mm": [
+   10.0,
+   20.0,
+   23.0
+  ],
+  "stiffness_Nmm_rad": 1200000.0,
+  "stiffness_range_Nmm_rad": [
+   340000.0,
+   4500000.0
+  ],
+  "M_mean_Nm": 39.4,
+  "M_p05_Nm": 22.9,
+  "M_mean_top_compressed_Nm": 41.6,
+  "M_mean_bottom_compressed_Nm": 39.4,
+  "M_weak_axis_mean_Nm": 34.6,
+  "M_weak_axis_other_direction_Nm": 35.6,
+  "torsion_mean_Nm": 14.9,
+  "withdrawal_mean_N": 2998,
+  "shear_mean_N": 2018,
+  "M_mean_if_factory_tight_fit_Nm": 59.5,
+  "M_derikvand_formula_Nm": 38.8,
+  "method": "orthotropic FE of the joint with cohesive glue line, glue values fitted to 37 published tests of integral beech tenons (Kasal 2015, 2016), transferred to ash; model FE B",
+  "notes": "Inferred, no test of this joint exists. Mean = bond level of the weakest of four laboratories (slip fit, PVAc). 5th percentile = mean x 0.58. Moment at the shoulder plane, strong axis, weaker direction. Stiffness = geometric mean of the FE value (perfect glue) and that value scaled to measured stiffness."
+ },
+ "P10r": {
+  "id": "J11",
+  "rail": "P10",
+  "post": "P01",
+  "type": "A",
+  "tenon_mm": [
+   10.0,
+   24.0,
+   23.0
+  ],
+  "stiffness_Nmm_rad": 1900000.0,
+  "stiffness_range_Nmm_rad": [
+   530000.0,
+   7000000.0
+  ],
+  "M_mean_Nm": 48.3,
+  "M_p05_Nm": 28.1,
+  "M_mean_top_compressed_Nm": 48.3,
+  "M_mean_bottom_compressed_Nm": 48.5,
+  "M_weak_axis_mean_Nm": 41.0,
+  "M_weak_axis_other_direction_Nm": 41.2,
+  "torsion_mean_Nm": 22.7,
+  "withdrawal_mean_N": 4156,
+  "shear_mean_N": 2412,
+  "M_mean_if_factory_tight_fit_Nm": 91.8,
+  "M_derikvand_formula_Nm": 48.7,
+  "method": "orthotropic FE of the joint with cohesive glue line, glue values fitted to 37 published tests of integral beech tenons (Kasal 2015, 2016), transferred to ash; model FE A",
+  "notes": "Inferred, no test of this joint exists. Mean = bond level of the weakest of four laboratories (slip fit, PVAc). 5th percentile = mean x 0.58. Moment at the shoulder plane, strong axis, weaker direction. Stiffness = geometric mean of the FE value (perfect glue) and that value scaled to measured stiffness."
+ },
+ "P10f": {
+  "id": "J12",
+  "rail": "P10",
+  "post": "P03",
+  "type": "A",
+  "tenon_mm": [
+   10.0,
+   24.0,
+   23.0
+  ],
+  "stiffness_Nmm_rad": 1900000.0,
+  "stiffness_range_Nmm_rad": [
+   530000.0,
+   7000000.0
+  ],
+  "M_mean_Nm": 48.3,
+  "M_p05_Nm": 28.1,
+  "M_mean_top_compressed_Nm": 48.3,
+  "M_mean_bottom_compressed_Nm": 48.5,
+  "M_weak_axis_mean_Nm": 41.0,
+  "M_weak_axis_other_direction_Nm": 41.2,
+  "torsion_mean_Nm": 22.7,
+  "withdrawal_mean_N": 4156,
+  "shear_mean_N": 2412,
+  "M_mean_if_factory_tight_fit_Nm": 91.8,
+  "M_derikvand_formula_Nm": 48.7,
+  "method": "orthotropic FE of the joint with cohesive glue line, glue values fitted to 37 published tests of integral beech tenons (Kasal 2015, 2016), transferred to ash; model FE A",
+  "notes": "Inferred, no test of this joint exists. Mean = bond level of the weakest of four laboratories (slip fit, PVAc). 5th percentile = mean x 0.58. Moment at the shoulder plane, strong axis, weaker direction. Stiffness = geometric mean of the FE value (perfect glue) and that value scaled to measured stiffness."
+ },
+ "P11r": {
+  "id": "J13",
+  "rail": "P11",
+  "post": "P02",
+  "type": "A",
+  "tenon_mm": [
+   10.0,
+   24.0,
+   23.0
+  ],
+  "stiffness_Nmm_rad": 1900000.0,
+  "stiffness_range_Nmm_rad": [
+   530000.0,
+   7000000.0
+  ],
+  "M_mean_Nm": 48.3,
+  "M_p05_Nm": 28.1,
+  "M_mean_top_compressed_Nm": 48.3,
+  "M_mean_bottom_compressed_Nm": 48.5,
+  "M_weak_axis_mean_Nm": 41.0,
+  "M_weak_axis_other_direction_Nm": 41.2,
+  "torsion_mean_Nm": 22.7,
+  "withdrawal_mean_N": 4156,
+  "shear_mean_N": 2412,
+  "M_mean_if_factory_tight_fit_Nm": 91.8,
+  "M_derikvand_formula_Nm": 48.7,
+  "method": "orthotropic FE of the joint with cohesive glue line, glue values fitted to 37 published tests of integral beech tenons (Kasal 2015, 2016), transferred to ash; model FE A",
+  "notes": "Inferred, no test of this joint exists. Mean = bond level of the weakest of four laboratories (slip fit, PVAc). 5th percentile = mean x 0.58. Moment at the shoulder plane, strong axis, weaker direction. Stiffness = geometric mean of the FE value (perfect glue) and that value scaled to measured stiffness."
+ },
+ "P11f": {
+  "id": "J14",
+  "rail": "P11",
+  "post": "P04",
+  "type": "A",
+  "tenon_mm": [
+   10.0,
+   24.0,
+   23.0
+  ],
+  "stiffness_Nmm_rad": 1900000.0,
+  "stiffness_range_Nmm_rad": [
+   530000.0,
+   7000000.0
+  ],
+  "M_mean_Nm": 48.3,
+  "M_p05_Nm": 28.1,
+  "M_mean_top_compressed_Nm": 48.3,
+  "M_mean_bottom_compressed_Nm": 48.5,
+  "M_weak_axis_mean_Nm": 41.0,
+  "M_weak_axis_other_direction_Nm": 41.2,
+  "torsion_mean_Nm": 22.7,
+  "withdrawal_mean_N": 4156,
+  "shear_mean_N": 2412,
+  "M_mean_if_factory_tight_fit_Nm": 91.8,
+  "M_derikvand_formula_Nm": 48.7,
+  "method": "orthotropic FE of the joint with cohesive glue line, glue values fitted to 37 published tests of integral beech tenons (Kasal 2015, 2016), transferred to ash; model FE A",
+  "notes": "Inferred, no test of this joint exists. Mean = bond level of the weakest of four laboratories (slip fit, PVAc). 5th percentile = mean x 0.58. Moment at the shoulder plane, strong axis, weaker direction. Stiffness = geometric mean of the FE value (perfect glue) and that value scaled to measured stiffness."
+ }
+}

@@ -1,0 +1,2 @@
+part,op,feature,pair,joint,type,joint_type,face,X,Y,Z,dir_X,dir_Y,dir_Z,long_axis,long,width,depth,corner_R,tip_chamfer,centre_distance,between,wall_outer,wall_inner,cutter,depth_step,tol_position,tol_pair,tol_long,tol_width,tol_depth,mates_with,note
+H01,10,BLANK,,,LOOSE_TENON,,,0,0,0,1,0,0,Z,21.8,7.95,40.0,3.975,,,,,,,,,,,,,,"beech, bought part (Domino 8 x 40), 6 pieces; measure the real width before cutting the slots"

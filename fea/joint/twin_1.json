@@ -1,0 +1,101 @@
+{
+ "variant": "twin 6x24x23, rib 6",
+ "joint": "P06R",
+ "note": "side walls 6 mm, blind wall 6 mm",
+ "geometry": {
+  "T": 6.0,
+  "H": 24.0,
+  "LEN": 23.0,
+  "MD": 24.0,
+  "LO": 3.0,
+  "TW": 12.0
+ },
+ "info": {
+  "dof": 27072.0,
+  "npts": 817.0,
+  "ng": 624.0,
+  "nc": 193.0,
+  "t": 57.343443393707275
+ },
+ "strong+": {
+  "capacity": 78.0,
+  "mode": "glue line / wood next to it",
+  "glue": 78.0,
+  "runs": [
+   78.0,
+   78.0
+  ],
+  "tenon_stress": 67.2,
+  "post": {
+   "t90": 4.17,
+   "tauL": 5.6,
+   "tauR": 2.09,
+   "c90": 9.08
+  }
+ },
+ "seconds": 338,
+ "strong-": {
+  "capacity": 78.3,
+  "mode": "glue line / wood next to it",
+  "glue": 78.3,
+  "runs": [
+   78.3,
+   78.0
+  ],
+  "tenon_stress": 67.1,
+  "post": {
+   "t90": 4.35,
+   "tauL": 5.63,
+   "tauR": 2.12,
+   "c90": 9.67
+  }
+ },
+ "weak+": {
+  "capacity": 57.6,
+  "mode": "glue line / wood next to it",
+  "glue": 57.6,
+  "runs": [
+   57.6,
+   57.1
+  ],
+  "tenon_stress": 39.9,
+  "post": {
+   "t90": 3.76,
+   "tauL": 5.67,
+   "tauR": 2.38,
+   "c90": 9.75
+  }
+ },
+ "weak-": {
+  "capacity": 58.3,
+  "mode": "glue line / wood next to it",
+  "glue": 58.3,
+  "runs": [
+   58.3,
+   58.2
+  ],
+  "tenon_stress": 40.0,
+  "post": {
+   "t90": 3.79,
+   "tauL": 5.83,
+   "tauR": 2.39,
+   "c90": 10.03
+  }
+ },
+ "withdrawal": {
+  "capacity": 6201.9,
+  "mode": "glue line / wood next to it",
+  "glue": 6201.9,
+  "runs": [
+   6201.9,
+   6185.6
+  ],
+  "tenon_stress": 23.2,
+  "post": {
+   "t90": 3.0,
+   "tauL": 4.95,
+   "tauR": 1.52,
+   "c90": 0.86
+  }
+ }
+}

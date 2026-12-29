@@ -1,0 +1,124 @@
+{
+ "h": 30.0,
+ "note": "The designer's triangle claim in the solid model: how much stiffer sideways is the frame because the level seat ties the two leaning side frames together?\nSame test as triangle_test.py (beam model): all feet rest on the floor, the two lean-side feet are held sideways, 100 N push to the lean side at the middle of the left side rail.\nThe chair is first loaded with 800 N, put on the two side RAILS (not on the seat), so that the same load works with and without the seat. The stiffness is taken from the\ndifference between push and no push.\n with     real chair: centre loose tenons glued, outer ones sliding, seat ends press on the rails\n without  seat cut free from both side rails (its stiffness divided by a million, no contact)\n shoulders 'tight' = one-way contact as in all other runs, 'open' = only the glued tenons connect the parts (softer joints)",
+ "cases": {
+  "tight, with seat": {
+   "push_mm": {
+    "back rail centre": 2.7034000000000002,
+    "front rail centre": 2.7744,
+    "rear rail centre": 2.2759,
+    "left side rail centre": 2.6237,
+    "right side rail centre": 2.6231,
+    "seat centre": 2.6222000000000003
+   },
+   "N_per_mm_front_rail": 36.043829296424455,
+   "N_per_mm_back_rail": 36.99045646223274,
+   "sway_800N_front_rail_mm": 1.0908,
+   "joint_moment_800N_push_Nm": {
+    "P05L": 6.1,
+    "P05R": 27.0,
+    "P06L": 9.2,
+    "P06R": 20.5,
+    "P07L": 4.7,
+    "P07R": 1.7,
+    "P08r": 6.0,
+    "P08f": 5.7,
+    "P09r": 7.2,
+    "P09f": 6.1,
+    "P10r": 0.6,
+    "P10f": 1.4,
+    "P11r": 0.5,
+    "P11f": 1.0
+   }
+  },
+  "tight, without seat": {
+   "push_mm": {
+    "back rail centre": 2.8076999999999996,
+    "front rail centre": 3.0159999999999996,
+    "rear rail centre": 2.3462,
+    "left side rail centre": 2.7577,
+    "right side rail centre": 2.8226000000000004,
+    "seat centre": 2.7961
+   },
+   "N_per_mm_front_rail": 33.15649867374006,
+   "N_per_mm_back_rail": 35.61634077714856,
+   "sway_800N_front_rail_mm": 1.1934,
+   "joint_moment_800N_push_Nm": {
+    "P05L": 5.6,
+    "P05R": 31.3,
+    "P06L": 10.4,
+    "P06R": 22.7,
+    "P07L": 5.6,
+    "P07R": 2.1,
+    "P08r": 7.1,
+    "P08f": 6.4,
+    "P09r": 8.1,
+    "P09f": 6.8,
+    "P10r": 0.3,
+    "P10f": 1.6,
+    "P11r": 0.6,
+    "P11f": 0.9
+   }
+  },
+  "open, with seat": {
+   "push_mm": {
+    "back rail centre": 2.7996,
+    "front rail centre": 2.8757,
+    "rear rail centre": 2.3357,
+    "left side rail centre": 2.7157,
+    "right side rail centre": 2.7151000000000005,
+    "seat centre": 2.7141
+   },
+   "N_per_mm_front_rail": 34.77414194804743,
+   "N_per_mm_back_rail": 35.71938848406916,
+   "sway_800N_front_rail_mm": 1.1743,
+   "joint_moment_800N_push_Nm": {
+    "P05L": 5.0,
+    "P05R": 26.8,
+    "P06L": 8.7,
+    "P06R": 20.1,
+    "P07L": 4.7,
+    "P07R": 2.1,
+    "P08r": 5.1,
+    "P08f": 4.4,
+    "P09r": 6.7,
+    "P09f": 5.5,
+    "P10r": 0.5,
+    "P10f": 1.4,
+    "P11r": 0.5,
+    "P11f": 1.0
+   }
+  },
+  "open, without seat": {
+   "push_mm": {
+    "back rail centre": 2.9090999999999996,
+    "front rail centre": 3.1197999999999997,
+    "rear rail centre": 2.4059,
+    "left side rail centre": 2.8486,
+    "right side rail centre": 2.9164000000000003,
+    "seat centre": 2.8885
+   },
+   "N_per_mm_front_rail": 32.053336752355925,
+   "N_per_mm_back_rail": 34.374892578460695,
+   "sway_800N_front_rail_mm": 1.2937,
+   "joint_moment_800N_push_Nm": {
+    "P05L": 5.2,
+    "P05R": 31.2,
+    "P06L": 10.2,
+    "P06R": 22.5,
+    "P07L": 5.7,
+    "P07R": 2.7,
+    "P08r": 6.3,
+    "P08f": 5.4,
+    "P09r": 7.6,
+    "P09f": 6.1,
+    "P10r": 0.3,
+    "P10f": 1.6,
+    "P11r": 0.5,
+    "P11f": 0.9
+   }
+  }
+ },
+ "gain_percent_tight": 8.708189158016143,
+ "gain_percent_open": 8.488368049518357
+}

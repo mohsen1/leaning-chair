@@ -1,0 +1,60 @@
+{
+ "model": "twin_6",
+ "tenons": {
+  "*": {
+   "T": 6.0,
+   "H": 20.0,
+   "LEN": 23.0,
+   "MD": 24.0,
+   "LO": 3.0,
+   "TW": 12.0
+  }
+ },
+ "stiffness_fe_Nmm_rad": {
+  "P07L": 5955000.0
+ },
+ "cases": [
+  {
+   "case": "S2",
+   "end": "P09f",
+   "joints": [
+    "J10"
+   ],
+   "load_factor": 1.901,
+   "use_raw": 0.526,
+   "mode": "glue line",
+   "runs": [
+    1.9009
+   ],
+   "use_v1": 0.846
+  },
+  {
+   "case": "S4",
+   "end": "P09f",
+   "joints": [
+    "J10"
+   ],
+   "load_factor": 1.936,
+   "use_raw": 0.516,
+   "mode": "glue line",
+   "runs": [
+    1.9362
+   ],
+   "use_v1": 0.905
+  },
+  {
+   "case": "D1",
+   "end": "P09f",
+   "joints": [
+    "J10"
+   ],
+   "load_factor": 2.826,
+   "use_raw": 0.354,
+   "mode": "glue line",
+   "runs": [
+    2.8257
+   ],
+   "use_v1": 0.569
+  }
+ ]
+}

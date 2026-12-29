@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en" class="simple">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Building guide for the leaning chair</title>
+<meta name="description" content="Building guide with 3D films for a leaning chair in solid ash.">
+<style>/*CSS*/</style>
+<script>/* simple view until the interactive parts are ready; if they never start, the page says so and stays readable */
+(function (r) { r.className = 'boot'; var f = function () { if (r.className.indexOf('ready') < 0) r.className = 'simple'; }; setTimeout(f, 9000); window.addEventListener('error', function (e) { if (e.message) f(); }); })(document.documentElement);</script>
+</head>
+<body>
+<div class="notice static" role="note"><b>This is the simple view.</b> The app you are using does not run the films and other interactive parts of this page. All texts, pictures and tables are here. For the full page, open it in Chrome, Edge, Firefox or Safari. On an iPhone or iPad, a saved file always opens like this, so use the link version there.</div>
+<nav class="top" aria-label="Sections"><div class="row"><a href="../index.html">The leaning chair</a><a href="#first">Read first</a><a href="#prepare">Get ready</a><a href="#build">Build</a><a href="#check">Measure</a><a href="#more">Look things up</a><span class="done js" id="done-top" data-done></span></div></nav>
+
+<main id="top">
+<section class="hero">
+ <div class="txt">
+  <div><h1>Build the leaning chair</h1><p class="lead">This guide takes you from loose parts to a finished chair in twelve steps. Every step has a film that you can stop, rewind and turn.</p>
+   <p class="go js"><a class="btn fill" href="#step-check" id="start">Start with step 1</a> <a class="plainlink" href="#first">First read the three warnings</a></p></div>
+  <div class="js pick"><p id="pick-label">Paint it <span data-colour-name>{{COL0["label"]}}</span></p><div class="dots" role="group" aria-labelledby="pick-label">{{dots()}}</div></div>
+  <dl class="facts"><div><dt>wooden parts, six loose tenons</dt><dd>12</dd></div><div><dt>hidden joints, all square</dt><dd>14</dd></div><div><dt>of handwork, plus painting</dt><dd>2 days</dd></div><div><dt>with all the waiting</dt><dd>5 weeks</dd></div></dl>
+ </div>
+ <div class="film gl" id="hero-film" role="img" aria-label="Film: loose parts become two side frames, then a chair, which tips to its lean and gets its colour"></div>
+ <div class="still">{{img('renders/web/film_opening.jpg','All parts of the chair, moved apart',1350,lazy=False)}}</div>
+</section>
+
+<section class="band dark" id="first"><div class="in">
+ <h2>Three things to know before you start</h2>
+ <div class="three">
+  <div><h3>It can tip over to your left</h3><p>Seen from the front, the chair leans to the right. <strong>When you sit on it, that is your left.</strong> By our calculation it does <strong>not</strong> pass the sideways test of the European stability standard EN 1022 on that side. Leaning hard to your left will tip it.</p><p><strong>One person, up to 110 kg.</strong> Sit centred, on a hard, flat floor. Do not stand or kneel on it. Not for children, and not for people who hold on to a chair when they stand up. Tell your guests. No joint and no glue can change this. <a href="#stability">Try it yourself</a>.</p></div>
+  <div><h3>Calculated, never tested</h3><p>{{F('first_strength')}}</p><p>So step 2 is a cheap safeguard: break {{F('n_samples')}} spare joints, and only then glue the chair. <a href="#limits">What nobody knows yet</a>.</p></div>
+  <div><h3>One decision is still yours: the seat</h3><p>FRAMA’s 3D file and FRAMA’s photos show two different seat boards. Choose before anyone cuts it. The films and the message to the shop follow your choice.</p>
+   <div class="seg js" role="group" aria-label="Seat form"><button type="button" data-seat="wedge" aria-pressed="true">Wedge, as in the 3D file</button><button type="button" data-seat="even" aria-pressed="false">Even board, as in the photos</button></div>
+   <p><a href="#seat">Compare the two</a>. The seat also needs room to move: a gap of about 1.5 mm in front and behind. It nearly closes in damp air and opens to 2 or 3 mm in dry air.</p></div>
+ </div>
+</div></section>
+
+<section class="band" id="prepare"><div class="in">
+ <h2>Get ready</h2>
+ <p class="lead">A wood shop cuts the parts and the joints. You check, glue, measure, sand and finish. If one company makes the whole chair, it follows the same steps.</p>
+ <h3 class="sub">Five weeks, mostly waiting</h3>
+ {{F('plan')}}
+ <div class="three lists">
+  <details class="list" id="list-shop" open><summary><h3>From the wood shop</h3><span class="cap" data-count="#list-shop"></span></summary>{{checklist('shop',L['shop'])}}</details>
+  <details class="list" id="list-tools" open><summary><h3>On your bench</h3><span class="cap" data-count="#list-tools"></span></summary>{{checklist('tools',L['tools'])}}</details>
+  <details class="list" id="list-mat" open><summary><h3>To buy</h3><span class="cap" data-count="#list-mat"></span></summary>{{checklist('mat',L['mat'])}}</details>
+ </div>
+ <p class="js" style="margin-top:20px"><button type="button" id="reset-checks">Clear all ticks</button> <span class="cap">Ticks are saved in this browser only.</span></p>
+ <details class="line"><summary>What it costs</summary><div>{{F('cost_table')}}</div></details>
+ <h3 class="sub" id="jigs">Three simple jigs do the measuring for you</h3>
+ <p>{{F('jig_lead')}} In the films the jigs are slate blue, so that you can tell them from the chair.</p>
+ {{F('jigs')}}
+ <details class="line"><summary>Words used on this page</summary><div><dl class="words"><dt>Tenon, mortise</dt><dd>a tongue at the end of a bar, and the slot it is glued into</dd><dt>Twin tenon</dt><dd>two thin tongues side by side instead of one</dd><dt>Rail, stretcher</dt><dd>bars that join the uprights. A stretcher is a low one between a front and a rear leg</dd><dt>Shoulder</dt><dd>the flat end of a bar around its tenons. It must close without a gap</dd><dt>Dry fit</dt><dd>putting parts together without glue</dd><dt>CNC, STEP, DXF</dt><dd>computer-controlled milling, and the two file types it uses</dd><dt>Open pores</dt><dd>paint so thin that you still see and feel the wood grain</dd><dt>Satin, matt</dt><dd>a soft shine, and no shine</dd><dt>Milk paint</dt><dd>a flat, brushed paint. Not what you ordered</dd><dt>Conversion varnish, 2K</dt><dd>very hard spray paints that workshops use</dd><dt>P150, P180, P320</dt><dd>sandpaper. The higher the number, the finer it is</dd><dt>Raised fibres</dt><dd>damp wood gets rough. Sand it once after it has dried, and it stays smooth under the paint</dd><dt>Feeler gauge</dt><dd>a set of thin metal strips for measuring gaps</dd><dt>N·m</dt><dd>how strongly something is bent. 1 kg hanging 300 mm from a joint gives 2.94 N·m</dd><dt>RAL</dt><dd>a numbered colour system. RAL 3020 is always the same red</dd></dl></div></details>
+</div></section>
+
+<section class="build" id="build">
+ <div class="player js gl" id="player">
+  <div class="film" id="step-film"></div>
+  <div class="cap2" aria-live="off"><b id="film-step"></b><span id="film-cap"></span></div>
+  <div class="ctrl"><button type="button" id="film-prev" aria-label="Previous step"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5 8 12l7 7"/></svg></button><button type="button" id="film-play" aria-label="Play"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="p" d="M7 4.5v15l12-7.500z"/><path class="s" d="M7 5h3.500v14H7zM13.500 5H17v14h-3.500z"/><path class="r" d="M12 5.500a6.500 6.500 0 1 0 6.500 6.500h-2.200A4.300 4.300 0 1 1 12 7.700V11l5-4.400L12 2.200z"/></svg></button>
+   <div class="scrub"><div id="film-ticks" aria-hidden="true"></div><input type="range" id="film-scrub" min="0" max="1000" value="0" aria-label="Position in the film"></div>
+   <button type="button" id="film-centre" class="txtb" hidden>Reset view</button><button type="button" id="film-next" aria-label="Next step"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button></div>
+ </div>
+ <div class="steps">
+  <div class="intro"><h2>Build it in twelve steps</h2><p class="lead">First two flat side frames, then everything between them in one closing move. Every joint is a right angle. The lean appears by itself when you stand the chair up.</p><p class="js gl">Every step starts its own film. Tap a number to see that moment, drag the picture to turn it.</p><p class="note3d cap">This device or browser does not show 3D, so you see pictures instead of films.</p><p class="cap" data-count="#steps"></p></div>
+  <div id="steps">{{F('steps')}}</div>
+ </div>
+</section>
+
+<section class="band ground" id="check"><div class="in">
+ <h2>Measure it</h2>
+
+ <p class="lead"><span class="js">Type in what you measure. The sheet tells you at once whether the value is good enough to carry on.</span><span class="static">Compare what you measure with these values.</span></p>
+ <p class="js" style="margin-bottom:22px"><label for="gap-sel">Your seat was cut from</label><br><select id="gap-sel" style="margin-top:6px;max-width:100%">{{gap_options()}}</select></p>
+ <div class="scroll"><table class="stack sheet"><caption>All values in millimetres unless marked otherwise</caption><thead><tr><th>What</th><th>How</th><th class="num">Should be</th><th class="num">Allowed</th><th>You measure</th><th>Result</th></tr></thead><tbody>{{measure_rows()}}</tbody></table></div>
+ <p class="js" style="margin-top:20px"><button type="button" id="reset-sheet">Clear the sheet</button> <span class="cap">Your values are saved in this browser only.</span></p>
+ {{F('measure_help')}}
+</div></section>
+
+<section class="band" id="more"><div class="in">
+ <h2>Look things up</h2>
+ <p class="lead">Parts, ordering, colours, and the engineering behind the chair.</p>
+</div>
+<details class="fold" id="parts" open><summary><h3>All parts</h3><span>Twelve wooden parts and six loose tenons, in 3D with every size</span></summary><div class="in">
+ <p class="lead"><span class="js gl">Turn the chair, pull it apart, or pick a part from the list. </span>Left and right always mean as seen from the front.</p>
+ <div class="split">
+  <div><div class="stage" id="ex-stage">{{img(R['exploded'],'Exploded view of all parts')}}</div>
+   <p class="note3d cap" style="margin-top:10px">This device or browser does not show 3D, so you see a picture instead. The part list still works.</p>
+   <div class="ctl js gl" style="margin-top:14px"><div class="slider"><label for="explode">Take it apart</label><input id="explode" type="range" min="0" max="100" value="0"></div><button id="explode-play" type="button">Play</button><div class="seg" id="finish" role="group" aria-label="Finish"><button type="button" data-f="paint" aria-pressed="true">Painted</button><button type="button" data-f="natural" aria-pressed="false">Raw ash</button></div><button type="button" id="isolate" aria-pressed="false">Show only this part</button></div>
+  </div>
+  <div class="static">{{F('static_parts')}}</div><div class="sticky js"><ul class="parts" id="part-list">{{part_list()}}</ul><h3 id="part-title" style="margin-top:26px" aria-live="polite"></h3><dl class="spec" id="part-spec"></dl></div>
+ </div>
+</div></details>
+<details class="fold" id="joints" open><summary><h3>Inside the corners</h3><span>All fourteen hidden joints, drawn to size</span></summary><div class="in">
+ <p class="lead">FRAMA does not say how its corners are joined, and no photograph shows it. From outside you see only clean butt lines. We use hidden twin tenons, two thin tongues side by side, which leave the same lines.</p>
+ <div class="static">{{F('static_joints')}}</div>
+ <div class="ctl js" style="margin-bottom:18px"><label for="joint-sel">Joint</label><select id="joint-sel">{{joint_options()}}</select></div>
+ <div class="split"><div class="js"><p class="cap" style="margin-bottom:12px">First drawing: cut through the tenons, seen from above. Second: the post face before assembly. Both drawn from the same numbers as the CAD file, in millimetres.</p><div id="joint-svg" class="plate"></div></div><div><dl class="spec" id="joint-text" style="margin-top:0"></dl><p style="margin-top:22px">Where a front rail and a side rail meet at the same height, both want the same space inside the leg. This happens at the two left-hand corners. There, one pair of tenons is long and the other stops just in front of it. The long pair goes to the rail that carries more.</p><p>On the right-hand side the lean solves this by itself: the front rail meets the leg {{f"{H:.0f}"}} mm lower than the side rail, so all tenons can be full length.</p></div></div>
+ {{F('joint_figs')}}
+ {{F('why_joint')}}
+</div></details>
+<details class="fold" id="order" open><summary><h3>Have it made for you</h3><span>A message to send, how to judge the answers, what to check on arrival</span></summary><div class="in">
+ <p class="lead">A single workshop can cut, mill, glue and paint the whole chair. Look for one that makes solid wood furniture, cuts its own mortise and tenon joints and has a spray booth.</p>
+ {{F('order_mail')}}
+</div></details>
+<details class="fold" id="colour" open><summary><h3>Colour</h3><span>Which red, how it is sprayed, what to write in the order</span></summary><div class="in">
+ <p class="lead">The drawings and the shop brief name a bright red, RAL 3020. <span class="js">Tap another colour and every 3D chair on this page changes with it.</span></p>
+ <div class="split"><div class="stage" id="colour-stage">{{img('renders/web/hero_red.jpg','The chair painted bright red')}}</div>
+ <div><div class="swatches" role="group" aria-label="Colour">{{swatches()}}</div><h3 data-colour-name style="margin-top:26px" aria-live="polite">{{COL0["label"]}}</h3><p id="colour-text" style="margin-top:10px">{{COL0["text"]}}</p><p class="cap" style="margin-top:14px">Screens show colours only roughly. Order a sample card or ask for a painted offcut before you decide.</p><p id="colour-note" hidden style="margin-top:14px;font-weight:600">The drawings and the shop brief say RAL 3020. The message to the shop now says that your colour replaces it.</p></div></div>
+ {{F('colour_more')}}
+</div></details>
+<details class="fold" id="seat" open><summary><h3>The two seats</h3><span>Wedge or even board: sizes and our advice</span></summary><div class="in">
+ <p class="lead">FRAMA’s own sources disagree. The 3D file has a seat that gets thicker to one side. The chair in the photos has an even board. Everything else on the chair stays the same.</p>
+ <div class="seg js" role="group" aria-label="Seat form" style="margin-bottom:26px"><button type="button" data-seat="wedge" aria-pressed="true">Wedge, as in the 3D file</button><button type="button" data-seat="even" aria-pressed="false">Even board, as in the photos</button></div>
+ <div class="two"><figure>{{img('renders/web/seat_wedge.jpg','The red chair with the wedge seat')}}<figcaption><b>Wedge.</b> 29.5 mm thick on the left, 34.75 mm on the right. The underside is level, and so is the top, almost.</figcaption></figure><figure>{{img('renders/web/seat_even.jpg','The red chair with the even seat board')}}<figcaption><b>Even board.</b> 29.5 mm thick everywhere. The opening under the seat is a little larger.</figcaption></figure></div>
+ <p style="margin-top:32px;max-width:80ch">We measured the same place on the front edge in both sources. It is 27.4 mm thick in FRAMA’s photograph and 33.2 mm in the 3D file. Our even board is 29.5 mm thick there.</p>
+ <div class="two" style="margin-top:36px"><div><h3>What we would do</h3><p style="margin-top:12px">If you want the chair people know from the photos, take the <strong>even board</strong>. If you want the chair exactly as FRAMA drew it, take the <strong>wedge</strong>. From a normal distance the two are hard to tell apart.</p></div><div><h3>What changes</h3><p style="margin-top:12px">Not much. Both use the same slots and rails. Tipping stays practically the same. So do the loads on the joints, by our simpler calculation. We did not repeat the detailed one for this seat. The even board is about 0.2 kg lighter and easier to make. Your choice changes the 3D chair and the message to the shop. Until you choose, all main files show the wedge.</p></div></div>
+</div></details>
+<details class="fold" id="idea" open><summary><h3>Why it stands</h3><span>Three moves turn a square frame into a leaning one</span></summary><div class="in">
+ <p class="lead">Your eye expects legs to be upright, so a leaning frame reads as a moving one. In fact all four feet touch the floor and your weight lands between them.</p>
+ <div class="three">
+  <figure class="el"><div class="plate">{{elevation(0,False,'rail',title='Upright square frame')}}</div><figcaption><b>1. A plain square chair.</b> Eleven square bars, 30 x 30 mm, all joined at right angles.</figcaption></figure>
+  <figure class="el"><div class="plate">{{elevation(T,True,'rail',title='The frame tipped by ten degrees')}}</div><figcaption><b>2. Tip it 10° sideways.</b> The right-hand uprights slide {{f"{H:.0f}"}} mm along their own length, so that their feet still reach the floor. Every joint is still a right angle.</figcaption></figure>
+  <figure class="el"><div class="plate">{{elevation(T,True,'level',tri=True,title='The seat raised at one end until it is level')}}</div><figcaption><b>3. Raise one end of the seat.</b> The seat is level again. Seat, front rail and right-hand uprights now form a triangle, and triangles do not fold.</figcaption></figure>
+ </div>
+ <div class="split" style="margin-top:clamp(48px,6vw,96px)">
+  <div class="plate">{{loadpath()}}</div>
+  <div>
+   <h3>Where your weight goes</h3>
+   <p style="margin-top:14px">Sit in the middle and your weight falls {{f"{XR-seat_x:.0f}"}} mm inside the right-hand feet. They carry about {{f"{share_r*100:.0f}"}} % of it, the left-hand feet {{f"{(1-share_r)*100:.0f}"}} %. The floor pushes straight up. It does not need to grip the feet sideways to hold the chair.</p>
+   <p>The price is paid in the corners. A leaning leg wants to fold, and only the glued corners stop it. That is why the hidden joints matter more here than in a normal chair.</p>
+   <h3 style="margin-top:34px">What the triangle adds</h3>
+   <p style="margin-top:14px">The designer wrote that raising the seat “created a triangle” which made the chair stronger and reduced the need for a cross bar. We tested this by calculating the same frame with and without the seat holding the two sides together, in two different ways.</p>
+   <div class="bars" role="img" aria-label="Gain in sideways stiffness from the raised seat: 44 percent with softer joints, 9 percent with perfectly stiff joints" style="margin-top:20px"><div class="r"><span>If the corners give a little</span><span class="v"><span class="t" style="width:66%;color:var(--copper)"></span>44 % stiffer</span></div><div class="r"><span>If the corners are perfectly stiff</span><span class="v"><span class="t" style="width:13.5%;color:var(--copper)"></span>9 % stiffer</span></div></div>
+   <p class="cap" style="margin-top:12px">How much harder it is to push the seat sideways, compared with a frame without the raised seat. The designer is right about the direction. How much it helps depends on how stiff the real glued corners are. Without the lean, the raised seat would add nothing.</p>
+  </div>
+ </div>
+</div></details>
+<details class="fold" id="stability" open><summary><h3>How far can you lean?</h3><span>Move your weight and see when it tips</span></summary><div class="in">
+ <p class="lead">This is the chair from above, with its front at the bottom. The right-hand side of the picture is your left when you sit. <span class="js">Drag the copper disc to where your weight is. The open circle is the shared centre of you and the chair. When it leaves the green area, the chair tips.</span></p>
+ <div class="static">{{img('docs/engineering/fig_stab_plan.png','Plan of the chair with the tipping lines and the test loads',1200)}}</div>
+ <div class="split js">
+  <div id="stab-svg" class="plate"></div>
+  <div>
+   <p id="stab-out" class="pass" aria-live="polite" style="font-size:21px;line-height:1.35;min-height:4.2em"></p>
+   <div class="slider"><label for="stab-kg">Your weight</label><input type="range" id="stab-kg" min="20" max="130" value="80"><output id="stab-kg-out"></output></div>
+   <div class="seg" style="margin:14px 0 18px"><button type="button" data-stab="centre">Sit in the middle</button><button type="button" data-stab="right">Test load, leaning side</button><button type="button" data-stab="corner">Front corner, leaning side</button><button type="button" data-stab="left">Other side</button></div>
+   <p>Sideways push at chest height that would tip it to the leaning side now: <strong id="stab-push"></strong></p>
+   <p class="cap">Rigid body, level floor, nobody moving. Real people move, so stay well inside the green.</p>
+  </div>
+ </div>
+ {{F('stability_table')}}
+</div></details>
+<details class="fold" id="strength" open><summary><h3>What it can carry</h3><span>Bending and stress in 3D, every load we calculated</span></summary><div class="in">
+ <p class="lead">{{F('strength_lead')}}</p>
+ <div class="split">
+  <div class="stage" id="fe-stage">{{F('fe_img')}}</div>
+  <div>
+   <p class="note3d cap">This device or browser does not show 3D. The picture shows one load case.</p>
+   <p class="static">The picture shows a strong push against the back, with the bending drawn 20 times larger. Blue wood is squeezed, red wood is stretched.</p>
+   <div class="js gl"><label for="fe-case">Load</label><br><select id="fe-case" style="width:100%;margin:6px 0 16px">{{F('fe_options')}}</select>
+   <p id="fe-note"></p><p id="fe-worst"></p>
+   <div class="legend" style="margin:20px 0"><i id="fe-ramp"></i><span style="display:flex;justify-content:space-between"><span>squeezed, 20 N/mm² or more</span><span>0</span><span>stretched, 20 or more</span></span><span class="cap">{{F('fe_scale')}}</span></div>
+   <div class="slider"><label for="fe-mag">Exaggerate the movement</label><input id="fe-mag" type="range" min="1" max="60" value="20"><output id="fe-mag-out"></output></div>
+   <p style="margin-top:14px"><button id="fe-play" type="button" aria-pressed="false">Load and unload</button></p></div>
+  </div>
+ </div>
+ {{F('strength_tables')}}
+</div></details>
+<details class="fold" id="original" open><summary><h3>How close it is to the original</h3><span>What we measured, and where our chair differs</span></summary><div class="in">
+ <p class="lead">We rebuilt the shape from FRAMA’s own 3D file and data sheet, and compared it with their product photographs.</p>
+ {{F('fidelity_tables')}}
+</div></details>
+<details class="fold" id="design" open><summary><h3>Why it looks the way it looks</h3><span>Eight ideas behind the design</span></summary><div class="in">
+ <p class="lead">What we learned about the original by taking it apart on screen, and how each idea shaped the way we build it.</p>
+ <div class="two">{{principles()}}</div>
+</div></details>
+<details class="fold" id="limits" open><summary><h3>What nobody knows yet, and all files</h3><span>Assumptions, open points, contents of the project folder</span></summary><div class="in">
+ <p class="lead">Calculation can find mistakes early. It cannot promise that your chair is safe. Only tests on real joints and on the finished chair can show that.</p>
+ {{F('limits')}}
+</div></details>
+</section>
+</main>
+<footer class="band dark"><div class="in"><p>The 9.5° Chair is a design by Rasmus Bækkel Fex, produced by FRAMA. The design belongs to its owners. This is an independent project, not made, approved or sponsored by them. It is meant for building one chair for your own private use. Please do not sell chairs made from it. This is not legal advice. If you like the chair and do not need to make it yourself, <a href="https://framacph.com/products/9-5deg-chair-black-ash">buy the original</a>.</p><p>Works offline. Nothing you type here leaves your device.</p></div></footer>
+<script type="application/json" id="data">/*DATA*/</script>
+<script>/*JS*/</script>
+</body></html>

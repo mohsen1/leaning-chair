@@ -1,0 +1,11 @@
+case,worst_joint,use_mean,type_A_mean_needed_for_p05_Nm,factor_on_model_strength
+S1 seat static 1300,J01,0.633,53.0,1.09
+S3 front edge 1300,J01,0.785,65.0,1.35
+S5a sideways 300 to lean +1000,J01,0.78,65.0,1.34
+D1 durability 1000+300,J09,0.95,122.0,2.52
+U1 seated 110 kg centred,J01,0.525,44.0,0.9
+S2 seat+back static,J09,1.401,116.0,2.41
+S4 leg forward 400+1000,J10,0.905,75.0,1.56
+S5b sideways 300 away +1000,J01,1.024,85.0,1.76
+D2 durability front corner 800 (lean side),J10,0.65,82.0,1.71
+"U2 seated 110 kg, 60 mm to lean side, leaning back",J09,0.759,63.0,1.3

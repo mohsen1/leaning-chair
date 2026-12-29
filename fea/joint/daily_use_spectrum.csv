@@ -1,0 +1,8 @@
+event,per_day,case,factor
+"sit down normally, 1.2 x weight",14,U1,1.2
+"sit down hard, 1.6 x weight",1,U1,1.6
+"lean back, 60 mm off centre",30,U2,1.0
+push off from the front edge,5,S3,0.83
+"hard push against the back, 60 % of test S2",0.143,S2,0.6
+"dragged or tilted sideways while seated, half of test S5a",0.033,S5a,0.5
+"the same to the other side, half of S5b",0.033,S5b,0.5

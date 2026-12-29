@@ -1,0 +1,135 @@
+{
+ "opening": [
+  "overview",
+  0,
+  0.12
+ ],
+ "check": [
+  "check",
+  1,
+  1
+ ],
+ "test": [
+  "test",
+  4,
+  1
+ ],
+ "dry_a": [
+  "dry",
+  1,
+  1
+ ],
+ "dry_b": [
+  "dry",
+  5,
+  1
+ ],
+ "left_a": [
+  "left",
+  1,
+  0.6
+ ],
+ "left_b": [
+  "left",
+  6,
+  1
+ ],
+ "right_a": [
+  "right",
+  5,
+  1
+ ],
+ "right_b": [
+  "right",
+  9,
+  1
+ ],
+ "seat_a": [
+  "seat",
+  5,
+  1
+ ],
+ "seat_b": [
+  "seat",
+  8,
+  1
+ ],
+ "rehearse_a": [
+  "rehearse",
+  3,
+  0.45
+ ],
+ "rehearse_b": [
+  "rehearse",
+  7,
+  1
+ ],
+ "close_a": [
+  "close",
+  4,
+  1
+ ],
+ "close_b": [
+  "close",
+  10,
+  0.5
+ ],
+ "stand_a": [
+  "stand",
+  4,
+  1
+ ],
+ "stand_b": [
+  "stand",
+  5,
+  1
+ ],
+ "sand_a": [
+  "sand",
+  3,
+  0.5
+ ],
+ "sand_b": [
+  "sand",
+  6,
+  1
+ ],
+ "finish_a": [
+  "finish",
+  3,
+  0.5
+ ],
+ "finish_b": [
+  "finish",
+  8,
+  1
+ ],
+ "load_a": [
+  "load",
+  3,
+  1
+ ],
+ "load_b": [
+  "load",
+  10,
+  1
+ ],
+ "jig_board": [
+  "left",
+  5,
+  1,
+  1
+ ],
+ "jig_closing": [
+  "rehearse",
+  6,
+  1,
+  1
+ ],
+ "jig_gauge": [
+  "stand",
+  5,
+  1,
+  1
+ ]
+}

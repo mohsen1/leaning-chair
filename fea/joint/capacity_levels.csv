@@ -1,0 +1,16 @@
+model,joint,level,M+,mode+,M-,mode-
+A,P06R,"base: Kasal level (slip fit, PVAc)",48.3,glue line / wood next to it,48.5,glue line / wood next to it
+A,P06R,Derikvand level,61.1,glue line / wood next to it,61.1,glue line / wood next to it
+A,P06R,"tight-fit level (Hajdarevic, Bas)",94.2,tenon rupture,91.8,tenon rupture
+A,P06R,"tight fit, bearing limit +50 %",100.2,tenon rupture,104.2,tenon rupture
+A,P06R,bearing limit +20 %,49.1,glue line / wood next to it,49.3,glue line / wood next to it
+A,P06R,bearing limit -20 %,47.0,glue line / wood next to it,47.3,glue line / wood next to it
+A,P06R,softening energy x2,60.5,glue line / wood next to it,60.6,glue line / wood next to it
+A,P06R,"other fit of equal quality: S 7.4, Gf 0.11",47.5,glue line / wood next to it,47.2,glue line / wood next to it
+A,P06R,"other fit of equal quality: S 4.5, Gf 0.162",48.7,glue line / wood next to it,48.8,glue line / wood next to it
+A,P06R,bond of ash 20 % weaker,39.5,glue line / wood next to it,39.6,glue line / wood next to it
+A,P06R,bond of ash 20 % stronger,56.9,glue line / wood next to it,57.0,glue line / wood next to it
+A4,P05R,"base: Kasal level (slip fit, PVAc)",46.7,glue line / wood next to it,48.0,glue line / wood next to it
+A4,P05R,"tight-fit level (Hajdarevic, Bas)",71.7,glue line / wood next to it,70.5,glue line / wood next to it
+A4,P05R,"tight fit, bearing limit +50 %",85.9,tenon rupture,84.9,tenon rupture
+B,P07L,"tight-fit level (Hajdarevic, Bas)",74.4,tenon rupture,59.5,tenon rupture

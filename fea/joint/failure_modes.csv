@@ -1,0 +1,52 @@
+joint_type,check,value,limit_mean,use,basis,label
+A full,"tenon bending, edge stress at the shoulder, N/mm2",48.8,105,0.46,"mean bending strength of ash, no notch factor",calculated
+A full,"tenon shear from the edge forces, N/mm2",2.29,13.0,0.18,mean block shear strength,calculated
+A full,"withdrawal alone, N (demand = largest pull in any case)",388,4156,0.09,cohesive model,calculated
+A full,"rolling shear in the post, 3 mm average, N/mm2",2.03,3.5,0.58,"cautious value, range 2.4 to 5.6",inferred
+A full,"shear along the grain in the post, 3 mm average, N/mm2",4.62,13.0,0.36,mean block shear strength,calculated
+A full,"tension across the grain in the post, 3 mm average, N/mm2",4.04,7.5,0.54,"mean, tangential",calculated
+A full,"bearing of the shoulder on the post, 3 mm average, N/mm2",7.31,7.1,1.03,mean compression across the grain; local crushing starts near 1.0,calculated
+A full,"blind wall 6 mm, push-through force if the shoulder does not touch, N",576,1248,0.46,shear around the tenon outline at the rolling shear strength,calculated
+"B full, open leg end","tenon bending, edge stress at the shoulder, N/mm2",59.6,105,0.57,"mean bending strength of ash, no notch factor",calculated
+"B full, open leg end","tenon shear from the edge forces, N/mm2",3.86,13.0,0.3,mean block shear strength,calculated
+"B full, open leg end","withdrawal alone, N (demand = largest pull in any case)",445,2998,0.15,cohesive model,calculated
+"B full, open leg end","rolling shear in the post, 3 mm average, N/mm2",2.08,3.5,0.59,"cautious value, range 2.4 to 5.6",inferred
+"B full, open leg end","shear along the grain in the post, 3 mm average, N/mm2",4.89,13.0,0.38,mean block shear strength,calculated
+"B full, open leg end","tension across the grain in the post, 3 mm average, N/mm2",4.41,7.5,0.59,"mean, tangential",calculated
+"B full, open leg end","bearing of the shoulder on the post, 3 mm average, N/mm2",7.63,7.1,1.07,mean compression across the grain; local crushing starts near 1.0,calculated
+"B full, open leg end","cover above the mortise, plug shear, N",174,5096,0.03,392 mm2 of shear area; if the cheeks had no glue at all the edge force would be 2566 N,calculated
+"B full, open leg end","blind wall 6 mm, push-through force if the shoulder does not touch, N",72,1080,0.07,shear around the tenon outline at the rolling shear strength,calculated
+"B full, offset 4 mm (J01)","tenon bending, edge stress at the shoulder, N/mm2",58.2,105,0.55,"mean bending strength of ash, no notch factor",calculated
+"B full, offset 4 mm (J01)","tenon shear from the edge forces, N/mm2",3.47,13.0,0.27,mean block shear strength,calculated
+"B full, offset 4 mm (J01)","withdrawal alone, N (demand = largest pull in any case)",0,1956,0.0,cohesive model,calculated
+"B full, offset 4 mm (J01)","rolling shear in the post, 3 mm average, N/mm2",2.1,3.5,0.6,"cautious value, range 2.4 to 5.6",inferred
+"B full, offset 4 mm (J01)","shear along the grain in the post, 3 mm average, N/mm2",4.69,13.0,0.36,mean block shear strength,calculated
+"B full, offset 4 mm (J01)","tension across the grain in the post, 3 mm average, N/mm2",3.71,7.5,0.49,"mean, tangential",calculated
+"B full, offset 4 mm (J01)","bearing of the shoulder on the post, 3 mm average, N/mm2",7.66,7.1,1.08,mean compression across the grain; local crushing starts near 1.0,calculated
+"B full, offset 4 mm (J01)","cover above the mortise, plug shear, N",202,5096,0.04,392 mm2 of shear area; if the cheeks had no glue at all the edge force would be 2228 N,calculated
+"B full, offset 4 mm (J01)","side wall 6 mm, tension across the grain from the largest weak-axis moment, N/mm2",2.2,7.5,0.29,7.4 N.m weak-axis moment,calculated
+"B full, offset 4 mm (J01)","blind wall 6 mm, push-through force if the shoulder does not touch, N",688,1080,0.64,shear around the tenon outline at the rolling shear strength,calculated
+B short (J08),"tenon bending, edge stress at the shoulder, N/mm2",39.0,105,0.37,"mean bending strength of ash, no notch factor",calculated
+B short (J08),"tenon shear from the edge forces, N/mm2",2.18,13.0,0.17,mean block shear strength,calculated
+B short (J08),"withdrawal alone, N (demand = largest pull in any case)",249,1510,0.16,cohesive model,calculated
+B short (J08),"rolling shear in the post, 3 mm average, N/mm2",2.01,3.5,0.57,"cautious value, range 2.4 to 5.6",inferred
+B short (J08),"shear along the grain in the post, 3 mm average, N/mm2",3.85,13.0,0.3,mean block shear strength,calculated
+B short (J08),"tension across the grain in the post, 3 mm average, N/mm2",3.66,7.5,0.49,"mean, tangential",calculated
+B short (J08),"bearing of the shoulder on the post, 3 mm average, N/mm2",5.73,7.1,0.81,mean compression across the grain; local crushing starts near 1.0,calculated
+B short (J08),"cover above the mortise, plug shear, N",143,3367,0.04,259 mm2 of shear area; if the cheeks had no glue at all the edge force would be 2598 N,calculated
+A short (J03),"tenon bending, edge stress at the shoulder, N/mm2",26.9,105,0.26,"mean bending strength of ash, no notch factor",calculated
+A short (J03),"tenon shear from the edge forces, N/mm2",1.23,13.0,0.09,mean block shear strength,calculated
+A short (J03),"withdrawal alone, N (demand = largest pull in any case)",0,2448,0.0,cohesive model,calculated
+A short (J03),"rolling shear in the post, 3 mm average, N/mm2",1.72,3.5,0.49,"cautious value, range 2.4 to 5.6",inferred
+A short (J03),"shear along the grain in the post, 3 mm average, N/mm2",3.73,13.0,0.29,mean block shear strength,calculated
+A short (J03),"tension across the grain in the post, 3 mm average, N/mm2",3.15,7.5,0.42,"mean, tangential",calculated
+A short (J03),"bearing of the shoulder on the post, 3 mm average, N/mm2",4.76,7.1,0.67,mean compression across the grain; local crushing starts near 1.0,calculated
+"A full, offset 4 mm (J02)","tenon bending, edge stress at the shoulder, N/mm2",56.6,105,0.54,"mean bending strength of ash, no notch factor",calculated
+"A full, offset 4 mm (J02)","tenon shear from the edge forces, N/mm2",2.51,13.0,0.19,mean block shear strength,calculated
+"A full, offset 4 mm (J02)","withdrawal alone, N (demand = largest pull in any case)",0,2645,0.0,cohesive model,calculated
+"A full, offset 4 mm (J02)","rolling shear in the post, 3 mm average, N/mm2",2.4,3.5,0.69,"cautious value, range 2.4 to 5.6",inferred
+"A full, offset 4 mm (J02)","shear along the grain in the post, 3 mm average, N/mm2",4.88,13.0,0.38,mean block shear strength,calculated
+"A full, offset 4 mm (J02)","tension across the grain in the post, 3 mm average, N/mm2",4.62,7.5,0.62,"mean, tangential",calculated
+"A full, offset 4 mm (J02)","bearing of the shoulder on the post, 3 mm average, N/mm2",7.66,7.1,1.08,mean compression across the grain; local crushing starts near 1.0,calculated
+"A full, offset 4 mm (J02)","side wall 6 mm, tension across the grain from the largest weak-axis moment, N/mm2",1.03,7.5,0.14,3.8 N.m weak-axis moment,calculated
+"A full, offset 4 mm (J02)","blind wall 6 mm, push-through force if the shoulder does not touch, N",688,1248,0.55,shear around the tenon outline at the rolling shear strength,calculated

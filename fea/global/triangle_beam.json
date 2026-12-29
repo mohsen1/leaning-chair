@@ -1,0 +1,82 @@
+{
+ "lean 0.01": {
+  "with": 22.180341564004383,
+  "without": 22.159192226832015
+ },
+ "lean 9.5": {
+  "with": 31.94442103117438,
+  "without": 22.649199702445387
+ },
+ "lean 10": {
+  "with": 32.80396564523398,
+  "without": 22.849839440302322
+ },
+ "lean 19": {
+  "with": 48.17226107192326,
+  "without": 29.902406191050762
+ },
+ "by_joint_stiffness": [
+  {
+   "joint_stiffness_Nm_per_rad": 500.0,
+   "with": 21.6,
+   "without": 8.2,
+   "gain_percent": 163,
+   "gain_percent_soft_tie": 90
+  },
+  {
+   "joint_stiffness_Nm_per_rad": 1000.0,
+   "with": 25.8,
+   "without": 12.9,
+   "gain_percent": 100,
+   "gain_percent_soft_tie": 51
+  },
+  {
+   "joint_stiffness_Nm_per_rad": 2000.0,
+   "with": 30.2,
+   "without": 18.9,
+   "gain_percent": 59,
+   "gain_percent_soft_tie": 28
+  },
+  {
+   "joint_stiffness_Nm_per_rad": 3000.0,
+   "with": 32.8,
+   "without": 22.8,
+   "gain_percent": 44,
+   "gain_percent_soft_tie": 20
+  },
+  {
+   "joint_stiffness_Nm_per_rad": 5000.0,
+   "with": 36.1,
+   "without": 27.7,
+   "gain_percent": 30,
+   "gain_percent_soft_tie": 13
+  },
+  {
+   "joint_stiffness_Nm_per_rad": 10000.0,
+   "with": 39.9,
+   "without": 33.2,
+   "gain_percent": 20,
+   "gain_percent_soft_tie": 8
+  }
+ ],
+ "fitted_springs": [
+  {
+   "seat_tie_factor": 1.0,
+   "with": 38.4,
+   "without": 31.7,
+   "gain_percent": 21
+  },
+  {
+   "seat_tie_factor": 0.3,
+   "with": 36.4,
+   "without": 31.7,
+   "gain_percent": 15
+  },
+  {
+   "seat_tie_factor": 0.1,
+   "with": 34.9,
+   "without": 31.7,
+   "gain_percent": 10
+  }
+ ]
+}

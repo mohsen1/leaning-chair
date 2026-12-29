@@ -1,0 +1,81 @@
+case,joint,loaded_together_with,N_N,Vy_N,Vt_N,T_Nm,M_strong_Nm,M_weak_Nm,use_of_mean,mode
+D1,J07,J03,141.9,-331.2,82.5,0.0,-27.2,3.9,0.72,glue line / wood next to it
+D1,J09,,201.7,-372.8,60.2,-3.6,-34.6,1.4,0.653,glue line / wood next to it
+D1,J13,,-250.9,-163.5,16.0,-1.9,-32.6,2.9,0.501,glue line / wood next to it
+D1,J14,,-250.9,163.5,-16.0,1.9,23.0,-2.5,0.352,glue line / wood next to it
+D1,J04,,-51.3,-97.2,-24.5,0.8,-19.9,-2.9,0.325,glue line / wood next to it
+D1,J01,J08,13.2,26.5,12.4,-0.9,5.4,1.6,0.269,glue line / wood next to it
+D1,J10,,238.5,-137.0,29.4,-1.2,12.5,-0.5,0.267,glue line / wood next to it
+D1,J02,,13.2,-26.5,-12.4,0.9,-3.6,-2.7,0.109,glue line / wood next to it
+D2,J02,,-54.2,-73.3,9.3,0.1,-21.3,0.9,0.318,glue line / wood next to it
+D2,J10,,-78.8,-490.9,37.8,-5.7,-5.5,-0.7,0.284,glue line / wood next to it
+D2,J01,J08,-54.2,73.3,-9.3,-0.1,3.7,-2.3,0.165,glue line / wood next to it
+D2,J09,,-87.6,-147.5,-1.4,-0.6,-8.4,0.5,0.149,glue line / wood next to it
+D2,J14,,88.1,9.2,5.8,-1.3,0.7,1.0,0.125,"light load: sum of single-load shares, safe side"
+D2,J04,,-50.2,-22.8,-0.3,0.2,-5.8,0.7,0.121,"light load: sum of single-load shares, safe side"
+D2,J07,J03,-20.6,-24.6,39.3,0.1,-2.0,0.6,0.09,glue line / wood next to it
+D2,J13,,88.1,-9.2,-5.8,1.3,-2.5,-1.0,0.086,glue line / wood next to it
+S1,J07,J03,-97.0,-300.6,79.9,0.9,-8.7,1.9,0.491,glue line / wood next to it
+S1,J01,J08,-46.6,90.1,-10.0,0.2,12.7,-2.8,0.453,glue line / wood next to it
+S1,J10,,-100.3,-342.8,28.5,-3.7,-8.7,0.1,0.3,glue line / wood next to it
+S1,J02,,-46.6,-90.1,10.0,-0.2,-18.0,0.6,0.273,glue line / wood next to it
+S1,J09,,-102.8,-328.8,32.6,-3.1,-10.0,0.1,0.25,glue line / wood next to it
+S1,J04,,-46.7,-74.4,-7.1,0.3,-14.4,-0.2,0.215,glue line / wood next to it
+S1,J14,,110.4,-1.6,1.4,-0.2,-1.4,0.2,0.058,"light load: sum of single-load shares, safe side"
+S1,J13,,110.4,1.6,-1.4,0.2,-0.9,-0.3,0.053,"light load: sum of single-load shares, safe side"
+S2,J07,J03,215.9,-499.9,120.2,-0.1,-40.8,5.7,1.075,glue line / wood next to it
+S2,J09,,306.5,-532.6,86.6,-5.3,-51.2,2.0,0.963,glue line / wood next to it
+S2,J13,,-379.4,-245.1,25.5,-3.0,-48.8,4.7,0.754,glue line / wood next to it
+S2,J14,,-379.4,245.1,-25.5,3.0,34.5,-4.0,0.528,glue line / wood next to it
+S2,J04,,-71.6,-140.8,-38.3,1.4,-28.7,-4.6,0.477,glue line / wood next to it
+S2,J01,J08,14.9,38.0,20.2,-1.6,7.3,2.7,0.424,glue line / wood next to it
+S2,J10,,359.4,-207.0,40.6,-1.7,19.0,-0.8,0.403,glue line / wood next to it
+S2,J02,,14.9,-38.0,-20.2,1.6,-5.6,-4.2,0.286,"light load: sum of single-load shares, safe side"
+S3,J01,J08,-27.7,131.4,-13.2,0.2,18.6,-3.5,0.452,glue line / wood next to it
+S3,J02,,-27.7,-131.4,13.2,-0.2,-26.1,1.0,0.404,glue line / wood next to it
+S3,J10,,-82.3,-522.0,80.0,-7.0,-5.8,-1.1,0.305,glue line / wood next to it
+S3,J07,J03,-78.4,-131.2,60.5,0.1,-7.6,1.7,0.265,glue line / wood next to it
+S3,J09,,-93.4,-149.1,2.6,-1.0,-9.0,0.6,0.165,glue line / wood next to it
+S3,J14,,95.6,10.5,5.7,-1.4,0.8,0.9,0.133,"light load: sum of single-load shares, safe side"
+S3,J04,,-42.9,-41.1,-1.9,0.2,-8.1,0.5,0.121,glue line / wood next to it
+S3,J13,,95.6,-10.5,-5.7,1.4,-2.8,-1.0,0.092,glue line / wood next to it
+S4,J01,J08,-50.0,108.6,-21.2,0.7,13.7,-4.7,0.728,glue line / wood next to it
+S4,J14,,-288.1,-169.8,22.2,-1.7,-35.9,2.8,0.541,glue line / wood next to it
+S4,J10,,45.7,-336.2,36.1,-4.2,-17.1,0.1,0.478,glue line / wood next to it
+S4,J02,,-50.0,-108.6,21.2,-0.7,-23.2,2.5,0.373,glue line / wood next to it
+S4,J13,,-288.1,169.8,-22.2,1.7,21.9,-4.8,0.347,glue line / wood next to it
+S4,J07,J03,-83.9,-177.5,63.5,0.9,4.7,6.4,0.264,glue line / wood next to it
+S4,J04,,-45.6,-20.1,204.8,-0.4,-3.2,5.8,0.187,glue line / wood next to it
+S4,J09,,83.4,-187.5,-20.0,-1.4,7.1,-3.2,0.156,glue line / wood next to it
+S5a,J02,,-238.9,-191.9,29.3,-0.3,-58.0,1.2,0.844,glue line / wood next to it
+S5a,J07,J03,-97.3,-257.0,231.2,1.2,-7.3,4.8,0.751,glue line / wood next to it
+S5a,J04,,-298.4,-175.0,-15.4,0.1,-43.0,1.1,0.611,glue line / wood next to it
+S5a,J01,J08,-238.9,191.9,-29.3,0.3,7.2,-8.8,0.579,glue line / wood next to it
+S5a,J10,,-41.4,-185.5,-31.0,-7.9,-4.6,-0.2,0.239,glue line / wood next to it
+S5a,J09,,-54.0,-200.1,10.5,-4.3,-6.2,0.5,0.204,glue line / wood next to it
+S5a,J14,,70.7,0.2,6.5,-1.2,-0.7,1.3,0.116,"light load: sum of single-load shares, safe side"
+S5a,J13,,70.7,-0.2,-6.5,1.2,-0.8,-0.9,0.109,"light load: sum of single-load shares, safe side"
+S5b,J01,J08,-68.4,-87.7,-7.8,0.5,-34.8,-2.5,0.801,glue line / wood next to it
+S5b,J07,J03,-66.0,-185.1,-94.2,5.0,-5.4,1.2,0.773,glue line / wood next to it
+S5b,J10,,-93.8,-309.5,-36.0,-3.3,-8.1,-0.5,0.28,glue line / wood next to it
+S5b,J09,,-100.2,-323.2,32.5,-0.2,-10.2,0.4,0.22,glue line / wood next to it
+S5b,J02,,-68.4,87.7,7.8,-0.5,-4.9,0.1,0.148,"light load: sum of single-load shares, safe side"
+S5b,J13,,101.6,-0.3,-6.2,0.9,-1.1,-1.0,0.11,"light load: sum of single-load shares, safe side"
+S5b,J14,,101.6,0.3,6.2,-0.9,-1.0,1.1,0.109,"light load: sum of single-load shares, safe side"
+S5b,J04,,-86.2,66.2,0.7,-0.0,2.1,0.6,0.08,"light load: sum of single-load shares, safe side"
+U1,J07,J03,-80.5,-249.5,66.3,0.8,-7.2,1.6,0.408,glue line / wood next to it
+U1,J01,J08,-38.7,74.8,-8.3,0.1,10.5,-2.3,0.376,glue line / wood next to it
+U1,J10,,-83.3,-284.6,23.7,-3.0,-7.2,0.1,0.249,glue line / wood next to it
+U1,J02,,-38.7,-74.8,8.3,-0.1,-14.9,0.5,0.227,glue line / wood next to it
+U1,J09,,-85.3,-272.9,27.0,-2.5,-8.3,0.1,0.207,glue line / wood next to it
+U1,J04,,-38.8,-61.7,-5.9,0.3,-12.0,-0.2,0.179,glue line / wood next to it
+U1,J14,,91.6,-1.3,1.2,-0.2,-1.2,0.1,0.048,"light load: sum of single-load shares, safe side"
+U1,J13,,91.6,1.3,-1.2,0.2,-0.7,-0.3,0.044,"light load: sum of single-load shares, safe side"
+U2,J09,,67.6,-420.9,57.7,-3.4,-24.2,0.9,0.496,glue line / wood next to it
+U2,J07,J03,74.1,-210.8,63.8,0.5,-15.4,2.6,0.493,glue line / wood next to it
+U2,J04,,-60.5,-80.8,-15.0,0.3,-17.8,-1.7,0.276,glue line / wood next to it
+U2,J13,,-93.1,-84.4,7.4,-1.1,-17.6,1.3,0.275,glue line / wood next to it
+U2,J14,,-93.1,84.4,-7.4,1.1,11.1,-1.2,0.177,glue line / wood next to it
+U2,J01,J08,-27.1,27.5,5.8,-0.4,2.4,0.4,0.136,glue line / wood next to it
+U2,J02,,-27.1,-27.5,-5.8,0.4,-7.0,-1.6,0.119,glue line / wood next to it
+U2,J10,,87.5,-198.7,5.3,-1.7,2.5,-0.2,0.082,glue line / wood next to it

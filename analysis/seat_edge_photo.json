@@ -1,0 +1,18 @@
+{
+ "frama_1": {
+  "photo_mm": [
+   27.4,
+   0.3
+  ],
+  "render_mm": [
+   33.2,
+   0.7
+  ],
+  "file_mm": 33.2,
+  "growth_photo_mm_per_100": -0.64,
+  "growth_render_mm_per_100": 2.39,
+  "growth_file_mm_per_100": 1.51,
+  "slope_under_photo_deg": -0.23,
+  "slope_top_photo_deg": -0.59
+ }
+}

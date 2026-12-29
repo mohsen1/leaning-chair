@@ -1,0 +1,89 @@
+{
+ "colours": [
+  {
+   "code": "RAL 3020",
+   "name_en": "Traffic red",
+   "hex": "#AB1519",
+   "hex_source": "RAL's own web shop, https://www.ral-farben.de/en/all-ral-colours. Screen values differ by source: a public RAL table (gist.github.com/lunohodov/1995178) gives #BB1F11; w3schools.com and Wikipedia give #C1121C.",
+   "character": "First choice: a full, clear signal red between the other two, strong enough to make the thin square bars read as one drawn line."
+  },
+  {
+   "code": "RAL 3028",
+   "name_en": "Pure red",
+   "hex": "#B92726",
+   "hex_source": "https://www.ral-farben.de/en/all-ral-colours (public RAL table: #CC2C24; Wikipedia and w3schools: #E72512)",
+   "character": "The lightest and warmest of the three reds (light reflectance 17.3 against 14.2 for RAL 3020), with a small step towards orange; choose it if RAL 3020 looks too dark on the sample."
+  },
+  {
+   "code": "RAL 3000",
+   "name_en": "Flame red",
+   "hex": "#962A27",
+   "hex_source": "https://www.ral-farben.de/en/all-ral-colours (public RAL table: #A72920; Wikipedia and w3schools: #AB2524)",
+   "character": "The darkest of the three (light reflectance 12.6), slightly brown and brick-like: calmer and more traditional, not really a bright red."
+  },
+  {
+   "code": "RAL 2004",
+   "name_en": "Pure orange",
+   "hex": "#CC5608",
+   "hex_source": "https://www.ral-farben.de/en/all-ral-colours",
+   "character": "Louder and more playful than red; it makes the lean look like a joke told with a straight face."
+  },
+  {
+   "code": "RAL 1003",
+   "name_en": "Signal yellow",
+   "hex": "#E6B019",
+   "hex_source": "https://www.ral-farben.de/en/all-ral-colours",
+   "character": "A warm, dense yellow that shows every edge and shadow of the frame. Bright yellows usually need several coats to cover (general trade knowledge)."
+  },
+  {
+   "code": "RAL 5002",
+   "name_en": "Ultramarine blue",
+   "hex": "#193278",
+   "hex_source": "https://www.ral-farben.de/en/all-ral-colours",
+   "character": "Deep and cool: from a distance almost as graphic as the black original, close up clearly a colour."
+  },
+  {
+   "code": "RAL 6029",
+   "name_en": "Mint green",
+   "hex": "#226C45",
+   "hex_source": "https://www.ral-farben.de/en/all-ral-colours",
+   "character": "In spite of its name a strong, clear mid green, the direct opposite of the red version."
+  },
+  {
+   "code": "RAL 3015",
+   "name_en": "Light pink",
+   "hex": "#CC9EA4",
+   "hex_source": "https://www.ral-farben.de/en/all-ral-colours",
+   "character": "A dusty pink that softens the severe geometry; light colours show dirt on the seat edge sooner."
+  },
+  {
+   "code": "RAL 9001",
+   "name_en": "Cream",
+   "hex": "#E5E1D4",
+   "hex_source": "https://www.ral-farben.de/en/all-ral-colours",
+   "character": "A warm off-white that turns the chair into pure form and shadow; make a test for yellowing from wood extractives first."
+  },
+  {
+   "code": "RAL 3005",
+   "name_en": "Wine red",
+   "hex": "#561E27",
+   "hex_source": "https://www.ral-farben.de/en/all-ral-colours",
+   "character": "The dark tone: nearly black in the evening, clearly red in daylight, a quiet way to stay in the red family."
+  },
+  {
+   "code": "RAL 9005",
+   "name_en": "Jet black",
+   "hex": "#131516",
+   "hex_source": "https://www.ral-farben.de/en/all-ral-colours",
+   "character": "Closest to the original look; note that the original is black stain under clear lacquer with visible grain, so ask for stain plus clear matt lacquer or for an open-pore black, not a filled black.",
+   "original": true
+  },
+  {
+   "code": "Natural ash, clear matt (no RAL code)",
+   "name_en": "Natural ash, clear matt finish",
+   "hex": "#D1B491",
+   "hex_source": "Measured twice with the same result: average colour of the white ash photo at https://www.wood-database.com/wp-content/uploads/ash.jpg (page https://www.wood-database.com/white-ash/). Real boards vary.",
+   "character": "Light, open and calm, with the arched seat grain as the only ornament; the easiest finish to repair."
+  }
+ ]
+}

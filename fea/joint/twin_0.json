@@ -1,0 +1,101 @@
+{
+ "variant": "control: single 10x24x23",
+ "joint": "P06R",
+ "note": "must repeat the value in variants.csv (48 N.m)",
+ "geometry": {
+  "T": 10.0,
+  "H": 24.0,
+  "LEN": 23.0,
+  "MD": 24.0,
+  "LO": 3.0,
+  "TW": 0.0
+ },
+ "info": {
+  "dof": 22497.0,
+  "npts": 446.0,
+  "ng": 292.0,
+  "nc": 154.0,
+  "t": 23.517648696899414
+ },
+ "strong+": {
+  "capacity": 48.4,
+  "mode": "glue line / wood next to it",
+  "glue": 48.4,
+  "runs": [
+   48.4,
+   48.3
+  ],
+  "tenon_stress": 48.8,
+  "post": {
+   "t90": 4.24,
+   "tauL": 4.71,
+   "tauR": 2.05,
+   "c90": 7.41
+  }
+ },
+ "seconds": 77,
+ "strong-": {
+  "capacity": 48.8,
+  "mode": "glue line / wood next to it",
+  "glue": 48.8,
+  "runs": [
+   48.8,
+   48.6
+  ],
+  "tenon_stress": 49.2,
+  "post": {
+   "t90": 3.99,
+   "tauL": 4.69,
+   "tauR": 2.06,
+   "c90": 7.26
+  }
+ },
+ "weak+": {
+  "capacity": 41.1,
+  "mode": "glue line / wood next to it",
+  "glue": 41.1,
+  "runs": [
+   41.1,
+   41.0
+  ],
+  "tenon_stress": 62.1,
+  "post": {
+   "t90": 5.35,
+   "tauL": 5.86,
+   "tauR": 2.51,
+   "c90": 10.91
+  }
+ },
+ "weak-": {
+  "capacity": 40.9,
+  "mode": "glue line / wood next to it",
+  "glue": 40.9,
+  "runs": [
+   40.9,
+   40.8
+  ],
+  "tenon_stress": 62.5,
+  "post": {
+   "t90": 5.56,
+   "tauL": 5.85,
+   "tauR": 2.48,
+   "c90": 10.86
+  }
+ },
+ "withdrawal": {
+  "capacity": 4098.8,
+  "mode": "glue line / wood next to it",
+  "glue": 4098.8,
+  "runs": [
+   4098.8,
+   4080.1
+  ],
+  "tenon_stress": 19.8,
+  "post": {
+   "t90": 3.47,
+   "tauL": 4.3,
+   "tauR": 1.83,
+   "c90": 0.97
+  }
+ }
+}

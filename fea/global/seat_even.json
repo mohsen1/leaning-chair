@@ -1,0 +1,134 @@
+{
+ "wedge": {
+  "seat_thickness_mm": [
+   29.54,
+   34.75
+  ],
+  "seat_mass_kg": 2.563,
+  "mass_kg": 5.594,
+  "centre_of_gravity_mm": [
+   2.5,
+   398.5,
+   -21.5
+  ],
+  "en1022_margin_Nm": {
+   "sideways, lean side": -12.6,
+   "corner, lean side": -3.3,
+   "sideways, other side": 69.8,
+   "corner, other side": 24.3,
+   "forwards": 38.7,
+   "rearwards": 13.8
+  },
+  "limit_80kg_lean_side_mm": 133.6,
+  "limit_80kg_everyday_mm": 117.5,
+  "push_down_on_lean_side_edge_tips_empty_chair_N": 91.3,
+  "sideways_push_at_seat_tips_empty_chair_N": 16.2
+ },
+ "even": {
+  "seat_thickness_mm": [
+   29.46,
+   29.46
+  ],
+  "seat_mass_kg": 2.354,
+  "mass_kg": 5.385,
+  "centre_of_gravity_mm": [
+   0.3,
+   398.0,
+   -22.4
+  ],
+  "en1022_margin_Nm": {
+   "sideways, lean side": -12.7,
+   "corner, lean side": -3.5,
+   "sideways, other side": 69.2,
+   "corner, other side": 23.9,
+   "forwards": 38.3,
+   "rearwards": 13.4
+  },
+  "limit_80kg_lean_side_mm": 133.4,
+  "limit_80kg_everyday_mm": 117.3,
+  "push_down_on_lean_side_edge_tips_empty_chair_N": 89.4,
+  "sideways_push_at_seat_tips_empty_chair_N": 15.8
+ },
+ "difference": {
+  "mass_kg": -0.209,
+  "en1022_margin_Nm": {
+   "sideways, lean side": -0.1,
+   "corner, lean side": -0.2,
+   "sideways, other side": -0.6,
+   "corner, other side": -0.4,
+   "forwards": -0.4,
+   "rearwards": -0.4
+  }
+ },
+ "beam_model": {
+  "seat_thickness_mm": [
+   32.15,
+   29.46
+  ],
+  "largest_moment_per_case": {
+   "S1": {
+    "joint": "J02",
+    "wedge_Nm": 13.33,
+    "even_Nm": 13.32
+   },
+   "S2": {
+    "joint": "J13",
+    "wedge_Nm": 53.67,
+    "even_Nm": 53.57
+   },
+   "S3": {
+    "joint": "J02",
+    "wedge_Nm": 19.29,
+    "even_Nm": 19.27
+   },
+   "S4": {
+    "joint": "J14",
+    "wedge_Nm": 37.11,
+    "even_Nm": 37.12
+   },
+   "S5a": {
+    "joint": "J02",
+    "wedge_Nm": 40.26,
+    "even_Nm": 40.32
+   },
+   "S5b": {
+    "joint": "J01",
+    "wedge_Nm": 36.2,
+    "even_Nm": 36.39
+   },
+   "D1": {
+    "joint": "J13",
+    "wedge_Nm": 35.79,
+    "even_Nm": 35.73
+   },
+   "D2": {
+    "joint": "J02",
+    "wedge_Nm": 15.77,
+    "even_Nm": 15.74
+   },
+   "U1": {
+    "joint": "J02",
+    "wedge_Nm": 11.07,
+    "even_Nm": 11.05
+   },
+   "U2": {
+    "joint": "J09",
+    "wedge_Nm": 23.94,
+    "even_Nm": 24.21
+   }
+  },
+  "largest_change_Nm": {
+   "joint": "J07",
+   "case": "S2",
+   "Nm": 0.41
+  },
+  "largest_change_percent_above_5Nm": {
+   "joint": "J07",
+   "case": "S5a",
+   "percent": 4.8,
+   "wedge_Nm": 6.2,
+   "even_Nm": 6.5
+  },
+  "note": "seat as a strip grid of the mean thickness; weight of the seat not counted; the solid model was not run with the even seat"
+ }
+}

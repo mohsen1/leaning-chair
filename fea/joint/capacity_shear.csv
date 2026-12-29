@@ -1,0 +1,29 @@
+model,joint,load,capacity,mode
+A,P06R,torsion,22.7,glue line / wood next to it
+A,P06R,shear up (+),2439.5,glue line / wood next to it
+A,P06R,shear down (-),2411.8,glue line / wood next to it
+A,P06R,shear sideways,4784.8,glue line / wood next to it
+A4,P05R,torsion,21.8,glue line / wood next to it
+A4,P05R,shear up (+),2371.4,glue line / wood next to it
+A4,P05R,shear down (-),2051.9,glue line / wood next to it
+A4,P05R,shear sideways,4013.5,glue line / wood next to it
+B,P07L,torsion,14.9,glue line / wood next to it
+B,P07L,shear up (+),2018.3,glue line / wood next to it
+B,P07L,shear down (-),2507.3,glue line / wood next to it
+B,P07L,shear sideways,2418.9,glue line / wood next to it
+FL,P05L,torsion,13.3,glue line / wood next to it
+FL,P05L,shear up (+),1838.6,glue line / wood next to it
+FL,P05L,shear down (-),1827.2,glue line / wood next to it
+FL,P05L,shear sideways,2310.4,glue line / wood next to it
+FL,P08f,torsion,10.0,glue line / wood next to it
+FL,P08f,shear up (+),1154.0,glue line / wood next to it
+FL,P08f,shear down (-),1242.7,glue line / wood next to it
+FL,P08f,shear sideways,1697.5,glue line / wood next to it
+RL,P08r,torsion,20.5,glue line / wood next to it
+RL,P08r,shear up (+),2461.8,glue line / wood next to it
+RL,P08r,shear down (-),1741.1,glue line / wood next to it
+RL,P08r,shear sideways,3334.6,glue line / wood next to it
+RL,P06L,torsion,14.5,glue line / wood next to it
+RL,P06L,shear up (+),1746.4,glue line / wood next to it
+RL,P06L,shear down (-),1692.7,glue line / wood next to it
+RL,P06L,shear sideways,2705.5,glue line / wood next to it

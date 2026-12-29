@@ -1,0 +1,10 @@
+node_modules/
+__pycache__/
+*.blend
+*.blend1
+/renders/*.png
+/promo/video/out/
+/manual/build/bundle.js
+/fea/global/work/
+/fea/joint/cal/
+/fea/joint/red/
