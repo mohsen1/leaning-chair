@@ -1,6 +1,6 @@
 # Request for a quote: parts for one ash chair
 
-I am building one chair for my own use and need a shop to machine the wooden parts, nine sample joints and the plywood jigs. **I will glue and paint the chair myself.** Please quote price and delivery date.
+I am building one chair for my own use and need a shop to machine the wooden parts, nine sample joints and the plywood jigs. I will only glue and paint the chair at home. **So please cut every joint completely. I cannot cut or correct a joint myself.** If you do not have a CNC router, please say so. The last page shows all cuts in red. Please quote price and delivery date.
 
 **Left and right are always as seen from the front.** Sizes in mm.
 
@@ -24,6 +24,12 @@ I am building one chair for my own use and need a shop to machine the wooden par
 4. How do you cut the slots in the angled seat ends, on the CNC or with a Domino? Please measure the real width of the loose tenons first (22 mm assumed).
 5. Would you change anything? Please ask before you do it.
 
+**Before you send the parts,** push every joint together once, dry. All shoulders must close without a gap.
+
+**Delivery:** parts bare, with no primer or grain filler, sanded to P150, edges sharp, not glued, marked in pencil on a tenon, wrapped in film. Please add a note with the wood moisture and the seat depth that was cut, and some offcuts for colour samples.
+
+**Files:** `drawings/chair_drawings.pdf` (all tenon types on sheet C95-18), `cad/parts` and `cad/test_pieces` (one STEP file per part, seat E in `cad/options`), `drawings/dxf` (outlines 1:1), `cnc/cnc_tables.xlsx` (position of every cut, with the zero points), `jigs/jig_drawings.pdf` and `jigs/dxf`.
+
 **Material:** European ash (Fraxinus excelsior), straight-grained, no knots at the joints, kiln-dried, **8 to 9 % wood moisture**. American white ash (Fraxinus americana) is an equal substitute and usually drier, 6 to 8 %. Seat: **flat sawn**, 2 or 3 wide boards, arched figure on top, grain left to right, glued with D3 or D4 glue. No strip panel. All from one board if possible.
 
 **Joints: twin tenons side by side.** Each of the 14 frame joints has two thin blind tenons side by side, and two mortises to match.
@@ -39,7 +45,6 @@ I am building one chair for my own use and need a shop to machine the wooden par
 - **Slot between the tenons:** 6.1 mm (4.1 mm at J01 and J07), open at the top and bottom. Saw or mill it **from the end of the rail**, along its length, so that the bottom is flat into the corners. If you cut from the side, square the round corners at the bottom, or the shoulder does not close. Tenon ends round, or with a chamfer of 2.5 x 45° (2 x 45° on the 5 mm tenons).
 - **Left-hand corners:** the short mortises open into the long ones. That is intended. Cut the long pair first.
 - **Please do not change this without asking.** One thick tenon or dowels have much less glued area. The strength was calculated for two tenons, and the test pieces are only valid for this joint.
-- **Fallback without CNC, weaker:** two loose tenons 6 x 40 side by side (Domino 6 x 40 or equal) at the same centre distance, 20 mm deep on each side, loose tenons shortened by 1 mm, only for J02, J04, J05, J06 and J09 to J14. Please ask first; the test pieces must then be made the same way. There is no fallback for the left-hand corners J01, J03, J07 and J08.
 
 Also 12 slots of 8 mm for Domino 8 x 40 in the seat and the side rails. All frame joints are exactly 90°. Only the seat has angled cuts: both ends are parallel. Version W: **10.0°**, top face 0.86° to the bottom face. Version E: **10.9°**, top and bottom parallel (sheet C95-14E).
 
@@ -56,7 +61,4 @@ Also 12 slots of 8 mm for Domino 8 x 40 in the seat and the side rails. All fram
 | American white ash: cut the bare wood to, mm | 334.5 | 335.5 | 336.4 | 337.3 | 338.3 |
 | American white ash: gap front and rear after painting, mm | 2.5 | 2.1 | 1.6 | 1.1 | 0.7 |
 
-**Delivery:** parts bare, with no primer or grain filler, sanded to P150, edges sharp, not glued, marked in pencil on a tenon, wrapped in film. Please add a note with the wood moisture and the seat depth that was cut, and some offcuts for colour samples.
-
-**Files:** `drawings/chair_drawings.pdf` (all tenon types on sheet C95-18), `cad/parts` and `cad/test_pieces` (one STEP file per part, seat E in `cad/options`), `drawings/dxf` (outlines 1:1), `cnc/cnc_tables.xlsx` (position of every cut, with the zero points), `jigs/jig_drawings.pdf` and `jigs/dxf`.
-
+## What gets cut

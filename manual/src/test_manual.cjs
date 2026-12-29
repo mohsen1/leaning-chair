@@ -12,7 +12,7 @@ const res = []; const ok = (name, c, info = '') => { res.push([!!c, name, info])
   const t = (s) => p.textContent(s);
   ok('no sideways scroll', await p.evaluate(() => document.documentElement.scrollWidth <= document.documentElement.clientWidth), await p.evaluate(() => `${document.documentElement.scrollWidth}/${document.documentElement.clientWidth}`));
   ok('images decode', await p.evaluate(async () => { const a = [...document.images]; const r = await Promise.all(a.map(i => { i.loading = 'eager'; return i.decode().then(() => 1, () => 0); })); return r.every(Boolean) && a.length > 10; }), await p.evaluate(() => document.images.length + ' images'));
-  ok('images have alt text', await p.evaluate(() => [...document.images].every(i => i.alt.length > 3)));
+  ok('images have alt text', await p.evaluate(() => [...document.images].every(i => i.alt.length > 3 || (i.classList.contains('th') && i.alt === '' && i.parentElement.textContent.trim().length > 3))));
   ok('anchors exist', await p.evaluate(() => [...document.querySelectorAll('a[href^="#"]')].every(a => a.hash.length < 2 || document.querySelector(a.hash))));
   ok('no placeholder left', await p.evaluate(() => !/still to come|undefined|NaN|\[object/i.test(document.body.innerText)), await p.evaluate(() => (document.body.innerText.match(/.{0,40}(still to come|undefined|NaN|\[object).{0,20}/gi) || []).slice(0, 4).join(' | ')));
   ok('no em dash', await p.evaluate(() => !document.body.innerText.includes('\u2014')));

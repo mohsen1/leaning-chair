@@ -31,6 +31,7 @@ QUOTE = ParagraphStyle('quote', parent=P, spaceAfter=0)
 
 # picture for a heading: (file in renders/web, caption, width in mm)
 PICTURES = {
+ 'parts_brief': {'What gets cut': ('cuts', 'Red: every cut. Posts and legs are turned so that you see both faces with mortises. The numbers are millimetres from the foot end to the middle of the mortise, with the rail that goes in. All mortises are 24 deep unless marked. The rails are seen from above, so that both tenons show. Exact sizes: drawing sheets C95-04 to C95-18 and the cutting tables.', 168)},
  'assembly_guide': {
   'Step 1.': ('step_01_parts', 'The eleven bars, the seat and the six loose tenons.', 100),
   'Step 2.': ('detail_twin_tenon', 'One joint, open: two thin tenons and their two mortises.', 92),
