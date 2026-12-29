@@ -1,0 +1,24 @@
+name: Publish the site
+# Copies the folder site/ to the branch gh-pages, which GitHub Pages serves.
+on:
+  push:
+    branches: [main]
+    paths: ['site/**', '.github/workflows/publish.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+concurrency:
+  group: pages
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+      - run: git push origin "$(git subtree split --prefix site)":refs/heads/gh-pages
+      # a push made by a workflow does not start a Pages build by itself
+      - run: gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"
+        env:
+          GH_TOKEN: ${{ github.token }}

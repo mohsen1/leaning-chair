@@ -1,6 +1,6 @@
 # The leaning chair
 
-[![A red chair that leans to the right, in a pink room](site/cover.jpg)](https://azimi.me/leaning-chair/)
+[![A red chair that leans to the right, in a pink room](site/chair.jpg)](https://azimi.me/leaning-chair/)
 
 This repository holds what you need to build a chair in solid ash that leans ten degrees to one side and stands on four feet: drawings, CAD files, cutting tables, jigs, a guide with a 3D film for each of its twelve steps, and the calculations behind the joints.
 
@@ -51,7 +51,7 @@ python promo/src/build.py                       # site/index.html
 node manual/src/test_manual.cjs                 # needs Playwright
 ```
 
-The published pages are the branch `gh-pages`, a copy of the folder `site`. After you commit a new version, publish it with `git subtree push --prefix site origin gh-pages`.
+A push to `main` that changes the folder `site` publishes it.
 
 A new dimension also changes the loads on the joints, and the strength results do not follow by themselves. They come from separate programs that run for several hours. Their order is at the end of [structure.md](docs/engineering/structure.md) and [joints.md](docs/engineering/joints.md).
 
