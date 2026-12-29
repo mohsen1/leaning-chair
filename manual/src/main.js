@@ -95,6 +95,12 @@ guard('copy', () => $$('[data-copy]').forEach(b => b.addEventListener('click', a
 
 guard('joints', () => { const box = $('#joint-svg'), sel = $('#joint-sel'); const draw = () => jointSection(box, DATA.chair, sel.value, $('#joint-text')); sel.addEventListener('change', draw); draw(); let w = box.clientWidth < 620; addEventListener('resize', () => { const n = box.clientWidth < 620; if (n !== w) { w = n; draw(); } }); });
 guard('stability', () => stability(DATA));
+guard('region', () => {      // the country for the shop links: saved choice, else a guess from the language of the browser
+  const P = $$('select[data-region]'); if (!P.length) return; const l = (navigator.language || '').toLowerCase(), cc = l.split('-')[1];
+  const guess = { us: 'us', ca: 'ca', gb: 'uk', ie: 'uk', au: 'au', nz: 'nz' }[cc] || (/^(de|fr|nl|da|it|es|pt|sv|fi|pl|cs|sk|hu|el|ro|bg|hr|sl|et|lv|lt)\b/.test(l) && !/-(br|mx|ar|co|cl|pe)$/.test(l) ? 'eu' : 'us');
+  const set = r => { P.forEach(s => { s.value = r; }); $$('.rg').forEach(e => e.toggleAttribute('data-on', e.dataset.r === r)); }, saved = store.get('region');
+  P.forEach(s => s.addEventListener('change', () => { const y = s.getBoundingClientRect().top; store.set('region', s.value); set(s.value); scrollBy(0, s.getBoundingClientRect().top - y); })); set([...P[0].options].some(o => o.value === saved) ? saved : guess);
+});
 guard('checks', () => $$('input[data-k]').forEach(i => { i.checked = store.get(i.dataset.k) === '1'; i.addEventListener('change', () => { store.set(i.dataset.k, i.checked ? '1' : '0'); count(); }); }));
 const count = () => { document.dispatchEvent(new Event('ticks')); $$('[data-count]').forEach(c => { const a = $$('input[data-k]', $(c.dataset.count)); c.textContent = `${a.filter(i => i.checked).length} of ${a.length} done`; }); }; count();
 $('#reset-checks')?.addEventListener('click', () => { $$('input[data-k]').forEach(i => { i.checked = false; store.set(i.dataset.k, '0'); }); count(); });

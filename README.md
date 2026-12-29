@@ -21,8 +21,9 @@ The chair is meant for one sitting person of up to 110 kg. It is not for childre
 ## Build one
 
 1. Choose the seat. FRAMA's 3D file shows a wedge and its photographs show an even board. Only part P12 differs, and [the guide](https://azimi.me/leaning-chair/guide/#seat) compares the two.
-2. Send [the shop brief](docs/manufacturing/shop_brief.pdf) to a wood shop, together with the folders `cad`, `cnc`, `drawings` and `jigs`. The joints need an accuracy of about a tenth of a millimetre, so we assume CNC milling.
-3. Follow the guide. The work takes about two days plus painting, spread over five weeks because the wood, glue and paint need time.
+2. Send [the order for the parts](https://azimi.me/leaning-chair/parts_order.zip) to a wood shop. The ZIP holds a two-page brief, the drawings and the CAD files for the parts, the sample joints and the jigs. The joints need an accuracy of about a tenth of a millimetre, so we assume CNC milling. If one shop should build and paint the whole chair, use [the shop brief](docs/manufacturing/shop_brief.pdf).
+3. Buy the tools, glue and paint. [The list](https://azimi.me/leaning-chair/guide/#need) names products for the US, Canada, the UK, the EU, Australia and New Zealand.
+4. Follow the guide. The work takes about two days plus painting, spread over five weeks because the wood, glue and paint need time.
 
 To read the guide offline, download [`site/guide/index.html`](site/guide/index.html) and open it in a browser.
 
@@ -46,6 +47,7 @@ pip install -r requirements.txt
 bash src/build_all_cad.sh                       # CAD, cutting tables, drawings, jigs, documents: about 5 minutes
 npm ci --prefix manual/build
 python src/manual_data.py && python src/manual_film.py
+python src/parts_zip.py                         # site/parts_order.zip
 python manual/src/build_manual.py --strict      # site/guide/index.html
 python promo/src/build.py                       # site/index.html
 node manual/src/test_manual.cjs                 # needs Playwright

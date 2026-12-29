@@ -10,7 +10,7 @@
 </head>
 <body>
 <div class="notice static" role="note"><b>This is the simple view.</b> The app you are using does not run the films and other interactive parts of this page. All texts, pictures and tables are here. For the full page, open it in Chrome, Edge, Firefox or Safari. On an iPhone or iPad, a saved file always opens like this, so use the link version there.</div>
-<nav class="top" aria-label="Sections"><div class="row"><a href="../index.html">The leaning chair</a><a href="#first">Read first</a><a href="#prepare">Get ready</a><a href="#build">Build</a><a href="#check">Measure</a><a href="#more">Look things up</a><span class="done js" id="done-top" data-done></span></div></nav>
+<nav class="top" aria-label="Sections"><div class="row"><a href="../index.html">The leaning chair</a><a href="#first">Read first</a><a href="#need">What you need</a><a href="#prepare">Plan</a><a href="#build">Build</a><a href="#check">Measure</a><a href="#more">Look things up</a><span class="done js" id="done-top" data-done></span></div></nav>
 
 <main id="top">
 <section class="hero">
@@ -35,18 +35,31 @@
  </div>
 </div></section>
 
-<section class="band" id="prepare"><div class="in">
- <h2>Get ready</h2>
- <p class="lead">A wood shop cuts the parts and the joints. You check, glue, measure, sand and finish. If one company makes the whole chair, it follows the same steps.</p>
- <h3 class="sub">Five weeks, mostly waiting</h3>
+<section class="band" id="need"><div class="in">
+ <h2>What you need</h2>
+ <p class="lead">A workshop cuts the wooden parts and the jigs. You buy the glue, the paint and a few tools, and do the rest at home.</p>
+ <h3 class="sub">Order from a workshop <span class="cap" data-count="#list-shop"></span></h3>
+ {{SH.order()}}
+ <h3 class="sub" id="need-tools">Tools <span class="cap" data-count="#list-tools"></span></h3>
+ {{SH.picker()}}
+ {{SH.items('tools','tools')}}
+ <h3 class="sub" id="need-mat">Materials <span class="cap" data-count="#list-mat"></span></h3>
+ {{SH.picker()}}
+ {{SH.items('mat','mat')}}
+ <h3 class="sub" id="need-paint">Paint</h3>
+ {{SH.picker()}}
+ {{SH.paint()}}
+ <h3 class="sub" id="need-jigs">If you make the jigs yourself <span class="cap" data-count="#list-jig"></span></h3>
+ <p>You need a table saw or a shop that cuts to size, and one accurate step of 65.24 mm in the closing jig. All cuts are in <a href="https://github.com/mohsen1/leaning-chair/blob/main/jigs/jig_drawings.pdf">the jig drawings</a>.</p>
+ {{SH.items('jig','jig')}}
+ {{SH.seen()}}
+ <p class="js" style="margin-top:20px"><button type="button" id="reset-checks">Clear all ticks</button> <span class="cap">Ticks and your country are saved in this browser only.</span></p>
+</div></section>
+
+<section class="band ground" id="prepare"><div class="in">
+ <h2>Plan five weeks</h2>
+ <p class="lead">The handwork takes about two days, plus painting. The rest is waiting for wood, glue and paint.</p>
  {{F('plan')}}
- <div class="three lists">
-  <details class="list" id="list-shop" open><summary><h3>From the wood shop</h3><span class="cap" data-count="#list-shop"></span></summary>{{checklist('shop',L['shop'])}}</details>
-  <details class="list" id="list-tools" open><summary><h3>On your bench</h3><span class="cap" data-count="#list-tools"></span></summary>{{checklist('tools',L['tools'])}}</details>
-  <details class="list" id="list-mat" open><summary><h3>To buy</h3><span class="cap" data-count="#list-mat"></span></summary>{{checklist('mat',L['mat'])}}</details>
- </div>
- <p class="js" style="margin-top:20px"><button type="button" id="reset-checks">Clear all ticks</button> <span class="cap">Ticks are saved in this browser only.</span></p>
- <details class="line"><summary>What it costs</summary><div>{{F('cost_table')}}</div></details>
  <h3 class="sub" id="jigs">Three simple jigs do the measuring for you</h3>
  <p>{{F('jig_lead')}} In the films the jigs are slate blue, so that you can tell them from the chair.</p>
  {{F('jigs')}}

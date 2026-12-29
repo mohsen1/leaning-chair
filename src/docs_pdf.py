@@ -181,7 +181,7 @@ def check(path):
     return n
 
 
-FILES = [dict(md='docs/manufacturing/assembly_guide.md'), dict(md='docs/manufacturing/receiving_check.md', view=True), dict(md='docs/manufacturing/part_specs.md', land=True), dict(md='docs/testing/prototype_protocol.md')]
+FILES = [dict(md='docs/manufacturing/parts_brief.md'), dict(md='docs/manufacturing/assembly_guide.md'), dict(md='docs/manufacturing/receiving_check.md', view=True), dict(md='docs/manufacturing/part_specs.md', land=True), dict(md='docs/testing/prototype_protocol.md')]
 def main():
     for f in FILES:
         out, used = make(**f); n = check(out); print(f"{os.path.relpath(out, ROOT)}: {n} pages, {os.path.getsize(out)//1024} KB"+(f", pictures: {', '.join(used)}" if used else ''))

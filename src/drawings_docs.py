@@ -54,6 +54,71 @@ def outcome_note(kg=False):
 PRIVATE = """The design belongs to its owners (FRAMA and the designer). These files are meant for one copy for your own private use. Please do not sell chairs made from them. Having a paid shop make the parts can be judged differently from making them yourself. This note is not legal advice; ask a lawyer if you are unsure."""
 
 
+def parts_brief():
+    """what to order from a wood shop when the chair is glued and painted at home"""
+    J = cp.joints(); nm = len(J); ns = 2*len(cp.dominos()); Q = samples(); TH_A, TH_B = TWA['TH']-cp.FIT_H, JTY['B']['TH']-cp.FIT_H; w, e_ = SF['W'], SF['E']; L_ = bom.plen; names = lambda k, u='und': (f' {u} '.join(k) if len(k) < 3 else ', '.join(k[:-1])+f' {u} '+k[-1])
+    m4 = sorted(q['leg'] for q in Q if q['stub']); m2 = sorted(q['leg'] for q in Q if not q['stub']); ra = sorted(q['rail'] for q in Q); st = sorted({q['stub']: L_(q['stub']) for q in Q if q['stub']}.items()); tl = {j['id']: j['length'] for j in cp.joints()}; stl = {q['stub']: tl[q['stub_joint']] for q in Q if q['stub']}
+    tp_en = f"{3*len(m4)} pieces {S:g} x {S:g} x {L_(m4[0]):g} with four mortises ({names(m4, 'and')}), {3*len(m2)} with two ({names(m2, 'and')}). {3*len(ra)} pieces {S:g} x {S:g} with two tenons at one end ({', '.join(f'{k} {L_(k):g} long' for k in ra)}). "+' '.join(f"3 stubs {S:g} x {S:g}, {v:g} long with the tenons, with two tenons {stl[k]:g} long ({k})." for k, v in st)+' Sheets C95-19 and C95-20'
+    return f"""# Request for a quote: parts for one ash chair
+
+I am building one chair for my own use and need a shop to machine the wooden parts, nine sample joints and the plywood jigs. **I will glue and paint the chair myself.** Please quote price and delivery date.
+
+**Left and right are always as seen from the front.** Sizes in mm.
+
+| Parts | Qty | Finished size, mm |
+|---|---|---|
+| Rear posts P01, P02 | 2 | {S:g} x {S:g} x {cp.H_POST:g} |
+| Front legs P03, P04 | 2 | {S:g} x {S:g} x {cp.H_LEG:g} |
+| Rails and stretchers P05 to P11 | 7 | {S:g} x {S:g}, {cp.SPAN:g} between the shoulders, plus two tenons at each end, {g(TWA['L'])} or {g(JTY['KA']['L'])} long |
+| Seat P12, version W or E | 1 | about {w['length']:.0f} x {g(D)}. W, wedge: {w['thin']:.1f} thick on the left, {w['thick']:.1f} on the right. E, even board: {e_['thick']:.1f} thick |
+| Test pieces for {len(Q)*3} sample joints | 3 each | {tp_en} |
+| Jigs G01 to G10, 18 mm birch plywood | 1 set | cut from the DXF files, list in `jigs/cut_list.xlsx`. On G05 the step of {H:.2f} ±0.10 counts. Not assembled |
+| Dummy tenons G11, from an ash offcut | 2 | one for J01, one for J03, sheet J95-03 |
+
+**Seat: two versions, W or E.** I tell you which one with the order. The price should be the same; tell me if not. Please do not cut the seat before that. All other parts and all joints are the same.
+
+**Please tell me in your quote:**
+
+1. The price for the parts, for the {len(Q)*3} sample joints and for the jigs, and the delivery date.
+2. Which ash you use and how dry it is. Can you get wide flat-sawn boards for the seat?
+3. Can you cut mortises with 5 and 6 mm cutters and hold ±0.03 mm on the centre distance?
+4. How do you cut the slots in the angled seat ends, on the CNC or with a Domino? Please measure the real width of the loose tenons first ({cp.DOM_W:g} mm assumed).
+5. Would you change anything? Please ask before you do it.
+
+**Material:** European ash (Fraxinus excelsior), straight-grained, no knots at the joints, kiln-dried, **8 to 9 % wood moisture**. American white ash (Fraxinus americana) is an equal substitute and usually drier, 6 to 8 %. Seat: **flat sawn**, 2 or 3 wide boards, arched figure on top, grain left to right, glued with D3 or D4 glue. No strip panel. All from one board if possible.
+
+**Joints: twin tenons side by side.** Each of the {nm} frame joints has two thin blind tenons side by side, and two mortises to match.
+
+| Joints | Mortise, wide | Tenon, thick | Height mortise / tenon | Length / mortise depth | Centre distance |
+|---|---|---|---|---|---|
+| J02 J04 J06 J09 J11 J12 J13 J14 | 2 x 6 | 2 x 5.9 | 26 / {g(TH_A)} | 23 / 24 | 12, centred |
+| J05 J10 (open leg end) | 2 x 6 | 2 x 5.9 | 20 / {g(TH_B)} | 23 / 24 | 12, centred |
+| J07, J01 (left corner, long; J01 at an open end) | 2 x 5 | 2 x 4.9 | 26 / {g(TH_A)}, J01: 20 / {g(TH_B)} | 23 / 24 | 9, moved 2 outwards |
+| J03, J08 (left corner, short; J08 at an open end) | 2 x 6 | 2 x 5.9 | 26 / {g(TH_A)}, J08: 20 / {g(TH_B)} | 9 / 10 | 12, centred |
+
+- **Cutters:** solid carbide upcut spiral, 6 mm and 5 mm, cutting length at least {ct.CLEN:g} mm. Ramp in, depth steps of at most half the diameter, lift out after each step and clear the chips. Cut both mortises of a pair without re-clamping.
+- **Slot between the tenons:** 6.1 mm (4.1 mm at J01 and J07), open at the top and bottom. Saw or mill it **from the end of the rail**, along its length, so that the bottom is flat into the corners. If you cut from the side, square the round corners at the bottom, or the shoulder does not close. Tenon ends round, or with a chamfer of {ct.tenon_chamfer(5.9):g} x 45° ({ct.tenon_chamfer(4.9):g} x 45° on the 5 mm tenons).
+- **Left-hand corners:** the short mortises open into the long ones. That is intended. Cut the long pair first.
+- **Please do not change this without asking.** One thick tenon or dowels have much less glued area. The strength was calculated for two tenons, and the test pieces are only valid for this joint.
+- **Fallback without CNC, weaker:** two loose tenons 6 x 40 side by side (Domino 6 x 40 or equal) at the same centre distance, 20 mm deep on each side, loose tenons shortened by 1 mm, only for J02, J04, J05, J06 and J09 to J14. Please ask first; the test pieces must then be made the same way. There is no fallback for the left-hand corners J01, J03, J07 and J08.
+
+Also {ns} slots of {cp.DOM_T:g} mm for Domino 8 x 40 in the seat and the side rails. All frame joints are exactly 90°. Only the seat has angled cuts: both ends are parallel. Version W: **{w['tilt']:.1f}°**, top face {DV['seat_top_vs_floor_deg']:.2f}° to the bottom face. Version E: **{e_['tilt']:.1f}°**, top and bottom parallel (sheet C95-14E).
+
+**Tolerances that matter:** section {S:.2f} {T['section']}. Shoulder to shoulder {cp.SPAN:.2f} {T['shoulder']}, {T['shoulder_match']}. **Centre distance of the tenons and of the mortises {T['pair']}.** Mortise 6.00 or 5.00 {T['m_w']}, tenon 5.90 or 4.90 {T['t_t']}, so 0.10 clearance for each tenon. **Accept by measurement: 0.05 to 0.15 clearance for each tenon.** The dry pair then goes in by hand without force. Tenon height 0.20 less than the mortise; the jigs need this play. Shoulders and foot ends square within 0.05 over {S:g}. **Seat length between the angled ends:** {SEAT_LEN}. Everything else ISO 2768-m.
+
+**Please note:** at three open leg ends (top of P01, P03, P04) only {g(COVER)} mm of wood stays above the mortises. Cut the mortises first, then cut to length.
+
+**Seat depth:** the seat moves across its depth. {SEAT_RULE}
+
+{seat_table()}
+
+**Delivery:** parts bare, with no primer or grain filler, sanded to P150, edges sharp, not glued, marked in pencil on a tenon, wrapped in film. Please add a note with the wood moisture and the seat depth that was cut, and some offcuts for colour samples.
+
+**Files:** `drawings/chair_drawings.pdf` (all tenon types on sheet C95-18), `cad/parts` and `cad/test_pieces` (one STEP file per part, seat E in `cad/options`), `drawings/dxf` (outlines 1:1), `cnc/cnc_tables.xlsx` (position of every cut, with the zero points), `jigs/jig_drawings.pdf` and `jigs/dxf`.
+
+"""
+
+
 def assembly():
     b = BB; jm = {j['id']: j for j in cp.joints()}; fl = 1.2*S*S/1000
     grip = S+jigs.GD_GRIP; out_ = {i: grip+d['L'] for i, d in jigs.DUM.items()}      # height of a dummy tenon above the board, and what it needs to come out
@@ -681,7 +746,7 @@ Check the joints and the seat gaps again after 1 week, 1 month and 3 months, the
 """
 
 def main():
-    F = {'docs/manufacturing/assembly_guide.md': assembly, 'docs/manufacturing/part_specs.md': parts, 'docs/testing/prototype_protocol.md': protocol, 'docs/manufacturing/receiving_check.md': receiving}
+    F = {'docs/manufacturing/parts_brief.md': parts_brief, 'docs/manufacturing/assembly_guide.md': assembly, 'docs/manufacturing/part_specs.md': parts, 'docs/testing/prototype_protocol.md': protocol, 'docs/manufacturing/receiving_check.md': receiving}
     for p, f in F.items():
         t = f(); bad = re.findall('\u2014|\u2013|/home/|/root/|\\bnan\\b|\\bNone\\b(?! of this| in the)', t); assert not bad, (p, bad); os.makedirs(os.path.dirname(f'{ROOT}/{p}'), exist_ok=True); open(f'{ROOT}/{p}', 'w', encoding='utf-8').write(t); print(p, len(t.split()), 'words')
     import docs_pdf; docs_pdf.main()

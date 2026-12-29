@@ -14,8 +14,6 @@ def part_list():
 def joint_options():
     nm = {k: m['name'].lower() for k, m in M.items()}
     return ''.join(f'<option value="{j["id"]}">{j["id"]}: {nm[j["rail"]]} into {nm[j["post"]]}</option>' for j in J)
-def checklist(key, items):
-    return '<ul class="check">' + ''.join(f'<li><label><input type="checkbox" data-k="{key}.{i}"><span>{a}{f"<em>{b}</em>" if b else ""}</span></label></li>' for i, (a, b) in enumerate(items)) + '</ul>'
 MEAS = [   # name, how, nominal, tolerance, decimals
  ('Side frame, left: width at the seat rail', 'outside of post to outside of leg', 400, .2, 1), ('Side frame, left: width at the feet', 'same, at the feet', 400, .2, 1),
  ('Side frame, left: difference of the diagonals', 'corner to corner of the opening between rail and stretcher, both ways, subtract', 0, .4, 1),
@@ -45,9 +43,6 @@ def principles():
      ('Easy to make', 'The lean needs almost no angled cuts. Every bar is cut square, every frame joint is 90°. Only the two ends of the seat are cut at an angle.', f'The whole angle hides in one number: {H:.1f} mm between left and right joint heights. One jig sets it.'),
      ('Order of assembly', 'Because all frame joints are square, the chair can be glued flat on a table in two stages.', 'Stage one is flat and easy to measure. Stage two closes in one direction only, so four clamps are enough.')]
     return ''.join(f'<div><h3>{a}</h3><p style="margin-top:10px">{b}</p><p><strong>What it means for the build:</strong> {c}</p></div>' for a, b, c in P)
-L = dict(shop=[('11 square bars, 30 x 30 mm, ash (P01 to P11)', 'tenons and mortises cut, part number in pencil'), ('Seat P12, the version you chose', 'two or three wide boards, grain left to right, arched grain on top. Depth cut to the moisture table'), ('9 sample joints, not glued', 'three each like J09, J01 and J03, from the same boards. You will break them'), ('Offcuts, sanded', 'to test the paint'), ('Wood moisture note', 'measured on the day the seat is cut. The seat depth follows from it')],
- tools=[('4 clamps, 600 mm opening', 'one of them with at least 85 mm reach, such as a parallel clamp, for the seat rail'), ('Steel ruler, 1 m, and calliper', ''), ('Engineer’s square', ''), ('Vice, strong bucket of about 20 litres, cord, dry sand, luggage scale, eye protection', 'for the sample joints. A 10 litre bucket is too light for J09'), ('Two blocks about 100 mm high, wood for stacks and thin stops, a strap, a plywood pad of about 200 mm with foam', 'to close the chair and for the load test'), ('Weights, 130 kg in all', 'sandbags, tiles or weight plates. Water only for the first 50 kg'), ('Scraper, waxed paper or cards of 0.3 to 3 mm', ''), ('Feeler gauge', ''), ('Mallet and a block of scrap wood', ''), ('Glue brush, 5 mm or less, thin wood sticks, damp cloths, a timer', 'the mortises are only 5 and 6 mm wide'), ('Sharp chisel, small plane, thin blade, flat paint brush', 'to fit the joints and the seat, and to paint the hidden faces'), ('Flat surface, about 60 x 50 cm', 'stone or glass worktop, or the back of the jig board'), ('Gloves, and P2 mask for sanding', '')],
- mat=[('Wood glue, D3 or D4', 'Titebond III, 473 ml, or Kleiberit 303.0'), ('6 beech loose tenons, 8 x 40', 'Festool Domino 494940. Smallest pack holds 130'), ('Red wood lacquer, RAL 3020, satin, and a clear satin lacquer', 'water-based, both from one maker, about 1 litre of red. For spraying'), ('Or: red hard-wax oil, 375 ml', 'Osmo 3104 Flame Red, for a brush at home. For the original look: black stain and clear matt lacquer'), ('Sandpaper P120, P150, P180 and P320', 'P120 for the feet, P320 between coats'), ('Paste wax, a strip of ash veneer', 'wax for sliding tenons and dummy tenons, veneer for a loose joint'), ('Plywood 18 mm, 2 pieces 1000 x 500, 3 mm cork, screws 4 x 30 (9) and 4 x 50 (8)', 'for the jigs'), ('Masking tape, packing tape', ''), ('4 felt discs, 1 mm thick, 26 to 28 mm', 'optional, they do not show')])
 FRAG = {}
 def F(k): 
     if k not in FRAG: B.missing.append('text:'+k); return '<p class="cap" style="border:1px dashed currentColor;padding:14px 16px;max-width:52ch">Still to come in the finished manual.</p>'
@@ -63,13 +58,6 @@ FRAG['measure_help'] = '''<div class="two" style="margin-top:44px"><div><h3>If a
 def result(ok, txt): return f'<span class="{"pass" if ok else "fail"}">{txt}</span>'
 
 
-def cost_table():
-    c = json.loads((ROOT/'bom/material_cost.json').read_text()); e = lambda v: f'{v:.0f}'
-    return ('<p style="margin:10px 0 14px">Prices seen on supplier pages on 28 December 2026, with VAT. They are from German shops.</p>' + table(['For one chair', 'EUR'], [
-        ['Ash for the bars and the sample joints, glue, loose tenons, abrasives, jig plywood', e(c['must'])], ['Shipping, as far as published', e(c['shipping'])], ['<strong>Material</strong>', f"<strong>{e(c['total'])}</strong>"],
-        ['Four clamps, angle rule, square and feeler gauge, if you own none', e(c['tools_hand'])], ['Renting a Domino machine, only if the shop does not cut the seat slots', e(c['tools_machine'])]], num=(1,), cls='')
-        + '<p class="cap" style="margin-top:12px"><strong>Not included, because we found no price:</strong> the paint, the wide seat boards, the wood shop’s work, a vice, weights, and a few small tools. The shop’s work will probably be the largest cost. Ask for a quote first. The shop brief in <code>docs/manufacturing</code> is written for that.</p>')
-FRAG['cost_table'] = cost_table
 FRAG['fidelity_tables'] = lambda: '<div class="two" style="margin-top:56px"><div><h3>The sources disagree</h3><div style="margin-top:14px">' + table(['', '3D model', 'FRAMA page', 'Data sheet 2020', 'We build'], [['Height', '793', '790', '795', '793'], ['Width', '544', '450', '540', '544'], ['Depth', '400', '400', '400', '400'], ['Seat height', '438 to 443', '440', '450', '438 to 443'], ['Lean', '10.0°', '9.5° (name)', 'about 9.65° (drawing)', '10.0°']], cls='', cap='Millimetres') + '''</div><p style="margin-top:16px">The 450 mm width on the web page cannot be right for this shape. We measured the data sheet drawing: its width arrow is drawn too short, which may be where the wrong number comes from.</p></div>
 <div><h3>FRAMA contradicts itself</h3><p style="margin-top:14px">The 3D file and the photographs on today’s product page do not show quite the same chair. In the photos the lean is about 9.1°, the low stretchers sit 12 to 14 mm higher, the seat about 7 mm higher, and the seat is a thinner, even board. The 2020 data sheet looks more like the photos.</p><p>We do not know why. FRAMA may have changed the chair at some point, or the 3D file may be a simplified model. We follow the 3D file, because it is the only source with every dimension. The seat is yours to choose, see <a href="#seat">The two seats</a>.</p></div></div>
 <h3 style="margin-top:56px">Where our chair can look different</h3><div style="margin-top:14px">''' + table(['Point', 'We build', 'Compared with FRAMA’s photographs'], [
@@ -209,6 +197,7 @@ R.update(hero='renders/web/hero.jpg', exploded='renders/web/exploded.jpg')
 
 # ================================================================= colour and suppliers
 import order as _o
+import shopping as SH
 swatches, dots = _o.swatches, _o.dots
 FRAG.update(order_mail=_o.mail, colour_more=_o.colour_more)
 COL0 = _o.colours()[0]

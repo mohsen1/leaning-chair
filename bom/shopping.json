@@ -1,0 +1,769 @@
+{
+ "note": "Products seen on shop and maker pages. Prices as shown there, without shipping.",
+ "seen": "29 December 2026",
+ "regions": [
+  [
+   "us",
+   "United States"
+  ],
+  [
+   "ca",
+   "Canada"
+  ],
+  [
+   "uk",
+   "United Kingdom"
+  ],
+  [
+   "eu",
+   "Germany and EU"
+  ],
+  [
+   "au",
+   "Australia"
+  ],
+  [
+   "nz",
+   "New Zealand"
+  ]
+ ],
+ "tools": [
+  {
+   "id": "clamp_deep",
+   "what": "1 bar clamp, 600 mm opening, at least 85 mm deep",
+   "why": "it reaches over the seat rail, so that you can pull the dummy tenons out under it",
+   "r": {
+    "us": {
+     "name": "Bessey K Body REVO KRE3524",
+     "url": "https://www.acetool.com/products/bessey-kre3524-parallel-clamp-k-body-revolution-24-inch-1700-lbs",
+     "price": "74.44 USD",
+     "note": "95 mm deep"
+    },
+    "ca": {
+     "name": "Bessey K Body REVO KRE3524",
+     "url": "https://www.busybeetools.com/products/clamp-k-body-revo-24in-1700-lbs",
+     "price": "74.45 CAD",
+     "note": "95 mm deep"
+    },
+    "uk": {
+     "name": "Axminster HD parallel clamp, 600 x 95 mm",
+     "url": "https://www.axminstertools.com/collections/parallel-clamps/products/axminster-hd-parallel-jaw-clamp",
+     "price": "44.48 GBP",
+     "note": "not the 80 mm one"
+    },
+    "eu": {
+     "name": "Bessey K Body REVO KRE60-2K",
+     "url": "https://www.sautershop.de/korpuszwinge-revo-kre-600-95-be-kre60-2k",
+     "price": "68.27 EUR",
+     "note": "95 mm deep"
+    },
+    "au": {
+     "name": "Torquata F-clamps 600 x 120 mm, set of 4",
+     "url": "https://www.timbecon.com.au/products/torquata-quick-action-f-clamp-120mm-x-600mm-capacity",
+     "price": "44.90 AUD",
+     "note": "this set covers all four clamps"
+    },
+    "nz": {
+     "name": "Bessey K Body REVO KRE60-2K",
+     "url": "https://www.carbatec.co.nz/product/14507-bessey-k-body-revo-2-0-kre60-2k-600-95",
+     "price": "239.00 NZD",
+     "note": "95 mm deep"
+    }
+   }
+  },
+  {
+   "id": "clamp",
+   "what": "3 more bar clamps, opening at least 450 mm",
+   "why": "the chair with its clamping pads is 442 mm wide",
+   "r": {
+    "us": {
+     "name": "Bessey clutch clamp GSCC2.524, 24 in",
+     "url": "https://www.target.com/p/bessey-clutch-style-bar-clamp-24-in-2-1-2-deep-gscc2-524/-/A-1005575285",
+     "price": "29.51 USD",
+     "note": "price for one"
+    },
+    "ca": {
+     "name": "any bar clamp with 24 in opening"
+    },
+    "uk": {
+     "name": "Draper F-clamp 500 x 120 mm",
+     "url": "https://www.toolstation.com/f-clamp/p28859",
+     "price": "14.99 GBP",
+     "note": "price for one. Four of these do the whole job"
+    },
+    "eu": {
+     "name": "Bessey one-handed clamp EZS60-8",
+     "url": "https://www.voelkner.de/products/537276/Bessey-Einhandzwinge-EZS-600-80-EZS60-8-Spannbereich600mm-Ausladungs-Masse80mm.html",
+     "price": "32.87 EUR each"
+    },
+    "au": {
+     "name": "in the set of 4 above"
+    },
+    "nz": {
+     "name": "any F-clamp with 600 mm opening"
+    }
+   }
+  },
+  {
+   "id": "ruler",
+   "what": "Steel ruler, 1 m, with millimetres",
+   "r": {
+    "us": {
+     "name": "look for “1 m” or “39 in, inch and mm”. Many US rulers have inches only"
+    },
+    "ca": {
+     "name": "any metric steel rule, 1 m"
+    },
+    "uk": {
+     "name": "Faithfull steel rule, 1 m",
+     "url": "https://www.rapidonline.com/faithfull-fairule1000s-steel-rule-1m-39in-x-30mm-95-7398",
+     "price": "19.00 GBP"
+    },
+    "eu": {
+     "name": "Steel rule, 1000 mm",
+     "url": "https://spenglertools.de/Werkzeuge/Messwerkzeuge/Stahlmassstab-1000-mm::561.html",
+     "price": "21.42 EUR"
+    },
+    "au": {
+     "name": "Groz steel rule, 1000 mm",
+     "url": "https://www.carbatec.com.au/products/stainless-rule-1000mm",
+     "price": "41.00 AUD"
+    },
+    "nz": {
+     "name": "Groz steel rule, 1000 mm"
+    }
+   }
+  },
+  {
+   "id": "caliper",
+   "what": "Calliper, 150 mm, exact to 0.05 mm",
+   "why": "to check bars, tenons and mortises. The cheapest ones are only exact to 0.2 mm",
+   "r": {
+    "us": {
+     "name": "SparkFun digital calipers, 6 in",
+     "url": "https://www.sparkfun.com/6-digital-calipers.html",
+     "price": "19.95 USD"
+    },
+    "ca": {
+     "name": "any digital calliper with 0.02 or 0.03 mm accuracy"
+    },
+    "uk": {
+     "name": "Trend DC/150",
+     "url": "https://its.co.uk/pd/trend-dc-150-150mm-digital-caliper-_tredc150.htm",
+     "price": "35.99 GBP"
+    },
+    "eu": {
+     "name": "Paulimot digital, 150 mm",
+     "url": "https://www.paulimot.de/Messschieber-digital-0-150-mm-mit-grossem-Display,-rostfrei-INOX",
+     "price": "19.50 EUR"
+    },
+    "au": {
+     "name": "iGaging EZCal, 150 mm",
+     "url": "https://www.timbecon.com.au/igaging-ezcal-digital-vernier-calipers",
+     "price": "59.90 AUD"
+    },
+    "nz": {
+     "name": "any digital calliper with 0.02 or 0.03 mm accuracy"
+    }
+   }
+  },
+  {
+   "id": "square",
+   "what": "Engineer’s square, 100 to 150 mm",
+   "r": {
+    "us": {
+     "name": "Taytools machinist squares, set of 4",
+     "url": "https://taytools.com/products/taytools-776629-4-piece-set-of-solid-machinist-square-2-3-4-3-3-4-4-3-4-and-6-3-4-accurate-to-0-001",
+     "price": "34.99 USD"
+    },
+    "ca": {
+     "name": "any engineer’s square"
+    },
+    "uk": {
+     "name": "Faithfull, 150 mm",
+     "url": "https://www.its.co.uk/pd/FAIES6-Faithfull-Engineers-Square-150mm6-_FAIES6.htm",
+     "price": "16.79 GBP"
+    },
+    "eu": {
+     "name": "Paulimot, 100 x 70 mm",
+     "url": "https://www.paulimot.de/anschlagwinkel/90/100x70mm",
+     "price": "19.50 EUR"
+    },
+    "au": {
+     "name": "Groz, 150 mm",
+     "url": "https://www.carbatec.com.au/150mm-engineer-square-groz",
+     "price": "45.00 AUD"
+    },
+    "nz": {
+     "name": "Groz, 150 mm",
+     "url": "https://www.carbatec.co.nz/product/15088-precision-engineer-square-150mm",
+     "price": "69.00 NZD"
+    }
+   }
+  },
+  {
+   "id": "feeler",
+   "what": "Feeler gauge, 0.05 to 0.50 mm",
+   "why": "for the joints and under the feet",
+   "r": {
+    "us": {
+     "name": "Taytools, 32 blades",
+     "url": "https://taytools.com/products/32-blade-feeler-thickness-gauge",
+     "price": "8.99 USD"
+    },
+    "ca": {
+     "name": "any metric set"
+    },
+    "uk": {
+     "name": "Draper, 20 blades",
+     "url": "https://www.tooled-up.com/draper-20-blade-metric-feeler-gauge-set/prod/220064/",
+     "price": "8.95 GBP"
+    },
+    "eu": {
+     "name": "Paulimot, 20 blades",
+     "url": "https://www.paulimot.de/fuehlerlehren-satz-20-blatt,-0,05-1,00-mm",
+     "price": "2.90 EUR"
+    },
+    "au": {
+     "name": "Garage Tough, 20 blades",
+     "url": "https://autopro.com.au/ap/Autopro-Category/Brands/GT-Garage-Tough/Garage-Tough-20-Pcs-Feeler-Gauge-Set---GT1052/p/TO29533",
+     "price": "11.99 AUD"
+    },
+    "nz": {
+     "name": "Teng Tools, 20 blades",
+     "url": "https://nzfasteners.co.nz/products/teng-20-blade-feeler-gauge-0-05-1-00-x-100mm",
+     "price": "20.17 NZD"
+    }
+   }
+  },
+  {
+   "id": "gluebrush",
+   "what": "Glue brush, 5 mm wide or less",
+   "why": "the mortises are only 5 and 6 mm wide. Add a thin wooden stick",
+   "r": {
+    "us": {
+     "name": "Rockler glue brush set for Domino",
+     "url": "https://www.rockler.com/rockler-silicone-glue-brush-set-for-festool-domino-joinery-system",
+     "price": "8.79 USD",
+     "note": "use the 4/5 mm tip"
+    },
+    "ca": {
+     "name": "a flat artist’s brush, 5 mm or less"
+    },
+    "uk": {
+     "name": "Axminster glue applicator set",
+     "url": "https://www.axminstertools.com/glue-applicator-set-100242",
+     "price": "17.98 GBP",
+     "note": "4 mm nozzle"
+    },
+    "eu": {
+     "name": "Glue syringe with brass tips",
+     "url": "https://www.feinewerkzeuge.de/Hochdruck-Leimspritze/353022",
+     "price": "10.88 EUR",
+     "note": "spread the glue with the stick"
+    },
+    "au": {
+     "name": "Rockler glue brush set for Domino",
+     "url": "https://www.carbatec.com.au/products/rockler-silicone-glue-brush-set-for-festool-domino-joinery-system",
+     "price": "21.00 AUD",
+     "note": "use the 4/5 mm tip"
+    },
+    "nz": {
+     "name": "a flat artist’s brush, 5 mm or less"
+    }
+   }
+  },
+  {
+   "id": "hand",
+   "what": "Mallet, scraper, sharp chisel, small plane, a thin blade"
+  },
+  {
+   "id": "small",
+   "what": "Damp cloths, cards or waxed paper of 0.3 to 3 mm, a timer, gloves, a block of scrap wood"
+  },
+  {
+   "id": "test",
+   "what": "For the sample joints: vice, 20 litre bucket, cord, dry sand, luggage scale, eye protection",
+   "why": "a 10 litre bucket is too light"
+  },
+  {
+   "id": "load",
+   "what": "For the first loading: 130 kg of sandbags, tiles or weight plates, wood blocks, a strap",
+   "why": "borrow these. Water only for the first 50 kg"
+  },
+  {
+   "id": "flat",
+   "what": "Flat surface, about 60 x 50 cm",
+   "why": "a stone or glass worktop, or the back of the jig board"
+  },
+  {
+   "id": "mask",
+   "what": "Dust mask for sanding, P2, FFP2 or N95",
+   "r": {
+    "us": {
+     "name": "GVS Elipse P100, reusable",
+     "url": "https://rockler.com/gvs-elipse-p100-half-mask-respirators",
+     "price": "39.99 USD"
+    },
+    "ca": {
+     "name": "any N95 mask"
+    },
+    "uk": {
+     "name": "FFP2 masks, pack of 2",
+     "url": "https://www.toolstation.com/ffp2-moulded-valved-disposable-face-mask/p54267",
+     "price": "2.00 GBP"
+    },
+    "eu": {
+     "name": "FFP2 masks, pack of 3",
+     "url": "https://www.stabilo-sanitaer.de/feinstaubmasken-ffp2-mit-ventil-3er-set_449506_26204/",
+     "price": "7.99 EUR"
+    },
+    "au": {
+     "name": "any P2 mask"
+    },
+    "nz": {
+     "name": "any P2 mask"
+    }
+   }
+  }
+ ],
+ "mat": [
+  {
+   "id": "glue",
+   "what": "Water-resistant wood glue, about 250 to 500 ml",
+   "why": "D3 or D4 in Europe, Type I or II in America. You have 8 to 10 minutes to close a joint",
+   "r": {
+    "us": {
+     "name": "Titebond III, 16 fl oz",
+     "url": "https://www.rockler.com/titebondtrade-iii-ultimate-wood-glue-optional-sizes",
+     "price": "9.99 USD"
+    },
+    "ca": {
+     "name": "Titebond III, 16 fl oz",
+     "url": "https://busybeetools.com/products/glue-titebond-iii-ultimate-16-oz",
+     "price": "16.99 CAD"
+    },
+    "uk": {
+     "name": "Titebond III, 473 ml",
+     "url": "https://www.thomann.co.uk/titebond_141_4_iii_ultimate_473ml.htm",
+     "price": "14.60 GBP"
+    },
+    "eu": {
+     "name": "Titebond III, 473 ml",
+     "url": "https://www.sautershop.com/en-int/titebond-iii-ultimate-wood-glue-473ml-i-123-1414",
+     "price": "16.84 EUR"
+    },
+    "au": {
+     "name": "Titebond III, 473 ml",
+     "url": "https://www.carbatec.com.au/titebond-3-wood-glue-473ml-green",
+     "price": "22.95 AUD"
+    },
+    "nz": {
+     "name": "Titebond III, 473 ml",
+     "url": "https://carbatec.co.nz/product/12438-titebond-3-ult-wood-glue-473ml-green",
+     "price": "42.90 NZD"
+    }
+   }
+  },
+  {
+   "id": "domino",
+   "what": "6 beech loose tenons, 8 x 22 x 40 mm",
+   "why": "Festool Domino 8x40. The smallest pack we found holds 130, so ask the workshop for six",
+   "r": {
+    "us": {
+     "name": "Festool D 8x40, 130 pieces",
+     "url": "https://www.woodcraft.com/products/festool-domino-tenons-8-mm-x-22-mm-x-40-mm-beech-130-piece",
+     "price": "25.00 USD"
+    },
+    "ca": {
+     "name": "Festool D 8x40, 130 pieces"
+    },
+    "uk": {
+     "name": "Festool D 8x40, 130 pieces",
+     "url": "https://ptctools.co.uk/Festool-494940-DOMINO-D-8x40-130-BU/P61142",
+     "price": "16.99 GBP"
+    },
+    "eu": {
+     "name": "Festool D 8x40, 130 pieces",
+     "url": "https://www.dienemann-bremen.de/en/Festool-DOMINO-dowel-beech-D-8x40-130-BU-494940/494940",
+     "price": "20.22 EUR"
+    },
+    "au": {
+     "name": "Festool 8x40, 130 pieces",
+     "url": "https://www.timbecon.com.au/products/festool-beech-tenons-8mm-x-40mm-for-df-500",
+     "price": "54.00 AUD"
+    },
+    "nz": {
+     "name": "Festool D 8x40, 130 pieces",
+     "url": "https://carbatec.co.nz/product/17485-domino-8x40-130-bu-sb",
+     "price": "46.00 NZD"
+    }
+   }
+  },
+  {
+   "id": "paper",
+   "what": "Sandpaper P120, P150, P180 and P320",
+   "why": "two or three sheets of each. P320 is for between the coats",
+   "r": {
+    "us": {
+     "name": "Norton ProSand sheets",
+     "url": "https://woodcraft.com/products/norton-prosand-sanding-sheets-9-x-11",
+     "price": "8.49 USD",
+     "note": "one pack of each grit"
+    },
+    "ca": {
+     "name": "any brand"
+    },
+    "uk": {
+     "name": "Sheets, P120, P180 and P320",
+     "url": "https://www.toolstation.com/wet-dry-sanding-sheets-230-x-280mm/p73854",
+     "price": "4.19 GBP",
+     "note": "P150 from any brand"
+    },
+    "eu": {
+     "name": "Starcke sheets",
+     "url": "https://www.feinewerkzeuge.de/Schleifbogen-230x280mm-fuer-Holz-P120/306734",
+     "price": "1.90 EUR per sheet",
+     "note": "sold singly"
+    },
+    "au": {
+     "name": "Hermes sheets",
+     "url": "https://www.carbatec.com.au/products/hermes-sandpaper-1-sheet",
+     "price": "3.00 AUD per sheet",
+     "note": "P150 from any brand"
+    },
+    "nz": {
+     "name": "Carbatec rolls",
+     "url": "https://www.carbatec.co.nz/category/2029-sand-paper-rolls",
+     "price": "35.00 NZD per roll"
+    }
+   }
+  },
+  {
+   "id": "wax",
+   "what": "Paste wax without silicone, a small tin",
+   "why": "for the sliding tenons and the dummy tenons. Keep it away from faces you will paint",
+   "r": {
+    "us": {
+     "name": "Staples paste wax, clear",
+     "url": "https://www.woodcraft.com/products/hf-staples-clear-furniture-bowling-alley-wax-1-lb",
+     "price": "22.99 USD"
+    },
+    "ca": {
+     "name": "any furniture paste wax"
+    },
+    "uk": {
+     "name": "Axminster tool wax, 20 g",
+     "url": "https://www.axminstertools.com/axminster-tool-protection-wax-105807",
+     "price": "6.38 GBP"
+    },
+    "eu": {
+     "name": "Dictum plane wax",
+     "url": "https://www.dictum.com/dictum-hobelwachs/810149",
+     "price": "9.90 EUR"
+    },
+    "au": {
+     "name": "Frapete paste wax",
+     "url": "https://frapete.com.au/products/frapete-S-P-Paste-Wax-Finish-Polish-Woodworking-Tool-Plastic-Protection-250-mL-p109999249",
+     "price": "28.60 AUD"
+    },
+    "nz": {
+     "name": "any furniture paste wax"
+    }
+   }
+  },
+  {
+   "id": "tape",
+   "what": "Masking tape and packing tape"
+  },
+  {
+   "id": "veneer",
+   "what": "A strip of ash veneer",
+   "why": "only if a joint turns out loose"
+  },
+  {
+   "id": "felt",
+   "what": "4 felt discs, 26 to 28 mm, 1 mm thick",
+   "why": "optional, they do not show"
+  }
+ ],
+ "jig": [
+  {
+   "id": "ply",
+   "what": "Birch plywood, 18 mm, 2 pieces of 1000 x 500 mm",
+   "why": "it has to be flat. The real thickness is often 17 to 18.5 mm, and that is fine",
+   "r": {
+    "us": {
+     "name": "Baltic birch, 24 x 48 in, 2 sheets",
+     "url": "https://makerstock.com/products/baltic-birch-plywood",
+     "price": "84.99 USD",
+     "note": "price for one"
+    },
+    "ca": {
+     "name": "Baltic birch, 4 x 8 ft",
+     "url": "https://woodvault.com/products/baltic-birch-4-x-8",
+     "price": "98.95 CAD",
+     "note": "a full sheet, cut in the shop"
+    },
+    "uk": {
+     "name": "Birch plywood, cut to size",
+     "url": "https://www.cutmy.co.uk/wood/plywood-sheets/birch/18mm",
+     "price": ""
+    },
+    "eu": {
+     "name": "Birch multiplex, cut to size",
+     "url": "https://www.hchshop.de/p/birke-multiplex-zuschnitt-nach-mass-18-mm",
+     "price": "75 EUR per m2"
+    },
+    "au": {
+     "name": "Birch plywood, 1220 x 608 mm, 2 sheets",
+     "url": "https://www.plyonline.com.au/products/birch-plywood-bb-bb-exterior-glue",
+     "price": "56.10 AUD",
+     "note": "price for one"
+    },
+    "nz": {
+     "name": "Birch plywood, 2440 x 1220 mm",
+     "url": "https://www.plytech.co.nz/birch-bbbb",
+     "price": "from 95.00 NZD",
+     "note": "a full sheet, cut in the shop"
+    }
+   }
+  },
+  {
+   "id": "cork",
+   "what": "Cork sheet, 3 to 4 mm, 500 x 250 mm",
+   "why": "glued to the clamping pads",
+   "r": {
+    "us": {
+     "name": "Cork roll, 24 x 48 in",
+     "url": "https://hobbylobby.com/Crafts-Hobbies/Painting-Surfaces/Cork/24-Light-Thick-Cork-Roll/p/28812",
+     "price": "10.99 USD"
+    },
+    "ca": {
+     "name": "any craft shop"
+    },
+    "uk": {
+     "name": "Cork sheet, 3 mm, A2",
+     "url": "https://mariescrossstitch.co.uk/cork-sheet-3mm-size-a2-420-x-594mm",
+     "price": "6.56 GBP"
+    },
+    "eu": {
+     "name": "Cork sheet, 3 mm, 60 x 90 cm",
+     "url": "https://www.korkonline.de/products/industrie-korkplatten-60-x-90-cm-3mm-staerke",
+     "price": "6.95 EUR"
+    },
+    "au": {
+     "name": "Cork sheet, 3 mm",
+     "url": "https://www.hearnshobbies.com/products/cork-sheet-915x610x3mm-hh-cork",
+     "price": "17.49 AUD"
+    },
+    "nz": {
+     "name": "any craft shop"
+    }
+   }
+  },
+  {
+   "id": "screws",
+   "what": "Wood screws, 9 of 4 x 30 mm and 8 of 4 x 50 mm",
+   "why": "#8 x 1 1/4 in and #8 x 2 in in America",
+   "r": {
+    "us": {
+     "name": "any hardware store"
+    },
+    "ca": {
+     "name": "any hardware store"
+    },
+    "uk": {
+     "name": "any DIY shop"
+    },
+    "eu": {
+     "name": "any DIY shop"
+    },
+    "au": {
+     "name": "8G x 30 and 8G x 50 mm, any hardware store"
+    },
+    "nz": {
+     "name": "8G x 30 and 8G x 50 mm, any hardware store"
+    }
+   }
+  }
+ ],
+ "paint": {
+  "us": {
+   "buy": [
+    {
+     "name": "Target Coatings EM6500, custom tint, 32 oz",
+     "url": "https://www.targetcoatings.com/product/emtech-em6500-wb-bright-white-custom-tint-lacquer/",
+     "price": "from 38.00 USD",
+     "note": "when you order, choose RAL K7 Classic and the code 3020"
+    },
+    {
+     "name": "SA5 retarder, 8 oz",
+     "url": "https://www.targetcoatings.com/product/water-based-spray-brush-retarder/",
+     "price": "from 21.00 USD",
+     "note": "if you use a brush or roller. It gives you more time"
+    },
+    {
+     "name": "Clear coat: EM9300, satin, 32 oz",
+     "url": "https://www.targetcoatings.com/product/water-based-urethane/",
+     "price": "from 35.00 USD",
+     "note": "the maker advises a clear coat over dark colours"
+    }
+   ],
+   "how": "Satin and water-based. The maker allows brush, roller and spray, and names furniture. Coats can follow after about 45 minutes, and the paint is hard after five days.",
+   "alt": "In a paint store, ask for Benjamin Moore Advance in satin, matched to a RAL 3020 card. It needs a primer on bare wood.",
+   "oil": {
+    "name": "Osmo Wood Wax Finish 3104, 0.125 l",
+    "url": "https://toolsforworkingwood.com/store/item/OS-WWF.XX",
+    "price": "23.99 USD"
+   }
+  },
+  "ca": {
+   "buy": [
+    {
+     "name": "Benjamin Moore Advance, Pearl K792, 946 ml",
+     "url": "https://primetimepaint.ca/products/advance%c2%ae-interior-paint",
+     "price": "from 42.99 CAD",
+     "note": "ask the store to match a RAL 3020 card"
+    },
+    {
+     "name": "Primer for bare wood: Benjamin Moore Fresh Start, tinted towards red"
+    }
+   ],
+   "how": "For brush or foam roller, water-based. Wait 16 hours between coats.",
+   "alt": "We found no small can that a Canadian shop tints to RAL. The smallest one is a gallon.",
+   "oil": {
+    "name": "Osmo Wood Wax Finish 3104, 375 ml",
+    "url": "https://ardec.ca/en/p/525/cire-deco",
+    "price": "56.00 CAD"
+   }
+  },
+  "uk": {
+   "buy": [
+    {
+     "name": "Tikkurila Helmi 30, tinted, smallest can",
+     "url": "https://nextdaypaint.co.uk/products/tikkurila-helmi-30-tinted-colour-match",
+     "price": "24.07 GBP",
+     "note": "ask the shop to confirm RAL 3020 before you order"
+    },
+    {
+     "name": "Tikkurila Helmi Primer, smallest can",
+     "url": "https://nextdaypaint.co.uk/products/tikkurila-helmi-primer-tinted-colour-match",
+     "price": "24.07 GBP",
+     "note": "one thin coat"
+    }
+   ],
+   "how": "A water-based furniture paint, semi-matt, for brush, roller or spray. It needs no clear coat. Wait 16 hours between coats. The paint keeps hardening for a month.",
+   "alt": "Spray cans: Tools-Paint mixes any RAL colour in satin. Buy three cans and a primer for wood, and spray outdoors with a filter mask.",
+   "altlink": {
+    "name": "Tools-Paint, 400 ml",
+    "url": "https://tools-paint.com/avenue-custom-mixed-spray-paint-aerosols-400ml--any-colour-ral-bs-dulux-fb-2644-p.asp",
+    "price": "14.87 GBP"
+   },
+   "oil": {
+    "name": "Osmo Wood Wax Finish 3104, 125 ml",
+    "url": "https://www.wood-finishes-direct.com/product/osmo-wood-wax-finish-creativ",
+    "price": ""
+   }
+  },
+  "eu": {
+   "buy": [
+    {
+     "name": "Hesse COOL-COLOR HB 65285, 1 l, tinted",
+     "url": "https://www.farbenexperte24.de/farben-lacke/holzschutz-innen/holzfarben/wasserbasierend/1204/hesse-cool-color-farblack-hb-65285-1-l",
+     "price": "54.90 EUR",
+     "note": "order the colour RAL 3020"
+    },
+    {
+     "name": "Clear coat: Hesse COOL-TOP HE 65094, 1 l",
+     "url": "https://www.farbenexperte24.de/farben-lacke/parkettbeschichtung/parkettlacke-parkettsiegel/wasserbasierend/838/hesse-cool-top-siegel-klarlack-he-6509-glanzgrad",
+     "price": "27.90 EUR",
+     "note": "choose satin, 65094"
+    }
+   ],
+   "how": "Water-based and satin, made for furniture and stairs, for brush, foam roller or spray. The shop is in Germany and delivers to several EU countries. Put on two thin coats at most, then one clear coat. The maker warns that ash can stain water-based paint, so try it on an offcut.",
+   "alt": "In Germany there is a simpler one, ready-made in RAL 3020 and without a primer or clear coat:",
+   "altlink": {
+    "name": "Lacktroll Möbellack 3in1, 750 ml",
+    "url": "https://www.efko-spezialfarben.com/moebellack-3in1-verkehrsrot-ral-3020.html",
+    "price": "27.26 EUR"
+   },
+   "oil": {
+    "name": "Osmo Wood Wax Finish 3104, 375 ml",
+    "url": "https://www.holz-kunz.de/osmo-dekorwachs-intensive-0-375l-3104-rot",
+    "price": "20.41 EUR"
+   }
+  },
+  "au": {
+   "buy": [
+    {
+     "name": "Wattyl Aqua Trim Satin, Strong Base, 1 l, tinted",
+     "url": "https://wattyl.com.au/product/aqua-trim-satin/",
+     "price": "from 70.00 AUD",
+     "note": "take a RAL 3020 card and ask for a match"
+    },
+    {
+     "name": "Wattyl Primer Sealer Undercoat, 1 l",
+     "url": "https://wattyl.com.au/?p=123592",
+     "price": "",
+     "note": "one thin coat, tinted if possible"
+    }
+   ],
+   "how": "Water-based and satin, for brush, roller or spray, and the maker names furniture. It needs no clear coat. Wait two hours between coats and seven days until it is hard.",
+   "alt": "A spray can in real RAL 3020 satin also exists. Buy three, and spray outdoors with a filter mask.",
+   "altlink": {
+    "name": "Variety Paints, 300 g",
+    "url": "https://varietypaints.com.au/products/ral3020-traffic-red-satin-enamel-spray-paint-300-grams",
+    "price": "39.95 AUD"
+   },
+   "oil": {
+    "name": "Osmo Wood Wax Finish 3104, 375 ml",
+    "url": "https://osmowa.com/products/osmo-intensive-3104-red",
+    "price": "96.00 AUD"
+   }
+  },
+  "nz": {
+   "buy": [
+    {
+     "name": "Resene Lustacryl, 1 l, tinted",
+     "url": "https://shop.resene.co.nz/lustacryl",
+     "price": "",
+     "note": "take a RAL 3020 card, at least 50 x 50 mm, to a Resene shop"
+    },
+    {
+     "name": "Primer: Resene Quick Dry waterborne primer undercoat, 1 l"
+    }
+   ],
+   "how": "A water-based enamel for brush, roller or spray, a little shinier than satin. The maker names furniture. It needs no clear coat. Wait two hours between coats.",
+   "alt": "",
+   "oil": {
+    "name": "Osmo Wood Wax Finish 3104, 375 ml",
+    "url": "https://centreline.co.nz/woodwax-finish-intensive-for-interior-furniture",
+    "price": ""
+   }
+  }
+ },
+ "shops": {
+  "us": "Search for “custom furniture maker” or “CNC wood shop” with your city, and ask whether they cut mortise and tenon joints.",
+  "ca": "Search for “custom furniture maker” or “CNC wood shop” with your city, and ask whether they cut mortise and tenon joints.",
+  "uk": {
+   "text": "The British Woodworking Federation has a member search.",
+   "name": "Find a member",
+   "url": "https://www.bwf.org.uk/find-a-member/",
+   "price": ""
+  },
+  "eu": {
+   "text": "In Germany the joiners’ guild has a search by postcode.",
+   "name": "Betriebssuche on tischler.de",
+   "url": "https://www.tischler.de/betriebssuche",
+   "price": ""
+  },
+  "au": {
+   "text": "The Australian Cabinet and Furniture Association has a member search. Ask for American white ash: “ash” in Australia usually means eucalyptus.",
+   "name": "Find a member",
+   "url": "https://portal.acfa.net.au/Find-A-Member",
+   "price": ""
+  },
+  "nz": "Search for “furniture maker” or “joinery CNC” with your city. Ask for American white ash."
+ }
+}
