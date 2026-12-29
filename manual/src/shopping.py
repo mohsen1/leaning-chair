@@ -1,5 +1,5 @@
 """Section 'What you need': the order for the workshop, tools, materials, paint and jig material. Data: bom/shopping.json."""
-import base64, json, html
+import base64, hashlib, json, html
 import build_manual as B
 import chair_params as cp
 S = json.loads((B.ROOT/'bom/shopping.json').read_text()); esc = lambda t: html.escape(str(t or ''), True); REG = S['regions']; SITE = 'https://azimi.me/leaning-chair/'
@@ -12,6 +12,7 @@ ORDER = [('11 ash bars, 30 x 30 mm, with all joints cut', f'2 rear posts of {cp.
 EXACT = [('Bars', '30.00 mm square', '±0.10'), ('Rails between the shoulders', f'{cp.SPAN:.2f} mm', '±0.10, all seven equal within 0.10'), ('Mortises, two side by side', '6.00 or 5.00 mm wide', '+0.03 / -0.02'), ('Tenons, two side by side', '5.90 or 4.90 mm thick', '+0.03 / -0.02'), ('Distance between the two', '12 or 9 mm', '±0.03'), ('Step in the closing jig', f"{B.H:.2f} mm", '±0.10'), ('Wood moisture', '8 to 9 %, American ash 6 to 8 %', 'measured on the day the seat is cut')]
 
 
+def site(f): return f'{SITE}{f}?v={hashlib.sha256((B.ROOT/"site"/f).read_bytes()).hexdigest()[:8]}'      # a new version gets a new address, because the site's cache keeps files for hours
 def pic(n): return f'<img class="th" width="64" height="64" alt="" src="data:image/webp;base64,{base64.b64encode((B.ROOT/"renders/thumbs"/(n+".webp")).read_bytes()).decode()}">'
 PICS = ['bars', 'seat', 'samples', 'jigs', 'domino', 'offcuts']
 def can(b): n = b['name'].lower(); return 'primer' if 'primer' in n else 'clear' if 'clear coat' in n else 'additive' if 'retarder' in n else 'paint'
@@ -35,7 +36,7 @@ def order():
     find = by_region(lambda k: (lambda s: f'<p>{esc(s)}</p>' if isinstance(s, str) else f'<p>{esc(s["text"])} <a href="{esc(s["url"])}" target="_blank" rel="noopener">{esc(s["name"])}</a></p>')(S['shops'][k]))
     return f'''<div class="two"><div><ul class="check" id="list-shop">{li}</ul></div><div><h4>These sizes have to be exact</h4><table class="exact"><tbody>{ex}</tbody></table><p class="cap">Millimetres. They need a CNC router, so this is a job for a workshop.</p></div></div>
 <h4>What the workshop cuts</h4><p>Everything red. The order asks the workshop to finish every joint and to test-fit it, so that at home you only have to glue.</p><div class="cuts">{B.img("renders/web/cuts_posts.jpg", "The two rear posts and two front legs with all mortises in red and their distance from the foot end", 1500, 80, lazy=False)}{B.img("renders/web/cuts_rails.jpg", "The seven rails with two red tenons at each end, and the seat with its red slots", 1500, 80, lazy=False)}</div><p class="cap"><span class="swipe">Swipe the picture sideways to see all of it. </span>Millimetres. On the posts, the number is the distance from the foot end to the middle of the mortise, and next to it stands the rail that goes in. The rails are seen from above.</p>
-<div class="order"><p><a class="btn fill" href="{SITE}parts_order.zip">Download the order for the workshop</a> <a class="plainlink" href="{SITE}parts_brief.pdf" target="_blank" rel="noopener">Read the order first</a></p><p class="cap">ZIP, {(B.ROOT/"site/parts_order.zip").stat().st_size/1e6:.1f} MB: the order as a three-page PDF, drawings, one STEP file per part, DXF outlines, cutting tables and the jigs. Send it with your seat version and ask several shops for a price.</p></div>
+<div class="order"><p><a class="btn fill" href="{site("parts_order.zip")}">Download the order for the workshop</a> <a class="plainlink" href="{site("parts_brief.pdf")}" target="_blank" rel="noopener">Read the order first</a></p><p class="cap">ZIP, {(B.ROOT/"site/parts_order.zip").stat().st_size/1e6:.1f} MB: the order as a three-page PDF, drawings, one STEP file per part, DXF outlines, cutting tables and the jigs. Send it with your seat version and ask several shops for a price.</p></div>
 <h4>How to find a workshop</h4>{picker()}{find}'''
 
 
